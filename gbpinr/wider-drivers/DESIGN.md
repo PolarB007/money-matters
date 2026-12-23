@@ -26,3 +26,12 @@ Each input uses only what was published by the Tuesday before each Wednesday for
 ## Amendment 2 (23 Dec 2026, after all group scores)
 - Planted-pattern check of the group test, pound-rupee, 4 weeks ahead, final years: with no pattern it raises a false alarm 0% of the time, but an input that truly explains 20% of four-week moves is found only about 20% of the time (40%: 52 to 98%). So the group test guards well against false hope and is weak at finding moderate patterns
 - Added a more sensitive check: every single input against the next 4 and 13 weeks over 2008 to 2026 in one go, with the chance level set by sliding each input against the rate by a random 1 to 17 years (500 times), and the bar set at the best of all inputs. It uses all years at once, so a pass would be a lead to test live, not proof
+
+## Amendment 3 (23 Dec 2026, before any of these scores): gaps filled after the project owner asked
+- New data: daily GBP/INR futures volume and open interest, National Stock Exchange of India files, Oct 2010 on (`gbpinr_futures_daily.csv`); monthly gold imports, Commerce Ministry TradeStat, HS 7108, 2017 on (`gold_imports_monthly.csv`); daily foreign trades in Indian debt, SEBI trade file, mid-2017 to Mar 2025 (`fpi_debt_daily.csv`)
+- Futures get the same group tests as before (direction and size, 2012-2019 and 2020-2026). Volume and open interest are compared with their own past year, because an RBI rule of April 2024 cut this market sharply
+- Gold and debt start too late for two separate periods. They get only the sliding-shift test of single inputs, on their own years, with the bar set at the best of all new inputs. A pass would be a lead, not proof
+- Same-month relation: correlation with monthly moves, with the sliding-shift chance level
+- Publication lags: futures same evening; gold 20 days after month end; debt trades 3 days
+- Result: futures lose to the past average at 1, 4 and 13 weeks in both periods, and do not improve the agent's odds (best Brier +1.9%, 3 months, 2020-26, p 0.34). No single new input passes after counting 60 tests (lowest p 0.037). Same month: foreign bond buying goes with a stronger rupee (-0.30, p 0.024). The futures file's monthly totals match SEBI's published table for April to September 2025
+- Data cleaning: three government-bond trades above 5,000 crore rupees were left out as typing errors in the file
