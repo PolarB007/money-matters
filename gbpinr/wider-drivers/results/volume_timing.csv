@@ -1,0 +1,85 @@
+leg,volume,move_weeks_later,corr,n
+pound-rupee,pound fund,-4,0.0989,937
+pound-rupee,pound fund,-2,0.1168,937
+pound-rupee,pound fund,-1,0.1663,937
+pound-rupee,pound fund,0,0.1772,937
+pound-rupee,pound fund,1,0.0954,936
+pound-rupee,pound fund,2,0.0863,935
+pound-rupee,pound fund,4,0.0609,933
+pound-rupee,India funds,-4,0.017,937
+pound-rupee,India funds,-2,0.0268,937
+pound-rupee,India funds,-1,0.0451,937
+pound-rupee,India funds,0,0.0817,937
+pound-rupee,India funds,1,0.0516,936
+pound-rupee,India funds,2,0.0048,935
+pound-rupee,India funds,4,0.0205,933
+pound-rupee,Indian bank shares,-4,0.0126,937
+pound-rupee,Indian bank shares,-2,0.0151,937
+pound-rupee,Indian bank shares,-1,0.0494,937
+pound-rupee,Indian bank shares,0,0.0776,937
+pound-rupee,Indian bank shares,1,0.0561,936
+pound-rupee,Indian bank shares,2,0.0192,935
+pound-rupee,Indian bank shares,4,-0.0262,933
+pound-rupee,UK bank shares,-4,0.1008,937
+pound-rupee,UK bank shares,-2,0.1333,937
+pound-rupee,UK bank shares,-1,0.1545,937
+pound-rupee,UK bank shares,0,0.1835,937
+pound-rupee,UK bank shares,1,0.1471,936
+pound-rupee,UK bank shares,2,0.1016,935
+pound-rupee,UK bank shares,4,0.0864,933
+pound-dollar,pound fund,-4,0.1167,937
+pound-dollar,pound fund,-2,0.1783,937
+pound-dollar,pound fund,-1,0.2067,937
+pound-dollar,pound fund,0,0.1643,937
+pound-dollar,pound fund,1,0.0691,936
+pound-dollar,pound fund,2,0.018,935
+pound-dollar,pound fund,4,0.0459,933
+pound-dollar,India funds,-4,-0.0064,937
+pound-dollar,India funds,-2,-0.0015,937
+pound-dollar,India funds,-1,0.0151,937
+pound-dollar,India funds,0,0.0377,937
+pound-dollar,India funds,1,0.0033,936
+pound-dollar,India funds,2,-0.0287,935
+pound-dollar,India funds,4,0.0251,933
+pound-dollar,Indian bank shares,-4,-0.022,937
+pound-dollar,Indian bank shares,-2,0.0123,937
+pound-dollar,Indian bank shares,-1,-0.0227,937
+pound-dollar,Indian bank shares,0,-0.0004,937
+pound-dollar,Indian bank shares,1,-0.0187,936
+pound-dollar,Indian bank shares,2,-0.0052,935
+pound-dollar,Indian bank shares,4,-0.0341,933
+pound-dollar,UK bank shares,-4,0.0922,937
+pound-dollar,UK bank shares,-2,0.1319,937
+pound-dollar,UK bank shares,-1,0.1569,937
+pound-dollar,UK bank shares,0,0.2115,937
+pound-dollar,UK bank shares,1,0.1184,936
+pound-dollar,UK bank shares,2,0.0718,935
+pound-dollar,UK bank shares,4,0.1067,933
+dollar-rupee,pound fund,-4,0.0079,937
+dollar-rupee,pound fund,-2,0.0383,937
+dollar-rupee,pound fund,-1,0.0317,937
+dollar-rupee,pound fund,0,0.0303,937
+dollar-rupee,pound fund,1,-0.031,936
+dollar-rupee,pound fund,2,-0.0415,935
+dollar-rupee,pound fund,4,-0.0172,933
+dollar-rupee,India funds,-4,0.055,937
+dollar-rupee,India funds,-2,0.1176,937
+dollar-rupee,India funds,-1,0.1518,937
+dollar-rupee,India funds,0,0.1838,937
+dollar-rupee,India funds,1,0.0898,936
+dollar-rupee,India funds,2,0.0683,935
+dollar-rupee,India funds,4,0.0707,933
+dollar-rupee,Indian bank shares,-4,-0.0351,937
+dollar-rupee,Indian bank shares,-2,0.0255,937
+dollar-rupee,Indian bank shares,-1,0.0564,937
+dollar-rupee,Indian bank shares,0,0.0925,937
+dollar-rupee,Indian bank shares,1,0.0063,936
+dollar-rupee,Indian bank shares,2,-0.0212,935
+dollar-rupee,Indian bank shares,4,0.0041,933
+dollar-rupee,UK bank shares,-4,0.0143,937
+dollar-rupee,UK bank shares,-2,0.0402,937
+dollar-rupee,UK bank shares,-1,0.0719,937
+dollar-rupee,UK bank shares,0,0.0989,937
+dollar-rupee,UK bank shares,1,0.0403,936
+dollar-rupee,UK bank shares,2,0.0491,935
+dollar-rupee,UK bank shares,4,0.0549,933
