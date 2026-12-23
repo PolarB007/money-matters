@@ -1,0 +1,34 @@
+event,date,area,status,source_link
+BoE MPC decision,2027-02-04,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-03-18,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-04-29,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-06-17,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-07-29,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-09-16,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-11-04,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+BoE MPC decision,2027-12-16,UK,confirmed by BoE,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+RBI MPC meeting (decision on 5 Feb),2027-02-05,India,meeting 3-5 Feb per RBI resolution quoted by secondary site; RBI original not opened,https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/
+FOMC decision (meeting 26-27 Jan),2027-01-27,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision + SEP (meeting 16-17 Mar),2027-03-17,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision (meeting 27-28 Apr),2027-04-28,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision + SEP (meeting 8-9 Jun),2027-06-09,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision (meeting 27-28 Jul),2027-07-28,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision + SEP (meeting 14-15 Sep),2027-09-15,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision (meeting 26-27 Oct; Monetary Policy Strategy meeting),2027-10-27,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+FOMC decision + SEP (meeting 16-17 Nov),2027-11-17,US,Fed calendar page,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+US CPI (Dec 2026 data),2027-01-13,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Jan 2027 data),2027-02-11,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Feb 2027 data),2027-03-10,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Mar 2027 data),2027-04-13,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Apr 2027 data),2027-05-12,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (May 2027 data),2027-06-10,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Jun 2027 data),2027-07-14,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Jul 2027 data),2027-08-11,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Aug 2027 data),2027-09-14,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Sep 2027 data),2027-10-14,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Oct 2027 data),2027-11-10,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+US CPI (Nov 2027 data),2027-12-10,US,BLS schedule,https://www.bls.gov/schedule/news_release/cpi.htm
+UK CPI (Aug 2027 data),2027-09-15,UK,ONS page says 'not yet published'; only this month checked,https://www.ons.gov.uk/releases/consumerpriceinflationukaugust2027
+India CPI (Dec 2026 data),2027-01-12,India,MOSPI advance calendar (PDF parse; check block dates),https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+India CPI (Jan 2027 data),2027-02-12,India,MOSPI advance calendar (PDF parse; check block dates),https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf
+India CPI (Feb 2027 data),2027-03-12,India,MOSPI advance calendar (PDF parse; check block dates),https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf

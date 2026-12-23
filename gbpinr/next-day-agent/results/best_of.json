@@ -1,0 +1,26 @@
+{
+ "points": {
+  "best": "words",
+  "luck": 0.573
+ },
+ "direction": {
+  "best": "words",
+  "luck": 0.485
+ },
+ "direction, second source": {
+  "best": "words",
+  "luck": 0.227
+ },
+ "profit after cost": {
+  "best": "words",
+  "luck": 1.0
+ },
+ "profit before cost": {
+  "best": "reward",
+  "luck": 0.743
+ },
+ "size against last month": {
+  "best": "lstm",
+  "luck": 0.003
+ }
+}

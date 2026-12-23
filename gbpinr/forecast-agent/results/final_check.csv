@@ -1,0 +1,16 @@
+test,h,pairs,weeks,dll,lo,hi,p,bss,bss_lo,bss_hi,years
+"past moves against always-same odds, 48 pairs",1 week,48,418,3.47,2.24,4.81,0.0002,4.46,2.75,6.33,2012-2019
+"past moves against always-same odds, GBP/INR",1 week,1,418,1.68,-1.0,5.35,0.3354,1.58,-2.75,7.06,2012-2019
+"past moves against always-same odds, 48 pairs",1 month,48,418,2.44,1.5,3.43,0.0002,3.43,2.03,4.94,2012-2019
+"past moves against always-same odds, GBP/INR",1 month,1,418,-0.24,-2.54,2.68,0.856,-0.88,-4.95,4.23,2012-2019
+"past moves against always-same odds, 48 pairs",3 months,48,418,0.62,-0.33,1.49,0.1877,1.06,-0.34,2.44,2012-2019
+"past moves against always-same odds, GBP/INR",3 months,1,418,-0.24,-1.72,0.86,0.6988,-0.32,-3.11,2.11,2012-2019
+"past moves against always-same odds, 48 pairs",1 week,48,362,3.92,2.61,5.23,0.0002,6.04,4.18,8.17,2020-2026
+"past moves against always-same odds, 31 pound and rupee pairs without the dollar",1 week,31,362,4.3,2.93,5.7,0.0002,6.54,4.46,8.79,2020-2026
+"past moves against always-same odds, GBP/INR",1 week,1,362,5.52,2.26,9.45,0.0035,14.32,6.61,24.39,2020-2026
+"past moves against always-same odds, 48 pairs",1 month,48,359,3.15,1.49,4.66,0.0005,4.58,2.47,6.51,2020-2026
+"past moves against always-same odds, 31 pound and rupee pairs without the dollar",1 month,31,359,3.67,2.07,5.28,0.0002,5.1,2.97,7.18,2020-2026
+"past moves against always-same odds, GBP/INR",1 month,1,359,4.14,1.43,6.79,0.0027,6.9,1.26,12.51,2020-2026
+"past moves against always-same odds, 48 pairs",3 months,48,350,2.01,0.69,3.31,0.0027,2.41,0.59,4.08,2020-2026
+"past moves against always-same odds, 31 pound and rupee pairs without the dollar",3 months,31,350,2.38,1.0,3.76,0.0012,3.1,1.02,5.1,2020-2026
+"past moves against always-same odds, GBP/INR",3 months,1,350,2.77,0.42,5.09,0.02,6.19,-0.22,12.41,2020-2026

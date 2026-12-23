@@ -1,0 +1,27 @@
+week_ending,pct_move_pound_vs_rupee,main_cause,pound_side_or_rupee_side,source_url,confidence
+2008-07-25,-4.2,not yet searched,unknown,,none
+2008-08-08,-3.3,not yet searched,unknown,,none
+2008-10-24,-7.7,not yet searched,unknown,,none
+2008-11-07,-6.0,not yet searched,unknown,,none
+2008-12-05,-4.7,not yet searched,unknown,,none
+2009-01-09,+5.0,not yet searched,unknown,,none
+2009-01-23,-6.6,not yet searched,unknown,,none
+2009-01-30,+5.2,not yet searched,unknown,,none
+2009-06-12,+4.4,not yet searched,unknown,,none
+2013-01-18,-3.3,not yet searched,unknown,,none
+2015-04-24,+3.3,not yet searched,unknown,,none
+2016-06-24,-3.5,not yet searched,unknown,,none
+2016-10-07,-4.4,not yet searched,unknown,,none
+2017-09-15,+3.3,not yet searched,unknown,,none
+2020-03-06,+3.9,not yet searched,unknown,,none
+2020-03-13,-4.8,not yet searched,unknown,,none
+2020-03-20,-3.5,not yet searched,unknown,,none
+2020-03-27,+5.5,not yet searched,unknown,,none
+2022-11-18,+3.2,not yet searched,unknown,,none
+2026-01-23,+2.8,not yet searched,unknown,,none
+2026-02-06,-2.3,not yet searched,unknown,,none
+2026-04-03,-2.5,not found for this week; the only matching article (Business Recorder, 23 Apr 2026) covers the week of 20-23 April, so this date may be wrong,rupee,https://www.brecorder.com/news/40417926,none
+2026-04-24,-2.5,"Suggested re-dating of the 2026-04-03 row. Oil above $100 after stalled US-Iran talks; Iran seizes two container ships in Hormuz; rupee fell for four sessions. Rupee side. Article gives about 1% weekly fall, not 2.5%, so the size is unconfirmed",rupee,https://www.brecorder.com/news/40417926,low
+2026-06-19,-2.2,not yet searched,unknown,,none
+2026-07-03,+2.2,"not found for this week; the only matching article (HDFC Sky, week ended 31 Jul 2026) shows about +1% for a different week",unknown,https://hdfcsky.com/news/rupee-posts-strongest-weekly-gain-in-four-months-ends-at-95-38-as-rbi-intervention-and-fpi-inflows-offset-geopolitical-jitters,none
+2026-11-20,-2.5,"UK October CPI 3.6% (12-month high) came in slightly below the BoE's November projection; December BoE hike odds fell from about 90% to about 80%. GBP/USD fell to 1.3082, a one-year low. Pound side; GBP/USD source only, rupee side not checked",pound,https://www.vantagemarkets.com/market-analysis/why-is-the-pound-falling-gbpusd-analysis-november-20-2026/,medium
