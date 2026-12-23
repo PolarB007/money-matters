@@ -1,0 +1,13 @@
+leg,days_after_volume,input,n,corr,p
+pound-rupee,-1,usdinr trades,474,0.0512,0.2813
+pound-rupee,-1,gbpinr trades,474,0.0409,0.3972
+pound-rupee,0,usdinr trades,473,0.0972,0.0237
+pound-rupee,0,gbpinr trades,473,0.0245,0.5735
+pound-rupee,1,usdinr trades,472,0.0267,0.5653
+pound-rupee,1,gbpinr trades,472,0.0079,0.8599
+dollar-rupee,-1,usdinr trades,474,0.0363,0.4255
+dollar-rupee,-1,gbpinr trades,474,-0.0372,0.3924
+dollar-rupee,0,usdinr trades,473,0.4175,0.0024
+dollar-rupee,0,gbpinr trades,473,0.012,0.8081
+dollar-rupee,1,usdinr trades,472,0.0573,0.247
+dollar-rupee,1,gbpinr trades,472,-0.0298,0.4846

@@ -1,0 +1,17 @@
+kind,leg,weeks,input,n,corr,p,holm
+direction,pound-rupee,1,dollar-rupee trades,89,0.0138,0.9474,1.0
+direction,pound-rupee,1,pound-rupee trades,89,-0.0513,0.5,1.0
+size,pound-rupee,1,dollar-rupee trades,89,0.0064,0.9737,1.0
+size,pound-rupee,1,pound-rupee trades,89,0.0419,0.5526,1.0
+direction,dollar-rupee,1,dollar-rupee trades,89,-0.0439,0.6053,1.0
+direction,dollar-rupee,1,pound-rupee trades,89,-0.0325,0.7632,1.0
+size,dollar-rupee,1,dollar-rupee trades,89,0.1222,0.2895,1.0
+size,dollar-rupee,1,pound-rupee trades,89,0.0365,0.7895,1.0
+direction,pound-rupee,4,dollar-rupee trades,86,-0.1824,0.3143,1.0
+direction,pound-rupee,4,pound-rupee trades,86,-0.0775,0.5714,1.0
+size,pound-rupee,4,dollar-rupee trades,86,0.0663,0.4571,1.0
+size,pound-rupee,4,pound-rupee trades,86,0.113,0.3143,1.0
+direction,dollar-rupee,4,dollar-rupee trades,86,-0.136,0.4286,1.0
+direction,dollar-rupee,4,pound-rupee trades,86,-0.0473,0.6,1.0
+size,dollar-rupee,4,dollar-rupee trades,86,-0.1003,0.3429,1.0
+size,dollar-rupee,4,pound-rupee trades,86,0.0916,0.4,1.0
