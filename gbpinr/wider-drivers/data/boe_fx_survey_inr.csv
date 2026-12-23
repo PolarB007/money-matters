@@ -1,0 +1,254 @@
+survey,sheet,instrument,pair,usd_mn_per_day
+2015-04,1.A,spot,Totala,956378.075
+2015-04,1.B,ndf,Totala,63424.175
+2015-04,1.C,forward,Totala,227959.775
+2015-04,1.D,fx_swap,Totala,1018980.1
+2015-04,1.E,currency_swap,Totala,36839.95
+2015-04,1.F,option,Totala,135309.625
+2015-10,1.A,spot,Totala,723358.8863636364
+2015-10,1.B,ndf,Totala,53646.63636363636
+2015-10,1.C,forward,Totala,199206.54545454544
+2015-10,1.D,fx_swap,Totala,999303.7272727273
+2015-10,1.E,currency_swap,Totala,34612.181818181816
+2015-10,1.F,option,Totala,102777.63636363637
+2016-04,1.A,spot,Totala,754017.1904761905
+2016-04,1.B,ndf,Totala,60325.59523809524
+2016-04,1.C,forward,Totala,214612.11904761905
+2016-04,1.D,fx_swap,Totala,1049586.8333333333
+2016-04,1.E,currency_swap,Totala,36426.59523809524
+2016-04,1.F,option,Totala,109596.21428571429
+2016-10,1.A,spot,Totala,691954.5
+2016-10,1.B,ndf,Totala,62209.92857142857
+2016-10,1.C,forward,Totala,229910.90476190476
+2016-10,1.D,fx_swap,Totala,1023856.5952380953
+2016-10,1.E,currency_swap,Totala,36373.95238095238
+2016-10,1.F,option,Totala,134532.19047619047
+2017-04,1.A,spot,Totala,722100.7222222222
+2017-04,1.B,ndf,Totala,78342.63888888889
+2017-04,1.C,forward,Totala,254204.30555555556
+2017-04,1.D,fx_swap,Totala,1165621.2083333333
+2017-04,1.E,currency_swap,Totala,40282.125
+2017-04,1.F,option,Totala,140450.66666666666
+2017-10,1.A,spot,Totala,694155.0681818182
+2017-10,1.B,ndf,Totala,90482.81818181818
+2017-10,1.C,forward,Totala,239979.44318181818
+2017-10,1.D,fx_swap,Totala,1183363.4886363635
+2017-10,1.E,currency_swap,Totala,36875.34090909091
+2017-10,1.F,option,Totala,135180.20454545456
+2018-04,1.A,spot,Totala,743132.175
+2018-04,1.B,ndf,Totala,110394.3125
+2018-04,1.C,forward,Totala,293662.45
+2018-04,1.D,fx_swap,Totala,1348804.95
+2018-04,1.E,currency_swap,Totala,38204.15
+2018-04,1.F,option,Totala,133209.725
+2018-10,1.A,spot,Totala,869845.304347826
+2018-10,1.B,ndf,Totala,120569.86956521739
+2018-10,1.C,forward,Totala,252524.94565217392
+2018-10,1.D,fx_swap,Totala,1158962.652173913
+2018-10,1.E,currency_swap,Totala,30771.17391304348
+2018-10,1.F,option,Totala,157294.13043478262
+2019-04,1.A,spot,Totala,789054.875
+2019-04,1.B,ndf,Totala,119486.3
+2019-04,1.C,forward,Totala,281977.35
+2019-04,1.D,fx_swap,Totala,1447025.3875
+2019-04,1.E,currency_swap,Totala,25563.525
+2019-04,1.F,option,Totala,158170.525
+2019-10,1.A,spot,Totala,753985.0108695652
+2019-10,1.B,ndf,Totala,131635.41304347827
+2019-10,1.C,forward,Totala,311272.3152173913
+2019-10,1.D,fx_swap,Totala,1493464.108695652
+2019-10,1.E,currency_swap,Totala,42412.358695652176
+2019-10,1.F,option,Totala,147982.94565217392
+2020-04,1.A,spot,Totala,676910
+2020-04,1.B,ndf,Totala,109861
+2020-04,1.C,forward,Totala,272049
+2020-04,1.D,fx_swap,Totala,1202185
+2020-04,1.E,currency_swap,Totala,26802
+2020-04,1.F,option,Totala,124104
+2020-10,1.A,spot,Totala,705565.4659090909
+2020-10,1.B,ndf,Totala,108248.65909090909
+2020-10,1.C,forward,Totala,283088.7272727273
+2020-10,1.D,fx_swap,Totala,1332818.375
+2020-10,1.E,currency_swap,Totala,25100.81818181818
+2020-10,1.F,option,Totala,127406.625
+2021-04,1.A,spot,Totala,805248.15
+2021-04,1.B,ndf,Totala,132620.2625
+2021-04,1.C,forward,Totala,318169.4125
+2021-04,1.D,fx_swap,Totala,1526512.3
+2021-04,1.E,currency_swap,Totala,37464.95
+2021-04,1.F,option,Totala,127877
+2021-10,1.A,spot,Totala,729759.1904761905
+2021-10,1.B,ndf,Totala,126656.80952380953
+2021-10,1.C,forward,Totala,326179.5595238095
+2021-10,1.D,fx_swap,Totala,1428242.1547619049
+2021-10,1.E,currency_swap,Totala,27938.380952380954
+2021-10,1.F,option,Totala,117915.47619047618
+2022-04,1.A,spot,Totala,884231.3947368421
+2022-04,1.B,ndf,Totala,135666.57894736843
+2022-04,1.C,forward,Totala,368826.5789473684
+2022-04,1.D,fx_swap,Totala,1685752.894736842
+2022-04,1.E,currency_swap,Totala,26423.657894736843
+2022-04,1.F,option,Totala,170404.97368421053
+2022-10,1.A,spot,Totala,908836.0595238095
+2022-10,1.B,ndf,Totala,149917.33333333334
+2022-10,1.C,forward,Totala,309909.0595238095
+2022-10,1.D,fx_swap,Totala,1333032.8095238095
+2022-10,1.E,currency_swap,Totala,38548.78571428572
+2022-10,1.F,option,Totala,166003.70238095237
+2023-04,1.A,spot,Total,876259.0694444445
+2023-04,1.B,ndf,Total,151287.29166666666
+2023-04,1.C,forward,Total,442164.30555555556
+2023-04,1.D,fx_swap,Total,1446928.1527777778
+2023-04,1.E,currency_swap,Total,35880.333333333336
+2023-04,1.F,option,Total,164531.58333333334
+2023-10,1.A,spot,USD vs GBP,80146
+2023-10,1.A,spot,USD vs INR,6304
+2023-10,1.A,spot,EUR vs INR,73
+2023-10,1.A,spot,GBP vs INR,4
+2023-10,1.A,spot,Total,862902
+2023-10,1.B,ndf,USD vs INR,32479
+2023-10,1.B,ndf,USD vs GBP,3072
+2023-10,1.B,ndf,GBP versus all currencies,130
+2023-10,1.B,ndf,Total,166459
+2023-10,1.C,forward,USD vs GBP,42484
+2023-10,1.C,forward,USD vs INR,62
+2023-10,1.C,forward,EUR vs INR,0
+2023-10,1.C,forward,GBP vs INR,0
+2023-10,1.C,forward,Total,339347
+2023-10,1.D,fx_swap,USD vs GBP,225141
+2023-10,1.D,fx_swap,USD vs INR,31
+2023-10,1.D,fx_swap,EUR vs INR,2
+2023-10,1.D,fx_swap,GBP vs INR,0
+2023-10,1.D,fx_swap,Total,1349921
+2023-10,1.E,currency_swap,USD vs GBP,7380
+2023-10,1.E,currency_swap,USD vs INR,85
+2023-10,1.E,currency_swap,EUR vs INR,0
+2023-10,1.E,currency_swap,GBP vs INR,0
+2023-10,1.E,currency_swap,Total,36031
+2023-10,1.F,option,USD vs GBP,11822
+2023-10,1.F,option,USD vs INR,1654
+2023-10,1.F,option,EUR vs INR,3
+2023-10,1.F,option,GBP vs INR,0
+2023-10,1.F,option,Total,173417
+2024-04,1.A,spot,Total,985029.9880952381
+2024-04,1.B,ndf,Total,196406.20238095237
+2024-04,1.C,forward,Total,376434.88095238095
+2024-04,1.D,fx_swap,Total,1521089.75
+2024-04,1.E,currency_swap,Total,36451.142857142855
+2024-04,1.F,option,Total,236062.83333333334
+2024-10,1.A,spot,USD vs GBP,83093
+2024-10,1.A,spot,USD vs INR,7867
+2024-10,1.A,spot,EUR vs INR,80
+2024-10,1.A,spot,GBP vs INR,33
+2024-10,1.A,spot,Total,908748
+2024-10,1.B,ndf,USD vs INR,32137
+2024-10,1.B,ndf,USD vs GBP,3793
+2024-10,1.B,ndf,GBP versus all currencies,207
+2024-10,1.B,ndf,Total,177465
+2024-10,1.C,forward,USD vs GBP,54328
+2024-10,1.C,forward,USD vs INR,90
+2024-10,1.C,forward,EUR vs INR,0
+2024-10,1.C,forward,GBP vs INR,0
+2024-10,1.C,forward,Total,428207
+2024-10,1.D,fx_swap,USD vs GBP,220490
+2024-10,1.D,fx_swap,USD vs INR,174
+2024-10,1.D,fx_swap,EUR vs INR,4
+2024-10,1.D,fx_swap,GBP vs INR,0
+2024-10,1.D,fx_swap,Total,1411583
+2024-10,1.E,currency_swap,USD vs GBP,8439
+2024-10,1.E,currency_swap,USD vs INR,3
+2024-10,1.E,currency_swap,EUR vs INR,0
+2024-10,1.E,currency_swap,GBP vs INR,0
+2024-10,1.E,currency_swap,Total,61093
+2024-10,1.F,option,USD vs GBP,10738
+2024-10,1.F,option,USD vs INR,850
+2024-10,1.F,option,EUR vs INR,18
+2024-10,1.F,option,GBP vs INR,0
+2024-10,1.F,option,Total,230092
+2025-04,1.A,spot,USD vs GBP,101646
+2025-04,1.A,spot,USD vs INR,9055
+2025-04,1.A,spot,EUR vs INR,81
+2025-04,1.A,spot,GBP vs INR,14
+2025-04,1.A,spot,Total,1293175
+2025-04,1.B,ndf,USD vs INR,42977
+2025-04,1.B,ndf,USD vs GBP,4407
+2025-04,1.B,ndf,GBP versus all currencies,220
+2025-04,1.B,ndf,Total,223499
+2025-04,1.C,forward,USD vs GBP,57395
+2025-04,1.C,forward,USD vs INR,111
+2025-04,1.C,forward,EUR vs INR,0
+2025-04,1.C,forward,GBP vs INR,1
+2025-04,1.C,forward,Total,552592
+2025-04,1.D,fx_swap,USD vs GBP,230288
+2025-04,1.D,fx_swap,USD vs INR,175
+2025-04,1.D,fx_swap,EUR vs INR,32
+2025-04,1.D,fx_swap,GBP vs INR,1
+2025-04,1.D,fx_swap,Total,1563266
+2025-04,1.E,currency_swap,USD vs GBP,7719
+2025-04,1.E,currency_swap,USD vs INR,44
+2025-04,1.E,currency_swap,EUR vs INR,0
+2025-04,1.E,currency_swap,GBP vs INR,0
+2025-04,1.E,currency_swap,Total,62186
+2025-04,1.F,option,USD vs GBP,13731
+2025-04,1.F,option,USD vs INR,2865
+2025-04,1.F,option,EUR vs INR,3
+2025-04,1.F,option,GBP vs INR,0
+2025-04,1.F,option,Total,350412
+2025-10,1.A,spot,USD vs GBP,99689
+2025-10,1.A,spot,USD vs INR,9048
+2025-10,1.A,spot,EUR vs INR,128
+2025-10,1.A,spot,GBP vs INR,14
+2025-10,1.A,spot,Total,1059220
+2025-10,1.B,ndf,USD vs INR,39452
+2025-10,1.B,ndf,USD vs GBP,4452
+2025-10,1.B,ndf,GBP versus all currencies,159
+2025-10,1.B,ndf,Total,214755
+2025-10,1.C,forward,USD vs GBP,63736
+2025-10,1.C,forward,USD vs INR,66
+2025-10,1.C,forward,EUR vs INR,0
+2025-10,1.C,forward,GBP vs INR,0
+2025-10,1.C,forward,Total,485925
+2025-10,1.D,fx_swap,USD vs GBP,290357
+2025-10,1.D,fx_swap,USD vs INR,140
+2025-10,1.D,fx_swap,EUR vs INR,0
+2025-10,1.D,fx_swap,GBP vs INR,1
+2025-10,1.D,fx_swap,Total,1840036
+2025-10,1.E,currency_swap,USD vs GBP,9415
+2025-10,1.E,currency_swap,USD vs INR,49
+2025-10,1.E,currency_swap,EUR vs INR,0
+2025-10,1.E,currency_swap,GBP vs INR,0
+2025-10,1.E,currency_swap,Total,42682
+2025-10,1.F,option,USD vs GBP,9606
+2025-10,1.F,option,USD vs INR,3347
+2025-10,1.F,option,EUR vs INR,25
+2025-10,1.F,option,GBP vs INR,0
+2025-10,1.F,option,Total,207638
+2026-04,1.A,spot,USD vs GBP,113252
+2026-04,1.A,spot,USD vs INR,5371
+2026-04,1.A,spot,EUR vs INR,4
+2026-04,1.A,spot,GBP vs INR,12
+2026-04,1.A,spot,Total,1253434
+2026-04,1.B,ndf,USD vs INR,51092
+2026-04,1.B,ndf,USD vs GBP,5135
+2026-04,1.B,ndf,GBP versus all currencies,187
+2026-04,1.B,ndf,Total,285928
+2026-04,1.C,forward,USD vs GBP,61750
+2026-04,1.C,forward,USD vs INR,71
+2026-04,1.C,forward,EUR vs INR,3
+2026-04,1.C,forward,GBP vs INR,0
+2026-04,1.C,forward,Total,535722
+2026-04,1.D,fx_swap,USD vs GBP,348047
+2026-04,1.D,fx_swap,USD vs INR,243
+2026-04,1.D,fx_swap,EUR vs INR,0
+2026-04,1.D,fx_swap,GBP vs INR,1
+2026-04,1.D,fx_swap,Total,2172022
+2026-04,1.E,currency_swap,USD vs GBP,10042
+2026-04,1.E,currency_swap,USD vs INR,13
+2026-04,1.E,currency_swap,EUR vs INR,0
+2026-04,1.E,currency_swap,GBP vs INR,0
+2026-04,1.E,currency_swap,Total,52689
+2026-04,1.F,option,USD vs GBP,14954
+2026-04,1.F,option,USD vs INR,3528
+2026-04,1.F,option,EUR vs INR,153
+2026-04,1.F,option,GBP vs INR,0
+2026-04,1.F,option,Total,309470
