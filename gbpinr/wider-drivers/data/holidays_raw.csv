@@ -1,0 +1,1331 @@
+date,country,name
+2005-01-01,IN,New Year's Day
+2005-01-01,UK,New Year's Day
+2005-01-03,UK,New Year's Day (observed)
+2005-01-05,IN,Guru Gobind Singh's Jayanti
+2005-01-14,IN,Makar Sankranti; Pongal
+2005-01-21,IN,Id-ul-Zuha (Bakrid)
+2005-01-26,IN,Republic Day
+2005-02-13,IN,Basant Panchami / Shri Panchami
+2005-02-19,IN,Shivaji's Jayanti
+2005-02-20,IN,Muharram
+2005-02-24,IN,Guru Ravi Das's Jayanti
+2005-03-05,IN,Swami Dayanand Saraswati's Jayanti
+2005-03-08,IN,Maha Shivaratri
+2005-03-25,IN,Dolyatra; Good Friday; Holika Dahan
+2005-03-25,UK,Good Friday
+2005-03-26,IN,Holi
+2005-03-28,UK,Easter Monday
+2005-04-09,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2005-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2005-04-15,IN,Bohag Bihu; Vaisakhadi
+2005-04-18,IN,Ram Navami
+2005-04-22,IN,Mahavir Jayanti; Milad-un-Nabi
+2005-05-02,UK,May Day
+2005-05-23,IN,Buddha Purnima
+2005-05-30,UK,Spring Bank Holiday
+2005-07-08,IN,Rath Yatra
+2005-08-15,IN,Independence Day
+2005-08-19,IN,Hazarat Ali's Birthday; Raksha Bandhan
+2005-08-20,IN,Parsi New Year
+2005-08-27,IN,Janmashtami (Vaishnava)
+2005-08-29,UK,Late Summer Bank Holiday
+2005-09-07,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2005-09-15,IN,Onam
+2005-10-02,IN,Mahatma Gandhi's Jayanti
+2005-10-10,IN,Dussehra (Saptami)
+2005-10-11,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2005-10-12,IN,Dussehra
+2005-10-17,IN,Maharshi Valmiki's Jayanti
+2005-10-28,IN,Jamat-Ul-Vida
+2005-10-31,IN,Deepavali (South India)
+2005-11-01,IN,Diwali (Deepavali); Naraka Chaturdashi
+2005-11-02,IN,Govardhan Puja
+2005-11-03,IN,Bhai Duj
+2005-11-04,IN,Id-ul-Fitr
+2005-11-15,IN,Guru Nanak's Jayanti
+2005-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2005-12-24,IN,Christmas Eve
+2005-12-25,IN,Christmas
+2005-12-25,UK,Christmas Day
+2005-12-26,UK,Boxing Day
+2005-12-27,UK,Christmas Day (observed)
+2006-01-01,IN,New Year's Day
+2006-01-01,UK,New Year's Day
+2006-01-02,UK,New Year's Day (observed)
+2006-01-05,IN,Guru Gobind Singh's Jayanti
+2006-01-11,IN,Id-ul-Zuha (Bakrid)
+2006-01-14,IN,Makar Sankranti; Pongal
+2006-01-26,IN,Republic Day
+2006-02-02,IN,Basant Panchami / Shri Panchami
+2006-02-09,IN,Muharram
+2006-02-13,IN,Guru Ravi Das's Jayanti
+2006-02-19,IN,Shivaji's Jayanti
+2006-02-23,IN,Swami Dayanand Saraswati's Jayanti
+2006-02-26,IN,Maha Shivaratri
+2006-03-14,IN,Dolyatra; Holika Dahan
+2006-03-15,IN,Holi
+2006-03-30,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2006-04-06,IN,Ram Navami
+2006-04-11,IN,Mahavir Jayanti; Milad-un-Nabi
+2006-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Good Friday; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2006-04-14,UK,Good Friday
+2006-04-15,IN,Bohag Bihu; Vaisakhadi
+2006-04-17,UK,Easter Monday
+2006-05-01,UK,May Day
+2006-05-13,IN,Buddha Purnima
+2006-05-29,UK,Spring Bank Holiday
+2006-06-27,IN,Rath Yatra
+2006-08-08,IN,Hazarat Ali's Birthday
+2006-08-09,IN,Raksha Bandhan
+2006-08-15,IN,Independence Day
+2006-08-16,IN,Janmashtami (Vaishnava)
+2006-08-20,IN,Parsi New Year
+2006-08-27,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2006-08-28,UK,Late Summer Bank Holiday
+2006-09-05,IN,Onam
+2006-09-29,IN,Dussehra (Saptami)
+2006-09-30,IN,Dussehra (Mahashtami)
+2006-10-01,IN,Dussehra (Mahanavami)
+2006-10-02,IN,Dussehra; Mahatma Gandhi's Jayanti
+2006-10-07,IN,Maharshi Valmiki's Jayanti
+2006-10-20,IN,Deepavali (South India); Jamat-Ul-Vida
+2006-10-21,IN,Diwali (Deepavali); Naraka Chaturdashi
+2006-10-22,IN,Govardhan Puja
+2006-10-23,IN,Bhai Duj
+2006-10-25,IN,Id-ul-Fitr
+2006-11-05,IN,Guru Nanak's Jayanti
+2006-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2006-12-24,IN,Christmas Eve
+2006-12-25,IN,Christmas
+2006-12-25,UK,Christmas Day
+2006-12-26,UK,Boxing Day
+2007-01-01,IN,Id-ul-Zuha (Bakrid); New Year's Day
+2007-01-01,UK,New Year's Day
+2007-01-05,IN,Guru Gobind Singh's Jayanti
+2007-01-15,IN,Makar Sankranti; Pongal
+2007-01-23,IN,Basant Panchami / Shri Panchami
+2007-01-26,IN,Republic Day
+2007-01-30,IN,Muharram
+2007-02-02,IN,Guru Ravi Das's Jayanti
+2007-02-12,IN,Swami Dayanand Saraswati's Jayanti
+2007-02-16,IN,Maha Shivaratri
+2007-02-19,IN,Shivaji's Jayanti
+2007-03-03,IN,Dolyatra; Holika Dahan
+2007-03-04,IN,Holi
+2007-03-19,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2007-03-26,IN,Ram Navami
+2007-03-31,IN,Mahavir Jayanti
+2007-04-01,IN,Milad-un-Nabi
+2007-04-06,IN,Good Friday
+2007-04-06,UK,Good Friday
+2007-04-08,IN,Easter Sunday
+2007-04-09,UK,Easter Monday
+2007-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2007-04-15,IN,Bohag Bihu; Vaisakhadi; Vishu
+2007-05-02,IN,Buddha Purnima
+2007-05-07,UK,May Day
+2007-05-28,UK,Spring Bank Holiday
+2007-07-16,IN,Rath Yatra
+2007-07-28,IN,Hazarat Ali's Birthday
+2007-08-15,IN,Independence Day
+2007-08-20,IN,Parsi New Year
+2007-08-26,IN,Onam
+2007-08-27,UK,Late Summer Bank Holiday
+2007-08-28,IN,Raksha Bandhan
+2007-09-03,IN,Janmashtami (Smarta)
+2007-09-04,IN,Janmashtami (Vaishnava)
+2007-09-15,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2007-10-02,IN,Mahatma Gandhi's Jayanti
+2007-10-12,IN,Jamat-Ul-Vida
+2007-10-14,IN,Id-ul-Fitr
+2007-10-18,IN,Dussehra (Saptami)
+2007-10-19,IN,Dussehra (Mahashtami)
+2007-10-20,IN,Dussehra (Mahanavami)
+2007-10-21,IN,Dussehra
+2007-10-26,IN,Maharshi Valmiki's Jayanti
+2007-11-08,IN,Deepavali (South India); Naraka Chaturdashi
+2007-11-09,IN,Diwali (Deepavali)
+2007-11-10,IN,Govardhan Puja
+2007-11-11,IN,Bhai Duj
+2007-11-24,IN,Guru Nanak's Jayanti; Guru Tegh Bahadur's Shaheedi Diwas
+2007-12-21,IN,Id-ul-Zuha (Bakrid)
+2007-12-24,IN,Christmas Eve
+2007-12-25,IN,Christmas
+2007-12-25,UK,Christmas Day
+2007-12-26,UK,Boxing Day
+2008-01-01,IN,New Year's Day
+2008-01-01,UK,New Year's Day
+2008-01-05,IN,Guru Gobind Singh's Jayanti
+2008-01-15,IN,Makar Sankranti; Pongal
+2008-01-19,IN,Muharram
+2008-01-26,IN,Republic Day
+2008-02-11,IN,Basant Panchami / Shri Panchami
+2008-02-19,IN,Shivaji's Jayanti
+2008-02-21,IN,Guru Ravi Das's Jayanti
+2008-03-02,IN,Swami Dayanand Saraswati's Jayanti
+2008-03-06,IN,Maha Shivaratri
+2008-03-21,IN,Dolyatra; Good Friday; Holika Dahan; Milad-un-Nabi
+2008-03-21,UK,Good Friday
+2008-03-22,IN,Holi
+2008-03-23,IN,Easter Sunday
+2008-03-24,UK,Easter Monday
+2008-04-06,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2008-04-13,IN,Meshadi (Tamil New Year's Day); Vaisakhi
+2008-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Ram Navami; Vaisakhadi; Vishu
+2008-04-18,IN,Mahavir Jayanti
+2008-05-05,UK,May Day
+2008-05-08,IN,Guru Rabindranath's Jayanti
+2008-05-20,IN,Buddha Purnima
+2008-05-26,UK,Spring Bank Holiday
+2008-07-04,IN,Rath Yatra
+2008-07-17,IN,Hazarat Ali's Birthday
+2008-08-15,IN,Independence Day
+2008-08-16,IN,Raksha Bandhan
+2008-08-19,IN,Parsi New Year
+2008-08-24,IN,Janmashtami (Vaishnava)
+2008-08-25,UK,Late Summer Bank Holiday
+2008-08-28,IN,Janmashtami (Smarta)
+2008-09-03,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2008-09-12,IN,Onam
+2008-09-26,IN,Jamat-Ul-Vida
+2008-10-02,IN,Id-ul-Fitr; Mahatma Gandhi's Jayanti
+2008-10-06,IN,Dussehra (Saptami)
+2008-10-07,IN,Dussehra (Mahashtami)
+2008-10-08,IN,Dussehra (Mahanavami)
+2008-10-09,IN,Dussehra
+2008-10-14,IN,Maharshi Valmiki's Jayanti
+2008-10-27,IN,Deepavali (South India); Naraka Chaturdashi
+2008-10-28,IN,Diwali (Deepavali)
+2008-10-29,IN,Govardhan Puja
+2008-10-30,IN,Bhai Duj
+2008-11-13,IN,Guru Nanak's Jayanti
+2008-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2008-12-09,IN,Id-ul-Zuha (Bakrid)
+2008-12-24,IN,Christmas Eve
+2008-12-25,IN,Christmas
+2008-12-25,UK,Christmas Day
+2008-12-26,UK,Boxing Day
+2009-01-01,IN,New Year's Day
+2009-01-01,UK,New Year's Day
+2009-01-05,IN,Guru Gobind Singh's Jayanti
+2009-01-08,IN,Muharram
+2009-01-14,IN,Makar Sankranti; Pongal
+2009-01-26,IN,Republic Day
+2009-01-31,IN,Basant Panchami / Shri Panchami
+2009-02-09,IN,Guru Ravi Das's Jayanti
+2009-02-19,IN,Shivaji's Jayanti
+2009-02-22,IN,Swami Dayanand Saraswati's Jayanti
+2009-02-23,IN,Maha Shivaratri
+2009-03-10,IN,Dolyatra; Holika Dahan; Milad-un-Nabi
+2009-03-11,IN,Holi
+2009-03-27,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2009-04-03,IN,Ram Navami
+2009-04-07,IN,Mahavir Jayanti
+2009-04-10,IN,Good Friday
+2009-04-10,UK,Good Friday
+2009-04-12,IN,Easter Sunday
+2009-04-13,UK,Easter Monday
+2009-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2009-04-15,IN,Bohag Bihu; Vaisakhadi
+2009-05-04,UK,May Day
+2009-05-08,IN,Buddha Purnima
+2009-05-09,IN,Guru Rabindranath's Jayanti
+2009-05-25,UK,Spring Bank Holiday
+2009-06-24,IN,Rath Yatra
+2009-07-07,IN,Hazarat Ali's Birthday
+2009-08-05,IN,Raksha Bandhan
+2009-08-14,IN,Janmashtami (Vaishnava)
+2009-08-15,IN,Independence Day
+2009-08-19,IN,Parsi New Year
+2009-08-23,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2009-08-31,UK,Late Summer Bank Holiday
+2009-09-02,IN,Onam
+2009-09-18,IN,Jamat-Ul-Vida
+2009-09-21,IN,Id-ul-Fitr
+2009-09-25,IN,Dussehra (Saptami)
+2009-09-26,IN,Dussehra (Mahashtami)
+2009-09-27,IN,Dussehra (Mahanavami)
+2009-09-28,IN,Dussehra
+2009-10-02,IN,Mahatma Gandhi's Jayanti
+2009-10-04,IN,Maharshi Valmiki's Jayanti
+2009-10-16,IN,Deepavali (South India)
+2009-10-17,IN,Diwali (Deepavali); Naraka Chaturdashi
+2009-10-18,IN,Govardhan Puja
+2009-10-19,IN,Bhai Duj
+2009-11-02,IN,Guru Nanak's Jayanti
+2009-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2009-11-28,IN,Id-ul-Zuha (Bakrid)
+2009-12-24,IN,Christmas Eve
+2009-12-25,IN,Christmas
+2009-12-25,UK,Christmas Day
+2009-12-26,UK,Boxing Day
+2009-12-28,IN,Muharram
+2009-12-28,UK,Boxing Day (observed)
+2010-01-01,IN,New Year's Day
+2010-01-01,UK,New Year's Day
+2010-01-05,IN,Guru Gobind Singh's Jayanti
+2010-01-14,IN,Makar Sankranti; Pongal
+2010-01-20,IN,Basant Panchami / Shri Panchami
+2010-01-26,IN,Republic Day
+2010-01-30,IN,Guru Ravi Das's Jayanti
+2010-02-08,IN,Swami Dayanand Saraswati's Jayanti
+2010-02-12,IN,Maha Shivaratri
+2010-02-19,IN,Shivaji's Jayanti
+2010-02-27,IN,Milad-un-Nabi
+2010-02-28,IN,Dolyatra; Holika Dahan
+2010-03-01,IN,Holi
+2010-03-16,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2010-03-24,IN,Ram Navami
+2010-04-02,IN,Good Friday
+2010-04-02,UK,Good Friday
+2010-04-04,IN,Easter Sunday
+2010-04-05,UK,Easter Monday
+2010-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2010-04-15,IN,Bohag Bihu; Vaisakhadi
+2010-04-28,IN,Mahavir Jayanti
+2010-05-03,UK,May Day
+2010-05-09,IN,Guru Rabindranath's Jayanti
+2010-05-27,IN,Buddha Purnima
+2010-05-31,UK,Spring Bank Holiday
+2010-06-26,IN,Hazarat Ali's Birthday
+2010-07-13,IN,Rath Yatra
+2010-08-15,IN,Independence Day
+2010-08-19,IN,Parsi New Year
+2010-08-23,IN,Onam
+2010-08-24,IN,Raksha Bandhan
+2010-08-30,UK,Late Summer Bank Holiday
+2010-09-02,IN,Janmashtami (Vaishnava)
+2010-09-10,IN,Jamat-Ul-Vida
+2010-09-11,IN,Ganesh Chaturthi / Vinayak Chaturthi; Id-ul-Fitr
+2010-10-02,IN,Mahatma Gandhi's Jayanti
+2010-10-14,IN,Dussehra (Saptami)
+2010-10-15,IN,Dussehra (Mahashtami)
+2010-10-16,IN,Dussehra (Mahanavami)
+2010-10-17,IN,Dussehra
+2010-10-22,IN,Maharshi Valmiki's Jayanti
+2010-11-04,IN,Deepavali (South India)
+2010-11-05,IN,Diwali (Deepavali); Naraka Chaturdashi
+2010-11-06,IN,Govardhan Puja
+2010-11-07,IN,Bhai Duj
+2010-11-17,IN,Id-ul-Zuha (Bakrid)
+2010-11-21,IN,Guru Nanak's Jayanti
+2010-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2010-12-17,IN,Muharram
+2010-12-24,IN,Christmas Eve
+2010-12-25,IN,Christmas
+2010-12-25,UK,Christmas Day
+2010-12-26,UK,Boxing Day
+2010-12-27,UK,Christmas Day (observed)
+2010-12-28,UK,Boxing Day (observed)
+2011-01-01,IN,New Year's Day
+2011-01-01,UK,New Year's Day
+2011-01-03,UK,New Year's Day (observed)
+2011-01-05,IN,Guru Gobind Singh's Jayanti
+2011-01-15,IN,Makar Sankranti; Pongal
+2011-01-26,IN,Republic Day
+2011-02-08,IN,Basant Panchami / Shri Panchami
+2011-02-16,IN,Milad-un-Nabi
+2011-02-18,IN,Guru Ravi Das's Jayanti
+2011-02-19,IN,Shivaji's Jayanti
+2011-02-27,IN,Swami Dayanand Saraswati's Jayanti
+2011-03-02,IN,Maha Shivaratri
+2011-03-19,IN,Dolyatra; Holika Dahan
+2011-03-20,IN,Holi
+2011-04-04,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2011-04-12,IN,Ram Navami
+2011-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2011-04-15,IN,Bohag Bihu; Vaisakhadi
+2011-04-16,IN,Mahavir Jayanti
+2011-04-22,IN,Good Friday
+2011-04-22,UK,Good Friday
+2011-04-24,IN,Easter Sunday
+2011-04-25,UK,Easter Monday
+2011-04-29,UK,Wedding of William and Catherine
+2011-05-02,UK,May Day
+2011-05-09,IN,Guru Rabindranath's Jayanti
+2011-05-17,IN,Buddha Purnima
+2011-05-30,UK,Spring Bank Holiday
+2011-06-16,IN,Hazarat Ali's Birthday
+2011-07-03,IN,Rath Yatra
+2011-08-13,IN,Raksha Bandhan
+2011-08-15,IN,Independence Day
+2011-08-19,IN,Parsi New Year
+2011-08-22,IN,Janmashtami (Vaishnava)
+2011-08-26,IN,Jamat-Ul-Vida
+2011-08-29,UK,Late Summer Bank Holiday
+2011-08-31,IN,Id-ul-Fitr
+2011-09-01,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2011-09-09,IN,Onam
+2011-10-02,IN,Mahatma Gandhi's Jayanti
+2011-10-03,IN,Dussehra (Saptami)
+2011-10-04,IN,Dussehra (Mahashtami)
+2011-10-05,IN,Dussehra (Mahanavami)
+2011-10-06,IN,Dussehra
+2011-10-11,IN,Maharshi Valmiki's Jayanti
+2011-10-25,IN,Deepavali (South India)
+2011-10-26,IN,Diwali (Deepavali); Naraka Chaturdashi
+2011-10-27,IN,Govardhan Puja
+2011-10-28,IN,Bhai Duj
+2011-11-01,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2011-11-07,IN,Id-ul-Zuha (Bakrid)
+2011-11-10,IN,Guru Nanak's Jayanti
+2011-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2011-12-06,IN,Muharram
+2011-12-24,IN,Christmas Eve
+2011-12-25,IN,Christmas
+2011-12-25,UK,Christmas Day
+2011-12-26,UK,Boxing Day
+2011-12-27,UK,Christmas Day (observed)
+2011-12-31,IN,Guru Gobind Singh's Jayanti
+2012-01-01,IN,New Year's Day
+2012-01-01,UK,New Year's Day
+2012-01-02,UK,New Year's Day (observed)
+2012-01-05,IN,Guru Gobind Singh's Jayanti
+2012-01-15,IN,Makar Sankranti; Pongal
+2012-01-26,IN,Republic Day
+2012-01-28,IN,Basant Panchami / Shri Panchami
+2012-02-05,IN,Milad-un-Nabi
+2012-02-07,IN,Guru Ravi Das's Jayanti
+2012-02-16,IN,Swami Dayanand Saraswati's Jayanti
+2012-02-19,IN,Shivaji's Jayanti
+2012-02-20,IN,Maha Shivaratri
+2012-03-07,IN,Holika Dahan
+2012-03-08,IN,Holi
+2012-03-23,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2012-04-01,IN,Ram Navami
+2012-04-05,IN,Mahavir Jayanti
+2012-04-06,IN,Good Friday
+2012-04-06,UK,Good Friday
+2012-04-08,IN,Easter Sunday
+2012-04-09,UK,Easter Monday
+2012-04-13,IN,Vaisakhi
+2012-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhadi; Vishu
+2012-05-06,IN,Buddha Purnima
+2012-05-07,UK,May Day
+2012-05-08,IN,Guru Rabindranath's Jayanti
+2012-06-04,IN,Hazarat Ali's Birthday
+2012-06-04,UK,Spring Bank Holiday
+2012-06-05,UK,Diamond Jubilee of Elizabeth II
+2012-06-21,IN,Rath Yatra
+2012-08-02,IN,Raksha Bandhan
+2012-08-10,IN,Janmashtami (Vaishnava)
+2012-08-15,IN,Independence Day
+2012-08-17,IN,Jamat-Ul-Vida
+2012-08-18,IN,Parsi New Year
+2012-08-20,IN,Id-ul-Fitr
+2012-08-21,IN,Vinayak Chaturthi
+2012-08-27,UK,Late Summer Bank Holiday
+2012-08-29,IN,Onam
+2012-09-19,IN,Ganesh Chaturthi
+2012-10-02,IN,Mahatma Gandhi's Jayanti
+2012-10-21,IN,Dussehra (Saptami)
+2012-10-22,IN,Dussehra (Mahashtami)
+2012-10-23,IN,Dussehra (Mahanavami)
+2012-10-24,IN,Dussehra
+2012-10-27,IN,Id-ul-Zuha (Bakrid)
+2012-10-29,IN,Maharshi Valmiki's Jayanti
+2012-11-02,IN,Karaka Chaturthi (Karwa Chouth)
+2012-11-12,IN,Deepavali (South India); Naraka Chaturdashi
+2012-11-13,IN,Diwali (Deepavali)
+2012-11-14,IN,Govardhan Puja
+2012-11-15,IN,Bhai Duj
+2012-11-19,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2012-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2012-11-25,IN,Muharram
+2012-11-28,IN,Guru Nanak's Jayanti
+2012-12-24,IN,Christmas Eve
+2012-12-25,IN,Christmas
+2012-12-25,UK,Christmas Day
+2012-12-26,UK,Boxing Day
+2013-01-01,IN,New Year's Day
+2013-01-01,UK,New Year's Day
+2013-01-14,IN,Makar Sankranti; Pongal
+2013-01-18,IN,Guru Gobind Singh's Jayanti
+2013-01-25,IN,Milad-un-Nabi
+2013-01-26,IN,Republic Day
+2013-02-14,IN,Shri Panchami
+2013-02-15,IN,Basant Panchami
+2013-02-19,IN,Shivaji's Jayanti
+2013-02-23,IN,Swami Dayanand Saraswati's Jayanti
+2013-02-25,IN,Guru Ravi Das's Jayanti
+2013-03-10,IN,Maha Shivaratri
+2013-03-26,IN,Holika Dahan
+2013-03-27,IN,Holi
+2013-03-29,IN,Good Friday
+2013-03-29,UK,Good Friday
+2013-03-31,IN,Easter Sunday
+2013-04-01,UK,Easter Monday
+2013-04-11,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2013-04-13,IN,Vaisakhi
+2013-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vishu
+2013-04-15,IN,Bohag Bihu; Vaisakhadi
+2013-04-19,IN,Ram Navami
+2013-04-24,IN,Mahavir Jayanti
+2013-05-06,UK,May Day
+2013-05-09,IN,Guru Rabindranath's Jayanti
+2013-05-24,IN,Hazarat Ali's Birthday
+2013-05-25,IN,Buddha Purnima
+2013-05-27,UK,Spring Bank Holiday
+2013-07-10,IN,Rath Yatra
+2013-08-02,IN,Jamat-Ul-Vida
+2013-08-09,IN,Id-ul-Fitr
+2013-08-15,IN,Independence Day
+2013-08-18,IN,Parsi New Year
+2013-08-20,IN,Raksha Bandhan
+2013-08-26,UK,Late Summer Bank Holiday
+2013-08-28,IN,Janmashtami (Vaishnava)
+2013-09-09,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2013-09-16,IN,Onam
+2013-10-02,IN,Mahatma Gandhi's Jayanti
+2013-10-11,IN,Dussehra (Saptami)
+2013-10-12,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2013-10-13,IN,Dussehra
+2013-10-16,IN,Id-ul-Zuha (Bakrid)
+2013-10-18,IN,Maharshi Valmiki's Jayanti
+2013-10-22,IN,Karaka Chaturthi (Karwa Chouth)
+2013-11-02,IN,Deepavali (South India); Naraka Chaturdashi
+2013-11-03,IN,Diwali (Deepavali)
+2013-11-04,IN,Govardhan Puja
+2013-11-05,IN,Bhai Duj
+2013-11-08,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2013-11-14,IN,Muharram
+2013-11-17,IN,Guru Nanak's Jayanti
+2013-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2013-12-24,IN,Christmas Eve
+2013-12-25,IN,Christmas
+2013-12-25,UK,Christmas Day
+2013-12-26,UK,Boxing Day
+2014-01-01,IN,New Year's Day
+2014-01-01,UK,New Year's Day
+2014-01-07,IN,Guru Gobind Singh's Jayanti
+2014-01-14,IN,Makar Sankranti; Milad-un-Nabi; Pongal
+2014-01-26,IN,Republic Day
+2014-02-04,IN,Basant Panchami / Shri Panchami
+2014-02-14,IN,Guru Ravi Das's Jayanti
+2014-02-19,IN,Shivaji's Jayanti
+2014-02-24,IN,Swami Dayanand Saraswati's Jayanti
+2014-02-27,IN,Maha Shivaratri
+2014-03-16,IN,Holika Dahan
+2014-03-17,IN,Holi
+2014-03-31,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2014-04-08,IN,Ram Navami
+2014-04-13,IN,Mahavir Jayanti
+2014-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2014-04-15,IN,Bohag Bihu; Vaisakhadi; Vishu
+2014-04-18,IN,Good Friday
+2014-04-18,UK,Good Friday
+2014-04-20,IN,Easter Sunday
+2014-04-21,UK,Easter Monday
+2014-05-05,UK,May Day
+2014-05-09,IN,Guru Rabindranath's Jayanti
+2014-05-13,IN,Hazarat Ali's Birthday
+2014-05-14,IN,Buddha Purnima
+2014-05-26,UK,Spring Bank Holiday
+2014-06-29,IN,Rath Yatra
+2014-07-25,IN,Jamat-Ul-Vida
+2014-07-29,IN,Id-ul-Fitr
+2014-08-10,IN,Raksha Bandhan
+2014-08-15,IN,Independence Day
+2014-08-18,IN,Janmashtami (Vaishnava); Parsi New Year
+2014-08-25,UK,Late Summer Bank Holiday
+2014-08-29,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2014-09-07,IN,Onam
+2014-10-01,IN,Dussehra (Saptami)
+2014-10-02,IN,Dussehra (Mahanavami); Dussehra (Mahashtami); Mahatma Gandhi's Jayanti
+2014-10-03,IN,Dussehra
+2014-10-06,IN,Id-ul-Zuha (Bakrid)
+2014-10-08,IN,Maharshi Valmiki's Jayanti
+2014-10-11,IN,Karaka Chaturthi (Karwa Chouth)
+2014-10-22,IN,Deepavali (South India); Naraka Chaturdashi
+2014-10-23,IN,Diwali (Deepavali)
+2014-10-24,IN,Govardhan Puja
+2014-10-25,IN,Bhai Duj
+2014-10-29,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2014-11-04,IN,Muharram
+2014-11-06,IN,Guru Nanak's Jayanti
+2014-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2014-12-24,IN,Christmas Eve
+2014-12-25,IN,Christmas
+2014-12-25,UK,Christmas Day
+2014-12-26,UK,Boxing Day
+2015-01-01,IN,New Year's Day
+2015-01-01,UK,New Year's Day
+2015-01-04,IN,Milad-un-Nabi
+2015-01-05,IN,Guru Gobind Singh's Jayanti
+2015-01-15,IN,Makar Sankranti; Pongal
+2015-01-24,IN,Basant Panchami / Shri Panchami
+2015-01-26,IN,Republic Day
+2015-02-03,IN,Guru Ravi Das's Jayanti
+2015-02-14,IN,Swami Dayanand Saraswati's Jayanti
+2015-02-17,IN,Maha Shivaratri
+2015-02-19,IN,Shivaji's Jayanti
+2015-03-05,IN,Holika Dahan
+2015-03-06,IN,Holi
+2015-03-21,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2015-03-28,IN,Ram Navami
+2015-04-02,IN,Mahavir Jayanti
+2015-04-03,IN,Good Friday
+2015-04-03,UK,Good Friday
+2015-04-05,IN,Easter Sunday
+2015-04-06,UK,Easter Monday
+2015-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2015-04-15,IN,Bohag Bihu; Vaisakhadi; Vishu
+2015-05-03,IN,Hazarat Ali's Birthday
+2015-05-04,IN,Buddha Purnima
+2015-05-04,UK,May Day
+2015-05-09,IN,Guru Rabindranath's Jayanti
+2015-05-25,UK,Spring Bank Holiday
+2015-07-17,IN,Jamat-Ul-Vida
+2015-07-18,IN,Id-ul-Fitr; Rath Yatra
+2015-08-15,IN,Independence Day
+2015-08-18,IN,Parsi New Year
+2015-08-28,IN,Onam
+2015-08-29,IN,Raksha Bandhan
+2015-08-31,UK,Late Summer Bank Holiday
+2015-09-05,IN,Janmashtami (Vaishnava)
+2015-09-17,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2015-09-25,IN,Id-ul-Zuha (Bakrid)
+2015-10-02,IN,Mahatma Gandhi's Jayanti
+2015-10-20,IN,Dussehra (Saptami)
+2015-10-21,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2015-10-22,IN,Dussehra
+2015-10-24,IN,Muharram
+2015-10-27,IN,Maharshi Valmiki's Jayanti
+2015-10-30,IN,Karaka Chaturthi (Karwa Chouth)
+2015-11-10,IN,Deepavali (South India); Naraka Chaturdashi
+2015-11-11,IN,Diwali (Deepavali)
+2015-11-12,IN,Govardhan Puja
+2015-11-13,IN,Bhai Duj
+2015-11-17,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2015-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2015-11-25,IN,Guru Nanak's Jayanti
+2015-12-24,IN,Christmas Eve; Milad-un-Nabi
+2015-12-25,IN,Christmas
+2015-12-25,UK,Christmas Day
+2015-12-26,UK,Boxing Day
+2015-12-28,UK,Boxing Day (observed)
+2016-01-01,IN,New Year's Day
+2016-01-01,UK,New Year's Day
+2016-01-15,IN,Makar Sankranti; Pongal
+2016-01-16,IN,Guru Gobind Singh's Jayanti
+2016-01-26,IN,Republic Day
+2016-02-12,IN,Basant Panchami / Shri Panchami
+2016-02-19,IN,Shivaji's Jayanti
+2016-02-22,IN,Guru Ravi Das's Jayanti
+2016-03-04,IN,Swami Dayanand Saraswati's Jayanti
+2016-03-07,IN,Maha Shivaratri
+2016-03-23,IN,Dolyatra; Holika Dahan
+2016-03-24,IN,Holi
+2016-03-25,IN,Good Friday
+2016-03-25,UK,Good Friday
+2016-03-27,IN,Easter Sunday
+2016-03-28,UK,Easter Monday
+2016-04-08,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2016-04-13,IN,Vaisakhi
+2016-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhadi; Vishu
+2016-04-15,IN,Ram Navami
+2016-04-20,IN,Mahavir Jayanti
+2016-04-21,IN,Hazarat Ali's Birthday
+2016-05-02,UK,May Day
+2016-05-08,IN,Guru Rabindranath's Jayanti
+2016-05-21,IN,Buddha Purnima
+2016-05-30,UK,Spring Bank Holiday
+2016-07-01,IN,Jamat-Ul-Vida
+2016-07-06,IN,Id-ul-Fitr; Rath Yatra
+2016-08-15,IN,Independence Day
+2016-08-17,IN,Parsi New Year
+2016-08-18,IN,Raksha Bandhan
+2016-08-25,IN,Janmashtami (Vaishnava)
+2016-08-29,UK,Late Summer Bank Holiday
+2016-09-05,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2016-09-12,IN,Id-ul-Zuha (Bakrid)
+2016-09-14,IN,Onam
+2016-10-02,IN,Mahatma Gandhi's Jayanti
+2016-10-08,IN,Dussehra (Saptami)
+2016-10-09,IN,Dussehra (Mahashtami)
+2016-10-10,IN,Dussehra (Mahanavami)
+2016-10-11,IN,Dussehra
+2016-10-12,IN,Muharram
+2016-10-16,IN,Maharshi Valmiki's Jayanti
+2016-10-19,IN,Karaka Chaturthi (Karwa Chouth)
+2016-10-29,IN,Deepavali (South India); Naraka Chaturdashi
+2016-10-30,IN,Diwali (Deepavali)
+2016-10-31,IN,Govardhan Puja
+2016-11-01,IN,Bhai Duj
+2016-11-06,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2016-11-14,IN,Guru Nanak's Jayanti
+2016-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2016-12-13,IN,Milad-un-Nabi
+2016-12-24,IN,Christmas Eve
+2016-12-25,IN,Christmas
+2016-12-25,UK,Christmas Day
+2016-12-26,UK,Boxing Day
+2016-12-27,UK,Christmas Day (observed)
+2017-01-01,IN,New Year's Day
+2017-01-01,UK,New Year's Day
+2017-01-02,UK,New Year's Day (observed)
+2017-01-05,IN,Guru Gobind Singh's Jayanti
+2017-01-14,IN,Makar Sankranti; Pongal
+2017-01-26,IN,Republic Day
+2017-02-01,IN,Basant Panchami / Shri Panchami
+2017-02-10,IN,Guru Ravi Das's Jayanti
+2017-02-19,IN,Shivaji's Jayanti
+2017-02-21,IN,Swami Dayanand Saraswati's Jayanti
+2017-02-24,IN,Maha Shivaratri
+2017-03-12,IN,Dolyatra; Holika Dahan
+2017-03-13,IN,Holi
+2017-03-28,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2017-04-04,IN,Ram Navami
+2017-04-09,IN,Mahavir Jayanti
+2017-04-11,IN,Hazarat Ali's Birthday
+2017-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Good Friday; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2017-04-14,UK,Good Friday
+2017-04-15,IN,Bohag Bihu; Vaisakhadi
+2017-04-16,IN,Easter Sunday
+2017-04-17,UK,Easter Monday
+2017-05-01,UK,May Day
+2017-05-09,IN,Guru Rabindranath's Jayanti
+2017-05-10,IN,Buddha Purnima
+2017-05-29,UK,Spring Bank Holiday
+2017-06-23,IN,Jamat-Ul-Vida
+2017-06-25,IN,Rath Yatra
+2017-06-26,IN,Id-ul-Fitr
+2017-08-07,IN,Raksha Bandhan
+2017-08-15,IN,Independence Day; Janmashtami (Vaishnava)
+2017-08-17,IN,Parsi New Year
+2017-08-25,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2017-08-28,UK,Late Summer Bank Holiday
+2017-09-02,IN,Id-ul-Zuha (Bakrid)
+2017-09-04,IN,Onam
+2017-09-27,IN,Dussehra (Saptami)
+2017-09-28,IN,Dussehra (Mahashtami)
+2017-09-29,IN,Dussehra (Mahanavami)
+2017-09-30,IN,Dussehra
+2017-10-01,IN,Muharram
+2017-10-02,IN,Mahatma Gandhi's Jayanti
+2017-10-05,IN,Maharshi Valmiki's Jayanti
+2017-10-08,IN,Karaka Chaturthi (Karwa Chouth)
+2017-10-18,IN,Deepavali (South India); Naraka Chaturdashi
+2017-10-19,IN,Diwali (Deepavali)
+2017-10-20,IN,Govardhan Puja
+2017-10-21,IN,Bhai Duj
+2017-10-26,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2017-11-04,IN,Guru Nanak's Jayanti
+2017-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2017-12-02,IN,Milad-un-Nabi
+2017-12-24,IN,Christmas Eve
+2017-12-25,IN,Christmas; Guru Gobind Singh's Jayanti
+2017-12-25,UK,Christmas Day
+2017-12-26,UK,Boxing Day
+2018-01-01,IN,New Year's Day
+2018-01-01,UK,New Year's Day
+2018-01-14,IN,Makar Sankranti; Pongal
+2018-01-22,IN,Basant Panchami / Shri Panchami
+2018-01-26,IN,Republic Day
+2018-01-31,IN,Guru Ravi Das's Jayanti
+2018-02-10,IN,Swami Dayanand Saraswati's Jayanti
+2018-02-13,IN,Maha Shivaratri
+2018-02-19,IN,Shivaji's Jayanti
+2018-03-01,IN,Dolyatra; Holika Dahan
+2018-03-02,IN,Holi
+2018-03-18,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2018-03-25,IN,Ram Navami
+2018-03-29,IN,Mahavir Jayanti
+2018-03-30,IN,Good Friday
+2018-03-30,UK,Good Friday
+2018-04-01,IN,Easter Sunday; Hazarat Ali's Birthday
+2018-04-02,UK,Easter Monday
+2018-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2018-04-15,IN,Bohag Bihu; Vaisakhadi
+2018-04-30,IN,Buddha Purnima
+2018-05-07,UK,May Day
+2018-05-09,IN,Guru Rabindranath's Jayanti
+2018-05-28,UK,Spring Bank Holiday
+2018-06-15,IN,Jamat-Ul-Vida
+2018-06-16,IN,Id-ul-Fitr
+2018-07-14,IN,Rath Yatra
+2018-08-15,IN,Independence Day
+2018-08-17,IN,Parsi New Year
+2018-08-22,IN,Id-ul-Zuha (Bakrid)
+2018-08-25,IN,Onam
+2018-08-26,IN,Raksha Bandhan
+2018-08-27,UK,Late Summer Bank Holiday
+2018-09-03,IN,Janmashtami (Vaishnava)
+2018-09-13,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2018-09-21,IN,Muharram
+2018-10-02,IN,Mahatma Gandhi's Jayanti
+2018-10-16,IN,Dussehra (Saptami)
+2018-10-17,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2018-10-19,IN,Dussehra
+2018-10-24,IN,Maharshi Valmiki's Jayanti
+2018-10-27,IN,Karaka Chaturthi (Karwa Chouth)
+2018-11-06,IN,Deepavali (South India); Naraka Chaturdashi
+2018-11-07,IN,Diwali (Deepavali)
+2018-11-08,IN,Govardhan Puja
+2018-11-09,IN,Bhai Duj
+2018-11-13,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2018-11-21,IN,Milad-un-Nabi
+2018-11-23,IN,Guru Nanak's Jayanti
+2018-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2018-12-24,IN,Christmas Eve
+2018-12-25,IN,Christmas
+2018-12-25,UK,Christmas Day
+2018-12-26,UK,Boxing Day
+2019-01-01,IN,New Year's Day
+2019-01-01,UK,New Year's Day
+2019-01-13,IN,Guru Gobind Singh's Jayanti
+2019-01-15,IN,Makar Sankranti; Pongal
+2019-01-26,IN,Republic Day
+2019-02-09,IN,Basant Panchami / Shri Panchami
+2019-02-19,IN,Guru Ravi Das's Jayanti; Shivaji's Jayanti
+2019-03-01,IN,Swami Dayanand Saraswati's Jayanti
+2019-03-04,IN,Maha Shivaratri
+2019-03-20,IN,Dolyatra; Holika Dahan
+2019-03-21,IN,Hazarat Ali's Birthday; Holi
+2019-04-06,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2019-04-13,IN,Ram Navami
+2019-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2019-04-15,IN,Bohag Bihu; Vaisakhadi
+2019-04-17,IN,Mahavir Jayanti
+2019-04-19,IN,Good Friday
+2019-04-19,UK,Good Friday
+2019-04-21,IN,Easter Sunday
+2019-04-22,UK,Easter Monday
+2019-05-06,UK,May Day
+2019-05-09,IN,Guru Rabindranath's Jayanti
+2019-05-18,IN,Buddha Purnima
+2019-05-27,UK,Spring Bank Holiday
+2019-05-31,IN,Jamat-Ul-Vida
+2019-06-05,IN,Id-ul-Fitr
+2019-07-04,IN,Rath Yatra
+2019-08-12,IN,Id-ul-Zuha (Bakrid)
+2019-08-15,IN,Independence Day; Raksha Bandhan
+2019-08-17,IN,Parsi New Year
+2019-08-24,IN,Janmashtami (Vaishnava)
+2019-08-26,UK,Late Summer Bank Holiday
+2019-09-02,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2019-09-10,IN,Muharram
+2019-09-11,IN,Onam
+2019-10-02,IN,Mahatma Gandhi's Jayanti
+2019-10-05,IN,Dussehra (Saptami)
+2019-10-06,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2019-10-08,IN,Dussehra
+2019-10-13,IN,Maharshi Valmiki's Jayanti
+2019-10-17,IN,Karaka Chaturthi (Karwa Chouth)
+2019-10-27,IN,Diwali (Deepavali); Naraka Chaturdashi
+2019-10-28,IN,Govardhan Puja
+2019-10-29,IN,Bhai Duj
+2019-11-02,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2019-11-10,IN,Milad-un-Nabi
+2019-11-12,IN,Guru Nanak's Jayanti
+2019-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2019-12-24,IN,Christmas Eve
+2019-12-25,IN,Christmas
+2019-12-25,UK,Christmas Day
+2019-12-26,UK,Boxing Day
+2020-01-01,IN,New Year's Day
+2020-01-01,UK,New Year's Day
+2020-01-02,IN,Guru Gobind Singh's Jayanti
+2020-01-14,IN,Lohri
+2020-01-15,IN,Makar Sankranti; Pongal
+2020-01-26,IN,Republic Day
+2020-01-29,IN,Basant Panchami / Shri Panchami
+2020-02-09,IN,Guru Ravi Das's Jayanti
+2020-02-18,IN,Swami Dayanand Saraswati's Jayanti
+2020-02-19,IN,Shivaji's Jayanti
+2020-02-21,IN,Maha Shivaratri
+2020-03-09,IN,Dolyatra; Hazarat Ali's Birthday; Holika Dahan
+2020-03-10,IN,Holi
+2020-03-25,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2020-04-02,IN,Ram Navami
+2020-04-06,IN,Mahavir Jayanti
+2020-04-10,IN,Good Friday
+2020-04-10,UK,Good Friday
+2020-04-12,IN,Easter Sunday
+2020-04-13,IN,Vaisakhi
+2020-04-13,UK,Easter Monday
+2020-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhadi; Vishu
+2020-05-07,IN,Buddha Purnima
+2020-05-08,IN,Guru Rabindranath's Jayanti
+2020-05-08,UK,May Day
+2020-05-22,IN,Jamat-Ul-Vida
+2020-05-25,IN,Id-ul-Fitr
+2020-05-25,UK,Spring Bank Holiday
+2020-06-23,IN,Rath Yatra
+2020-08-01,IN,Id-ul-Zuha (Bakrid)
+2020-08-03,IN,Raksha Bandhan
+2020-08-11,IN,Janmashtami (Smarta)
+2020-08-12,IN,Janmashtami (Vaishnava)
+2020-08-15,IN,Independence Day
+2020-08-16,IN,Parsi New Year
+2020-08-22,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2020-08-30,IN,Muharram
+2020-08-31,IN,Onam
+2020-08-31,UK,Late Summer Bank Holiday
+2020-10-02,IN,Mahatma Gandhi's Jayanti
+2020-10-22,IN,Dussehra (Saptami)
+2020-10-23,IN,Dussehra (Mahashtami)
+2020-10-24,IN,Dussehra (Mahanavami)
+2020-10-25,IN,Dussehra
+2020-10-30,IN,Milad-un-Nabi
+2020-10-31,IN,Maharshi Valmiki's Jayanti
+2020-11-04,IN,Karaka Chaturthi (Karwa Chouth)
+2020-11-14,IN,Diwali (Deepavali); Naraka Chaturdashi
+2020-11-15,IN,Govardhan Puja
+2020-11-16,IN,Bhai Duj
+2020-11-20,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2020-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2020-11-30,IN,Guru Nanak's Jayanti
+2020-12-24,IN,Christmas Eve
+2020-12-25,IN,Christmas
+2020-12-25,UK,Christmas Day
+2020-12-26,UK,Boxing Day
+2020-12-28,UK,Boxing Day (observed)
+2021-01-01,IN,New Year's Day
+2021-01-01,UK,New Year's Day
+2021-01-13,IN,Lohri
+2021-01-14,IN,Magh Bihu; Makar Sankranti; Pongal
+2021-01-20,IN,Guru Gobind Singh's Jayanti
+2021-01-26,IN,Republic Day
+2021-02-16,IN,Basant Panchami / Shri Panchami
+2021-02-19,IN,Shivaji's Jayanti
+2021-02-26,IN,Hazarat Ali's Birthday
+2021-02-27,IN,Guru Ravi Das's Jayanti
+2021-03-08,IN,Swami Dayanand Saraswati's Jayanti
+2021-03-11,IN,Maha Shivaratri
+2021-03-28,IN,Dolyatra; Holika Dahan
+2021-03-29,IN,Holi
+2021-04-02,IN,Good Friday
+2021-04-02,UK,Good Friday
+2021-04-04,IN,Easter Sunday
+2021-04-05,UK,Easter Monday
+2021-04-13,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2021-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi; Vishu
+2021-04-15,IN,Bohag Bihu; Vaisakhadi
+2021-04-21,IN,Ram Navami
+2021-04-25,IN,Mahavir Jayanti
+2021-05-03,UK,May Day
+2021-05-07,IN,Jamat-Ul-Vida
+2021-05-09,IN,Guru Rabindranath's Jayanti
+2021-05-14,IN,Id-ul-Fitr
+2021-05-26,IN,Buddha Purnima
+2021-05-31,UK,Spring Bank Holiday
+2021-07-12,IN,Rath Yatra
+2021-07-21,IN,Id-ul-Zuha (Bakrid)
+2021-08-15,IN,Independence Day
+2021-08-16,IN,Parsi New Year
+2021-08-19,IN,Muharram
+2021-08-21,IN,Onam
+2021-08-22,IN,Raksha Bandhan
+2021-08-30,IN,Janmashtami (Smarta); Janmashtami (Vaishnava)
+2021-08-30,UK,Late Summer Bank Holiday
+2021-09-10,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2021-10-02,IN,Mahatma Gandhi's Jayanti
+2021-10-12,IN,Dussehra (Saptami)
+2021-10-13,IN,Dussehra (Mahashtami)
+2021-10-14,IN,Dussehra (Mahanavami)
+2021-10-15,IN,Dussehra
+2021-10-19,IN,Milad-un-Nabi
+2021-10-20,IN,Maharshi Valmiki's Jayanti
+2021-10-24,IN,Karaka Chaturthi (Karwa Chouth)
+2021-11-04,IN,Diwali (Deepavali); Naraka Chaturdashi
+2021-11-05,IN,Govardhan Puja
+2021-11-06,IN,Bhai Duj
+2021-11-10,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2021-11-19,IN,Guru Nanak's Jayanti
+2021-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2021-12-24,IN,Christmas Eve
+2021-12-25,IN,Christmas
+2021-12-25,UK,Christmas Day
+2021-12-26,UK,Boxing Day
+2021-12-27,UK,Christmas Day (observed)
+2021-12-28,UK,Boxing Day (observed)
+2022-01-01,IN,New Year's Day
+2022-01-01,UK,New Year's Day
+2022-01-03,UK,New Year's Day (observed)
+2022-01-09,IN,Guru Gobind Singh's Jayanti
+2022-01-13,IN,Lohri
+2022-01-14,IN,Magh Bihu; Makar Sankranti; Pongal
+2022-01-26,IN,Republic Day
+2022-02-05,IN,Basant Panchami / Shri Panchami
+2022-02-15,IN,Hazarat Ali's Birthday
+2022-02-16,IN,Guru Ravi Das's Jayanti
+2022-02-19,IN,Shivaji's Jayanti
+2022-02-26,IN,Swami Dayanand Saraswati's Jayanti
+2022-03-01,IN,Maha Shivaratri
+2022-03-17,IN,Dolyatra; Holika Dahan
+2022-03-18,IN,Holi
+2022-04-02,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2022-04-10,IN,Ram Navami
+2022-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Mahavir Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2022-04-15,IN,Bohag Bihu; Good Friday; Vaisakhadi; Vishu
+2022-04-15,UK,Good Friday
+2022-04-17,IN,Easter Sunday
+2022-04-18,UK,Easter Monday
+2022-04-29,IN,Jamat-Ul-Vida
+2022-05-02,UK,May Day
+2022-05-03,IN,Id-ul-Fitr
+2022-05-09,IN,Guru Rabindranath's Jayanti
+2022-05-16,IN,Buddha Purnima
+2022-06-02,UK,Spring Bank Holiday
+2022-06-03,UK,Platinum Jubilee of Elizabeth II
+2022-07-01,IN,Rath Yatra
+2022-07-10,IN,Id-ul-Zuha (Bakrid)
+2022-08-09,IN,Muharram
+2022-08-11,IN,Raksha Bandhan
+2022-08-15,IN,Independence Day
+2022-08-16,IN,Parsi New Year
+2022-08-18,IN,Janmashtami (Smarta)
+2022-08-19,IN,Janmashtami (Vaishnava)
+2022-08-29,UK,Late Summer Bank Holiday
+2022-08-31,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2022-09-08,IN,Onam
+2022-09-19,UK,State Funeral of Queen Elizabeth II
+2022-10-02,IN,Dussehra (Saptami); Mahatma Gandhi's Jayanti
+2022-10-03,IN,Dussehra (Mahashtami)
+2022-10-04,IN,Dussehra (Mahanavami)
+2022-10-05,IN,Dussehra
+2022-10-09,IN,Maharshi Valmiki's Jayanti; Milad-un-Nabi
+2022-10-13,IN,Karaka Chaturthi (Karwa Chouth)
+2022-10-24,IN,Diwali (Deepavali); Naraka Chaturdashi
+2022-10-25,IN,Govardhan Puja
+2022-10-26,IN,Bhai Duj
+2022-10-30,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2022-11-08,IN,Guru Nanak's Jayanti
+2022-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2022-12-24,IN,Christmas Eve
+2022-12-25,IN,Christmas
+2022-12-25,UK,Christmas Day
+2022-12-26,UK,Boxing Day
+2022-12-27,UK,Christmas Day (observed)
+2022-12-29,IN,Guru Gobind Singh's Jayanti
+2023-01-01,IN,New Year's Day
+2023-01-01,UK,New Year's Day
+2023-01-02,UK,New Year's Day (observed)
+2023-01-14,IN,Magh Bihu; Makar Sankranti
+2023-01-15,IN,Pongal
+2023-01-26,IN,Basant Panchami / Shri Panchami; Republic Day
+2023-02-05,IN,Guru Ravi Das's Jayanti; Hazarat Ali's Birthday
+2023-02-15,IN,Swami Dayanand Saraswati's Jayanti
+2023-02-18,IN,Maha Shivaratri
+2023-02-19,IN,Shivaji's Jayanti
+2023-03-07,IN,Dolyatra; Holika Dahan
+2023-03-08,IN,Holi
+2023-03-22,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2023-03-30,IN,Ram Navami
+2023-04-04,IN,Mahavir Jayanti
+2023-04-07,IN,Good Friday
+2023-04-07,UK,Good Friday
+2023-04-09,IN,Easter Sunday
+2023-04-10,UK,Easter Monday
+2023-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2023-04-15,IN,Bohag Bihu; Vaisakhadi; Vishu
+2023-04-21,IN,Jamat-Ul-Vida
+2023-04-22,IN,Id-ul-Fitr
+2023-05-01,UK,May Day
+2023-05-05,IN,Buddha Purnima
+2023-05-08,UK,Coronation of Charles III
+2023-05-09,IN,Guru Rabindranath's Jayanti
+2023-05-29,UK,Spring Bank Holiday
+2023-06-20,IN,Rath Yatra
+2023-06-29,IN,Id-ul-Zuha (Bakrid)
+2023-07-29,IN,Muharram
+2023-08-15,IN,Independence Day
+2023-08-16,IN,Parsi New Year
+2023-08-20,IN,Vinayak Chaturthi
+2023-08-28,UK,Late Summer Bank Holiday
+2023-08-29,IN,Onam
+2023-08-30,IN,Raksha Bandhan
+2023-09-06,IN,Janmashtami (Smarta)
+2023-09-07,IN,Janmashtami (Vaishnava)
+2023-09-19,IN,Ganesh Chaturthi
+2023-09-28,IN,Milad-un-Nabi
+2023-10-02,IN,Mahatma Gandhi's Jayanti
+2023-10-21,IN,Dussehra (Saptami)
+2023-10-22,IN,Dussehra (Mahashtami)
+2023-10-23,IN,Dussehra (Mahanavami)
+2023-10-24,IN,Dussehra
+2023-10-28,IN,Maharshi Valmiki's Jayanti
+2023-11-01,IN,Karaka Chaturthi (Karwa Chouth)
+2023-11-12,IN,Diwali (Deepavali); Naraka Chaturdashi
+2023-11-13,IN,Govardhan Puja
+2023-11-14,IN,Bhai Duj
+2023-11-19,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2023-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2023-11-27,IN,Guru Nanak's Jayanti
+2023-12-24,IN,Christmas Eve
+2023-12-25,IN,Christmas
+2023-12-25,UK,Christmas Day
+2023-12-26,UK,Boxing Day
+2024-01-01,IN,New Year's Day
+2024-01-01,UK,New Year's Day
+2024-01-13,IN,Lohri
+2024-01-14,IN,Makar Sankranti
+2024-01-15,IN,Magh Bihu; Pongal
+2024-01-17,IN,Guru Gobind Singh's Jayanti
+2024-01-25,IN,Hazarat Ali's Birthday
+2024-01-26,IN,Republic Day
+2024-02-14,IN,Basant Panchami / Shri Panchami
+2024-02-19,IN,Shivaji's Jayanti
+2024-02-24,IN,Guru Ravi Das's Jayanti
+2024-03-06,IN,Swami Dayanand Saraswati's Jayanti
+2024-03-08,IN,Maha Shivaratri
+2024-03-24,IN,Dolyatra; Holika Dahan
+2024-03-25,IN,Holi
+2024-03-29,IN,Good Friday
+2024-03-29,UK,Good Friday
+2024-03-31,IN,Easter Sunday
+2024-04-01,UK,Easter Monday
+2024-04-05,IN,Jamat-Ul-Vida
+2024-04-09,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2024-04-11,IN,Id-ul-Fitr
+2024-04-13,IN,Vaisakhi
+2024-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhadi; Vishu
+2024-04-17,IN,Ram Navami
+2024-04-21,IN,Mahavir Jayanti
+2024-05-06,UK,May Day
+2024-05-08,IN,Guru Rabindranath's Jayanti
+2024-05-23,IN,Buddha Purnima
+2024-05-27,UK,Spring Bank Holiday
+2024-06-17,IN,Id-ul-Zuha (Bakrid)
+2024-07-07,IN,Rath Yatra
+2024-07-17,IN,Muharram
+2024-08-15,IN,Independence Day; Parsi New Year
+2024-08-19,IN,Raksha Bandhan
+2024-08-26,IN,Janmashtami (Vaishnava)
+2024-08-26,UK,Late Summer Bank Holiday
+2024-09-07,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2024-09-15,IN,Onam
+2024-09-16,IN,Milad-un-Nabi
+2024-10-02,IN,Mahatma Gandhi's Jayanti
+2024-10-10,IN,Dussehra (Saptami)
+2024-10-11,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2024-10-12,IN,Dussehra
+2024-10-17,IN,Maharshi Valmiki's Jayanti
+2024-10-20,IN,Karaka Chaturthi (Karwa Chouth)
+2024-10-31,IN,Diwali (Deepavali); Naraka Chaturdashi
+2024-11-02,IN,Govardhan Puja
+2024-11-03,IN,Bhai Duj
+2024-11-07,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2024-11-15,IN,Guru Nanak's Jayanti
+2024-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2024-12-24,IN,Christmas Eve
+2024-12-25,IN,Christmas
+2024-12-25,UK,Christmas Day
+2024-12-26,UK,Boxing Day
+2025-01-01,IN,New Year's Day
+2025-01-01,UK,New Year's Day
+2025-01-06,IN,Guru Gobind Singh's Jayanti
+2025-01-14,IN,Hazarat Ali's Birthday; Magh Bihu; Makar Sankranti; Pongal
+2025-01-26,IN,Republic Day
+2025-02-02,IN,Basant Panchami / Shri Panchami
+2025-02-12,IN,Guru Ravi Das's Jayanti
+2025-02-19,IN,Shivaji's Jayanti
+2025-02-23,IN,Swami Dayanand Saraswati's Jayanti
+2025-02-26,IN,Maha Shivaratri
+2025-03-13,IN,Dolyatra; Holika Dahan
+2025-03-14,IN,Holi
+2025-03-28,IN,Jamat-Ul-Vida
+2025-03-30,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2025-03-31,IN,Id-ul-Fitr
+2025-04-06,IN,Ram Navami
+2025-04-10,IN,Mahavir Jayanti
+2025-04-13,IN,Vaisakhi
+2025-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vishu
+2025-04-15,IN,Bohag Bihu; Vaisakhadi
+2025-04-18,IN,Good Friday
+2025-04-18,UK,Good Friday
+2025-04-20,IN,Easter Sunday
+2025-04-21,UK,Easter Monday
+2025-05-05,UK,May Day
+2025-05-09,IN,Guru Rabindranath's Jayanti
+2025-05-12,IN,Buddha Purnima
+2025-05-26,UK,Spring Bank Holiday
+2025-06-07,IN,Id-ul-Zuha (Bakrid)
+2025-06-27,IN,Rath Yatra
+2025-07-06,IN,Muharram
+2025-08-09,IN,Raksha Bandhan
+2025-08-15,IN,Independence Day; Janmashtami (Smarta); Parsi New Year
+2025-08-16,IN,Janmashtami (Vaishnava)
+2025-08-25,UK,Late Summer Bank Holiday
+2025-08-27,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2025-09-05,IN,Milad-un-Nabi; Onam
+2025-09-29,IN,Dussehra (Saptami)
+2025-09-30,IN,Dussehra (Mahashtami)
+2025-10-01,IN,Dussehra (Mahanavami)
+2025-10-02,IN,Dussehra; Mahatma Gandhi's Jayanti
+2025-10-07,IN,Maharshi Valmiki's Jayanti
+2025-10-10,IN,Karaka Chaturthi (Karwa Chouth)
+2025-10-20,IN,Diwali (Deepavali); Naraka Chaturdashi
+2025-10-22,IN,Govardhan Puja
+2025-10-23,IN,Bhai Duj
+2025-10-28,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2025-11-05,IN,Guru Nanak's Jayanti
+2025-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2025-12-24,IN,Christmas Eve
+2025-12-25,IN,Christmas
+2025-12-25,UK,Christmas Day
+2025-12-26,UK,Boxing Day
+2025-12-27,IN,Guru Gobind Singh's Jayanti
+2026-01-01,IN,New Year's Day
+2026-01-01,UK,New Year's Day
+2026-01-03,IN,Hazarat Ali's Birthday
+2026-01-14,IN,Magh Bihu; Makar Sankranti; Pongal
+2026-01-23,IN,Basant Panchami / Shri Panchami
+2026-01-26,IN,Republic Day
+2026-02-01,IN,Guru Ravi Das's Jayanti
+2026-02-12,IN,Swami Dayanand Saraswati's Jayanti
+2026-02-15,IN,Maha Shivaratri
+2026-02-19,IN,Shivaji's Jayanti
+2026-03-03,IN,Dolyatra; Holika Dahan
+2026-03-04,IN,Holi
+2026-03-19,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2026-03-20,IN,Jamat-Ul-Vida
+2026-03-21,IN,Id-ul-Fitr
+2026-03-26,IN,Ram Navami
+2026-03-31,IN,Mahavir Jayanti
+2026-04-03,IN,Good Friday
+2026-04-03,UK,Good Friday
+2026-04-05,IN,Easter Sunday
+2026-04-06,UK,Easter Monday
+2026-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2026-04-15,IN,Bohag Bihu; Vaisakhadi; Vishu
+2026-05-01,IN,Buddha Purnima
+2026-05-04,UK,May Day
+2026-05-09,IN,Guru Rabindranath's Jayanti
+2026-05-25,UK,Spring Bank Holiday
+2026-05-27,IN,Id-ul-Zuha (Bakrid)
+2026-06-26,IN,Muharram
+2026-07-16,IN,Rath Yatra
+2026-08-15,IN,Independence Day; Parsi New Year
+2026-08-26,IN,Milad-un-Nabi; Onam
+2026-08-28,IN,Raksha Bandhan
+2026-08-31,UK,Late Summer Bank Holiday
+2026-09-04,IN,Janmashtami (Vaishnava)
+2026-09-14,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2026-10-02,IN,Mahatma Gandhi's Jayanti
+2026-10-18,IN,Dussehra (Saptami)
+2026-10-19,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2026-10-20,IN,Dussehra
+2026-10-26,IN,Maharshi Valmiki's Jayanti
+2026-10-29,IN,Karaka Chaturthi (Karwa Chouth)
+2026-11-08,IN,Diwali (Deepavali); Naraka Chaturdashi
+2026-11-10,IN,Govardhan Puja
+2026-11-11,IN,Bhai Duj
+2026-11-15,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2026-11-24,IN,Guru Nanak's Jayanti; Guru Tegh Bahadur's Shaheedi Diwas
+2026-12-23,IN,Hazarat Ali's Birthday
+2026-12-24,IN,Christmas Eve
+2026-12-25,IN,Christmas
+2026-12-25,UK,Christmas Day
+2026-12-26,UK,Boxing Day
+2026-12-28,UK,Boxing Day (observed)
+2027-01-01,IN,New Year's Day
+2027-01-01,UK,New Year's Day
+2027-01-15,IN,Guru Gobind Singh's Jayanti; Magh Bihu; Makar Sankranti; Pongal
+2027-01-26,IN,Republic Day
+2027-02-11,IN,Basant Panchami / Shri Panchami
+2027-02-19,IN,Shivaji's Jayanti
+2027-02-20,IN,Guru Ravi Das's Jayanti
+2027-03-02,IN,Swami Dayanand Saraswati's Jayanti
+2027-03-05,IN,Jamat-Ul-Vida
+2027-03-06,IN,Maha Shivaratri
+2027-03-10,IN,Id-ul-Fitr
+2027-03-22,IN,Dolyatra; Holika Dahan
+2027-03-23,IN,Holi
+2027-03-26,IN,Good Friday
+2027-03-26,UK,Good Friday
+2027-03-28,IN,Easter Sunday
+2027-03-29,UK,Easter Monday
+2027-04-07,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2027-04-14,IN,Dr. B. R. Ambedkar's Jayanti; Meshadi (Tamil New Year's Day); Vaisakhi
+2027-04-15,IN,Bohag Bihu; Ram Navami; Vaisakhadi; Vishu
+2027-04-19,IN,Mahavir Jayanti
+2027-05-03,UK,May Day
+2027-05-09,IN,Guru Rabindranath's Jayanti
+2027-05-17,IN,Id-ul-Zuha (Bakrid)
+2027-05-20,IN,Buddha Purnima
+2027-05-31,UK,Spring Bank Holiday
+2027-06-16,IN,Muharram
+2027-07-05,IN,Rath Yatra
+2027-08-15,IN,Independence Day; Milad-un-Nabi; Parsi New Year
+2027-08-17,IN,Raksha Bandhan
+2027-08-25,IN,Janmashtami (Vaishnava)
+2027-08-30,UK,Late Summer Bank Holiday
+2027-09-04,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2027-09-12,IN,Onam
+2027-10-02,IN,Mahatma Gandhi's Jayanti
+2027-10-06,IN,Dussehra (Saptami)
+2027-10-07,IN,Dussehra (Mahashtami)
+2027-10-08,IN,Dussehra (Mahanavami)
+2027-10-09,IN,Dussehra
+2027-10-15,IN,Maharshi Valmiki's Jayanti
+2027-10-18,IN,Karaka Chaturthi (Karwa Chouth)
+2027-10-28,IN,Naraka Chaturdashi
+2027-10-29,IN,Diwali (Deepavali)
+2027-10-30,IN,Govardhan Puja
+2027-10-31,IN,Bhai Duj
+2027-11-04,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2027-11-14,IN,Guru Nanak's Jayanti
+2027-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2027-12-12,IN,Hazarat Ali's Birthday
+2027-12-24,IN,Christmas Eve
+2027-12-25,IN,Christmas
+2027-12-25,UK,Christmas Day
+2027-12-26,UK,Boxing Day
+2027-12-27,UK,Christmas Day (observed)
+2027-12-28,UK,Boxing Day (observed)
+2028-01-01,IN,New Year's Day
+2028-01-01,UK,New Year's Day
+2028-01-03,UK,New Year's Day (observed)
+2028-01-04,IN,Guru Gobind Singh's Jayanti
+2028-01-15,IN,Magh Bihu; Makar Sankranti; Pongal
+2028-01-26,IN,Republic Day
+2028-01-31,IN,Basant Panchami / Shri Panchami
+2028-02-10,IN,Guru Ravi Das's Jayanti
+2028-02-19,IN,Shivaji's Jayanti; Swami Dayanand Saraswati's Jayanti
+2028-02-23,IN,Maha Shivaratri
+2028-02-25,IN,Jamat-Ul-Vida (estimated)
+2028-02-27,IN,Id-ul-Fitr (estimated)
+2028-03-10,IN,Dolyatra; Holika Dahan
+2028-03-11,IN,Holi
+2028-03-27,IN,Chaitra Sukladi; Cheti Chand; Gudi Padwa; Ugadi
+2028-04-03,IN,Ram Navami
+2028-04-07,IN,Mahavir Jayanti
+2028-04-13,IN,Vaisakhi
+2028-04-14,IN,Bohag Bihu; Dr. B. R. Ambedkar's Jayanti; Good Friday; Meshadi (Tamil New Year's Day); Vaisakhadi; Vishu
+2028-04-14,UK,Good Friday
+2028-04-16,IN,Easter Sunday
+2028-04-17,UK,Easter Monday
+2028-05-01,UK,May Day
+2028-05-06,IN,Id-ul-Zuha (Bakrid) (estimated)
+2028-05-08,IN,Buddha Purnima; Guru Rabindranath's Jayanti
+2028-05-29,UK,Spring Bank Holiday
+2028-06-04,IN,Muharram (estimated)
+2028-06-24,IN,Rath Yatra
+2028-08-04,IN,Milad-un-Nabi (estimated)
+2028-08-05,IN,Raksha Bandhan
+2028-08-13,IN,Janmashtami (Vaishnava)
+2028-08-14,IN,Parsi New Year
+2028-08-15,IN,Independence Day
+2028-08-23,IN,Ganesh Chaturthi / Vinayak Chaturthi
+2028-08-28,UK,Late Summer Bank Holiday
+2028-09-01,IN,Onam
+2028-09-25,IN,Dussehra (Saptami)
+2028-09-26,IN,Dussehra (Mahanavami); Dussehra (Mahashtami)
+2028-09-27,IN,Dussehra
+2028-10-02,IN,Mahatma Gandhi's Jayanti
+2028-10-03,IN,Maharshi Valmiki's Jayanti
+2028-10-07,IN,Karaka Chaturthi (Karwa Chouth)
+2028-10-17,IN,Diwali (Deepavali); Naraka Chaturdashi
+2028-10-18,IN,Govardhan Puja
+2028-10-19,IN,Bhai Duj
+2028-10-23,IN,Pratihar Shashthi or Surya Shashthi (Chhath Puja)
+2028-11-02,IN,Guru Nanak's Jayanti
+2028-11-24,IN,Guru Tegh Bahadur's Shaheedi Diwas
+2028-12-01,IN,Hazarat Ali's Birthday (estimated)
+2028-12-24,IN,Christmas Eve
+2028-12-25,IN,Christmas
+2028-12-25,UK,Christmas Day
+2028-12-26,UK,Boxing Day

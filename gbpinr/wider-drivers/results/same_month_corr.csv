@@ -1,0 +1,39 @@
+level_0,level_1,pound-rupee,pound-dollar,dollar-rupee
+world dollar and other currencies,dv,-0.19,-0.543,0.412
+world dollar and other currencies,em,0.021,-0.45,0.593
+world dollar and other currencies,eur,0.348,0.648,-0.322
+"shares, fear and oil",sp,0.05,0.317,-0.327
+"shares, fear and oil",vix,-0.051,-0.241,0.229
+"shares, fear and oil",oil,0.073,0.237,-0.194
+"shares, fear and oil",gold,0.04,0.212,-0.209
+bonds and interest rates,us2,-0.068,-0.08,0.004
+bonds and interest rates,us10,-0.016,0.01,-0.036
+bonds and interest rates,uk5,0.089,0.055,0.056
+bonds and interest rates,uk10,0.054,0.031,0.037
+bonds and interest rates,emb,0.015,0.359,-0.427
+bonds and interest rates,hyg,0.046,0.366,-0.394
+bank shares,ib,-0.284,0.165,-0.604
+bank shares,ub,0.232,0.42,-0.2
+fund and share volumes,fxb,-0.144,-0.211,0.062
+fund and share volumes,ind,0.078,-0.008,0.119
+fund and share volumes,ib,0.068,-0.065,0.176
+fund and share volumes,ub,-0.087,-0.242,0.181
+rupee market turnover,gt,-0.108,-0.06,-0.076
+rupee market turnover,net,-0.083,-0.268,0.218
+rupee market turnover,prem,-0.082,-0.022,-0.088
+money into India,nri,0.255,0.081,0.251
+money into India,fdi,-0.107,-0.099,-0.027
+money into India,pf,-0.114,0.26,-0.474
+money into India,eq,-0.116,0.242,-0.465
+money out of India,tr,-0.181,-0.201,-0.002
+money out of India,ed,-0.204,-0.103,-0.154
+money out of India,tot,-0.241,-0.213,-0.07
+UK money flows and trade,gilt,-0.035,0.042,-0.102
+UK money flows and trade,ind,0.043,-0.057,0.13
+energy and commodity prices,PNGASEUUSDM,0.046,0.033,0.023
+energy and commodity prices,PCOALAUUSDM,-0.078,-0.038,-0.061
+energy and commodity prices,PPOILUSDM,0.122,0.251,-0.143
+festivals and season,diw,-0.037,-0.075,0.042
+festivals and season,wed,0.011,0.068,-0.07
+festivals and season,mar,-0.135,-0.113,-0.048
+festivals and season,aug,0.069,-0.006,0.104

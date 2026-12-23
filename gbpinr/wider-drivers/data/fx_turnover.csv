@@ -1,0 +1,28 @@
+year,item,value,unit,source
+2022,world total,7.5,USD tn/day,https://www.bis.org/statistics/rpfx25_fx.pdf
+2025,world total,9.595469,USD tn/day,https://www.bis.org/statistics/rpfx25_fx_annex.pdf
+2022,GBP share,12.9,% (of 200),https://www.bis.org/statistics/rpfx25_fx.pdf
+2025,GBP share,10.2,% (of 200),https://www.bis.org/statistics/rpfx25_fx.pdf
+2025,INR total (sum of instrument rows on annex; derived),184.987,USD bn/day,https://www.bis.org/statistics/rpfx25_fx_annex.pdf
+2025,INR share (derived 184.987/9595.469),1.93,% (of 200),https://www.bis.org/statistics/rpfx25_fx_annex.pdf
+2025,GBP total all instruments,981.371,USD bn/day,https://www.bis.org/statistics/rpfx25_fx_annex.pdf
+2016,"UK total turnover, April (BIS, net-gross)",2406,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2019,"UK total turnover, April (BIS, net-gross)",3576,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2022,"UK total turnover, April (BIS, net-gross)",3735,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2025,"UK total turnover, April (BIS, net-gross)",4745,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2016,GBP/USD traded in UK,306,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2019,GBP/USD traded in UK,459,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2022,GBP/USD traded in UK,532,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2025,GBP/USD traded in UK,504,USD bn/day,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2022,UK global share,38.0,%,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2025,UK global share,37.8,%,https://www.bankofengland.co.uk/-/media/boe/files/statistics/bis-survey/2025/summary-of-uk-survey-results-2025.pdf
+2013,"INR FX derivatives (excl spot), global net-net",37.5,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2025,"INR FX derivatives (excl spot), global net-net",132.1,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2013,"INR FX derivatives, Indian sales desks",15.8,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2025,"INR FX derivatives, Indian sales desks",44.2,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2013,"INR FX derivatives, UK sales desks",7.7,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2025,"INR FX derivatives, UK sales desks",49.8,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2013,USD/INR derivatives reported in India,14.0,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2025,USD/INR derivatives reported in India,38.1,USD bn/day,https://www.isda.org/a/Le6iE/Global-Trading-in-INR-Derivatives-and-the-Indian-OTC-Derivatives-Market.pdf
+2008-04,London FXJSC UK total,1815,USD bn/day,https://www.bankofengland.co.uk/markets/london-foreign-exchange-joint-standing-committee/results-of-the-semi-annual-fx-turnover-survey-april-2026
+2026-04,London FXJSC UK total,4609,USD bn/day,https://www.bankofengland.co.uk/markets/london-foreign-exchange-joint-standing-committee/results-of-the-semi-annual-fx-turnover-survey-april-2026
