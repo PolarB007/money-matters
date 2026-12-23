@@ -1,0 +1,10 @@
+{
+ "5": 7.3,
+ "21": 9.7,
+ "63": 17.3,
+ "reads": 3,
+ "model": "Claude Sonnet 5.6",
+ "driver": "world_markets",
+ "sheet_days": "16 to 21 December 2026 (the 22 December file was not out yet)",
+ "note": "Average of three separate reads. This sheet does not hold the tanker attack headlines of 22 December."
+}

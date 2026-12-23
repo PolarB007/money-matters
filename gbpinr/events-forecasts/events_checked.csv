@@ -1,0 +1,67 @@
+date,event,category,status,source_url
+2005-07-07,London transport bombings (7 July 2005),geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/7_July_2005_London_bombings
+2008-11-26,Mumbai terror attack (26-29 Nov 2008),geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/2008_Mumbai_attacks
+2011-02-15,Libya uprising begins,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/2011_Libyan_civil_war
+2014-06-10,Islamic State takes Mosul (source: 4-10 June 2014),geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Fall_of_Mosul
+2014-11-27,OPEC decides not to cut output,geopolitical_oil,confirmed,https://www.npr.org/sections/thetwo-way/2014/11/27/367013836/opec-holds-production-steady-signaling-lower-fuel-prices
+2016-09-28,India announces surgical strikes across the Line of Control,geopolitical_oil,corrected,https://en.wikipedia.org/wiki/2016_Uri_attack
+2019-02-26,Indian air strike at Balakot,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/2019_Balakot_airstrike
+2019-09-14,Drone attack on Abqaiq oil plant,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack
+2020-01-03,US strike kills Qassem Soleimani,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Killing_of_Qasem_Soleimani
+2022-02-24,Russia invades Ukraine,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine
+2023-10-07,Hamas attack on Israel,geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/2023_Hamas-led_attack_on_Israel
+2025-05-07,India strikes Pakistan (Operation Sindoor),geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Operation_Sindoor
+2025-06-12,Israel strikes Iran (candidate said 13 June),geopolitical_oil,corrected,https://www.brookings.edu/articles/israel-strikes-iran-what-happens-next/
+2026-02-28,"Gulf conflict begins (2026 Iran conflict, joint US-Israeli airstrikes)",geopolitical_oil,confirmed,https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war
+2007-08-09,BNP Paribas freezes funds,financial_stress,corrected,https://en.wikipedia.org/wiki/BNP_Paribas
+2008-03-16,Bear Stearns rescue,financial_stress,confirmed,https://en.wikipedia.org/wiki/Bear_Stearns
+2008-09-15,Lehman Brothers files for bankruptcy,financial_stress,confirmed,https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers
+2010-05-06,US flash crash (candidate also named the Greek debt crisis; only the flash crash was checked),financial_stress,corrected,https://en.wikipedia.org/wiki/2010_Flash_Crash
+2011-08-05,US loses AAA rating at S&P,financial_stress,confirmed,https://en.wikipedia.org/wiki/2011_United_States_debt-ceiling_crisis
+2013-06-19,Bernanke signals/announces tapering (candidate said 22 May 2013),financial_stress,corrected,https://en.wikipedia.org/wiki/Taper_tantrum
+2015-08-11,China devalues the yuan,financial_stress,confirmed,https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence
+2018-08-09,Turkish lira crisis (sharp fall on 9 Aug; candidate said 10 Aug),financial_stress,corrected,https://en.wikipedia.org/wiki/2018_Turkish_currency_and_debt_crisis
+2018-09-27,IL&FS stress hits Indian markets,financial_stress,corrected,https://en.wikipedia.org/wiki/IL%26FS
+2023-03-10,Silicon Valley Bank fails,financial_stress,confirmed,https://en.wikipedia.org/wiki/Silicon_Valley_Bank
+2024-08-05,Yen carry trade unwinds,financial_stress,not found,
+2010-05-06,UK general election (hung parliament),uk_politics,confirmed,https://en.wikipedia.org/wiki/2010_United_Kingdom_general_election
+2014-09-18,Scottish independence referendum,uk_politics,confirmed,https://en.wikipedia.org/wiki/2014_Scottish_independence_referendum
+2015-05-07,UK general election,uk_politics,confirmed,https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election
+2016-06-23,Brexit referendum,uk_politics,confirmed,https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum
+2017-03-29,Article 50 triggered,uk_politics,confirmed,https://en.wikipedia.org/wiki/Article_50_of_the_Treaty_on_European_Union
+2017-06-08,UK general election (hung parliament),uk_politics,confirmed,https://en.wikipedia.org/wiki/2017_United_Kingdom_general_election
+2018-11-15,Ministers resign over Brexit withdrawal deal,uk_politics,confirmed,https://en.wikipedia.org/wiki/Brexit_withdrawal_agreement
+2019-01-15,Parliament rejects Brexit deal,uk_politics,confirmed,https://en.wikipedia.org/wiki/Brexit_withdrawal_agreement
+2019-07-24,Boris Johnson becomes prime minister,uk_politics,confirmed,https://en.wikipedia.org/wiki/Boris_Johnson
+2019-12-12,UK general election,uk_politics,confirmed,https://en.wikipedia.org/wiki/2019_United_Kingdom_general_election
+2020-12-24,UK and EU agree trade deal,uk_politics,not found,
+2022-07-07,Boris Johnson resigns,uk_politics,not found,
+2022-09-23,UK mini-budget,uk_politics,confirmed,https://en.wikipedia.org/wiki/September_2022_United_Kingdom_mini-budget
+2022-10-20,Liz Truss resigns,uk_politics,confirmed,https://en.wikipedia.org/wiki/Liz_Truss
+2024-07-04,UK general election,uk_politics,confirmed,https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election
+2009-05-16,Indian general election result,india_politics,confirmed,https://en.wikipedia.org/wiki/2009_Indian_general_election
+2014-05-16,Indian general election result,india_politics,confirmed,https://en.wikipedia.org/wiki/2014_in_India
+2016-11-08,Demonetisation of 500 and 1000 rupee notes,india_politics,confirmed,https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation
+2018-12-10,RBI governor Urjit Patel resigns,india_politics,confirmed,https://en.wikipedia.org/wiki/Urjit_Patel
+2019-05-23,Indian general election result,india_politics,not found,
+2019-08-05,Article 370 revoked,india_politics,confirmed,https://en.wikipedia.org/wiki/Article_370_of_the_Constitution_of_India
+2024-06-04,Indian general election result,india_politics,confirmed,https://en.wikipedia.org/wiki/2024_Indian_general_election
+2011-12-15,RBI curbs rupee forward trading,rbi_fx_action,not found,
+2013-07-15,RBI tightens liquidity to defend rupee (source gives July but no day),rbi_fx_action,not found,https://www.business-standard.com/finance/news/rbi-may-turn-to-2013-taper-tantrum-playbook-to-defend-weakening-rupee-126052200521_1.html
+2013-08-14,RBI limits money sent abroad,rbi_fx_action,not found,
+2013-09-04,RBI opens FCNR(B) swap window (source confirms September 2013 only),rbi_fx_action,not found,https://www.business-standard.com/finance/news/rbi-may-turn-to-2013-taper-tantrum-playbook-to-defend-weakening-rupee-126052200521_1.html
+2018-09-14,Government announces steps to support rupee,rbi_fx_action,not found,
+2019-03-13,RBI announces $5bn dollar-rupee swap auction,rbi_fx_action,not found,
+2022-07-06,RBI eases rules to attract dollar inflows,rbi_fx_action,not found,
+2026-10-10,RBI tightens foreign exchange derivative rules (weekend of 10 Oct inferred from article),rbi_fx_action,confirmed,https://www.freepressjournal.in/business/rbi-tightens-forex-derivative-rules-extends-20-reserve-requirement-to-banks-own-rupee-hedges
+2018-01-22,First US-China tariffs take effect,trade_tariffs,corrected,https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war
+2019-05-05,US threatens higher China tariffs,trade_tariffs,not found,
+2025-04-02,US announces reciprocal tariffs,trade_tariffs,confirmed,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2025-07-31,US announces 25% tariff on India (candidate said 30 July),trade_tariffs,corrected,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2025-08-06,US adds a further 25% tariff on India,trade_tariffs,confirmed,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2026-02-02,US and India announce trade deal (Trump announcement 2 Feb; framework dated 6-7 Feb in another source),trade_tariffs,confirmed,https://en.wikipedia.org/wiki/2026_in_India
+2020-01-30,WHO declares Covid emergency,pandemic,confirmed,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2020-03-11,WHO declares Covid pandemic,pandemic,confirmed,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2020-11-09,Pfizer vaccine results,pandemic,confirmed,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2021-03-01,India second Covid wave,pandemic,corrected,https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India
+2021-11-26,Omicron variant named,pandemic,confirmed,https://en.wikipedia.org/wiki/Omicron_variant

@@ -1,0 +1,1 @@
+{"linear": "linear_noslow", "trees": "trees", "lstm": "lstm_loose", "transformer": "transformer", "reward": "reward_explore", "profit": "profit_free", "words": "words_rare"}

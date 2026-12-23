@@ -1,0 +1,67 @@
+date,event,category
+2005-07-07,London transport bombings,geopolitical_oil
+2008-11-26,Mumbai terror attack,geopolitical_oil
+2011-02-15,Libya uprising begins,geopolitical_oil
+2014-06-10,Islamic State takes Mosul,geopolitical_oil
+2014-11-27,OPEC decides not to cut output,geopolitical_oil
+2016-09-29,India announces surgical strikes across the Line of Control,geopolitical_oil
+2019-02-26,Indian air strike at Balakot,geopolitical_oil
+2019-09-14,Drone attack on Abqaiq oil plant,geopolitical_oil
+2020-01-03,US strike kills Qassem Soleimani,geopolitical_oil
+2022-02-24,Russia invades Ukraine,geopolitical_oil
+2023-10-07,Hamas attack on Israel,geopolitical_oil
+2025-05-07,India strikes Pakistan (Operation Sindoor),geopolitical_oil
+2025-06-13,Israel strikes Iran,geopolitical_oil
+2026-02-28,Gulf conflict begins,geopolitical_oil
+2007-08-09,BNP Paribas freezes funds,financial_stress
+2008-03-16,Bear Stearns rescue,financial_stress
+2008-09-15,Lehman Brothers files for bankruptcy,financial_stress
+2010-05-06,Greek debt crisis and US flash crash,financial_stress
+2011-08-05,US loses AAA rating at S&P,financial_stress
+2013-05-22,Bernanke signals tapering,financial_stress
+2015-08-11,China devalues the yuan,financial_stress
+2018-08-10,Turkish lira crisis,financial_stress
+2018-09-21,IL&FS stress hits Indian markets,financial_stress
+2023-03-10,Silicon Valley Bank fails,financial_stress
+2024-08-05,Yen carry trade unwinds,financial_stress
+2010-05-06,UK general election (hung parliament),uk_politics
+2014-09-18,Scottish independence referendum,uk_politics
+2015-05-07,UK general election,uk_politics
+2016-06-23,Brexit referendum,uk_politics
+2017-03-29,Article 50 triggered,uk_politics
+2017-06-08,UK general election (hung parliament),uk_politics
+2018-11-15,Ministers resign over Brexit withdrawal deal,uk_politics
+2019-01-15,Parliament rejects Brexit deal,uk_politics
+2019-07-24,Boris Johnson becomes prime minister,uk_politics
+2019-12-12,UK general election,uk_politics
+2020-12-24,UK and EU agree trade deal,uk_politics
+2022-07-07,Boris Johnson resigns,uk_politics
+2022-09-23,UK mini-budget,uk_politics
+2022-10-20,Liz Truss resigns,uk_politics
+2024-07-04,UK general election,uk_politics
+2009-05-16,Indian general election result,india_politics
+2014-05-16,Indian general election result,india_politics
+2016-11-08,Demonetisation of 500 and 1000 rupee notes,india_politics
+2018-12-10,RBI governor Urjit Patel resigns,india_politics
+2019-05-23,Indian general election result,india_politics
+2019-08-05,Article 370 revoked,india_politics
+2024-06-04,Indian general election result,india_politics
+2011-12-15,RBI curbs rupee forward trading,rbi_fx_action
+2013-07-15,RBI tightens liquidity to defend rupee,rbi_fx_action
+2013-08-14,RBI limits money sent abroad,rbi_fx_action
+2013-09-04,RBI opens FCNR(B) swap window,rbi_fx_action
+2018-09-14,Government announces steps to support rupee,rbi_fx_action
+2019-03-13,RBI announces $5bn dollar-rupee swap auction,rbi_fx_action
+2022-07-06,RBI eases rules to attract dollar inflows,rbi_fx_action
+2026-10-10,RBI tightens foreign exchange derivative rules,rbi_fx_action
+2018-07-06,First US-China tariffs take effect,trade_tariffs
+2019-05-05,US threatens higher China tariffs,trade_tariffs
+2025-04-02,US announces reciprocal tariffs,trade_tariffs
+2025-07-30,US announces 25% tariff on India,trade_tariffs
+2025-08-06,US adds a further 25% tariff on India,trade_tariffs
+2026-02-02,US and India announce trade deal,trade_tariffs
+2020-01-30,WHO declares Covid emergency,pandemic
+2020-03-11,WHO declares Covid pandemic,pandemic
+2020-11-09,Pfizer vaccine results,pandemic
+2021-04-15,India second Covid wave,pandemic
+2021-11-26,Omicron variant named,pandemic

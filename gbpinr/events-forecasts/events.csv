@@ -1,0 +1,240 @@
+date,event,category,currency_affected,surprise,source_link
+2006-01-31,Fed raises target rate +25 bp to 4.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2006-02-28,Union Budget 2006-07 presented by P. Chidambaram,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2006-03-22,UK Budget presented by Chancellor Gordon Brown,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2006_United_Kingdom_budget
+2006-03-28,Fed raises target rate +25 bp to 4.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2006-05-10,Fed raises target rate +25 bp to 5.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2006-06-29,Fed raises target rate +25 bp to 5.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2007-02-28,Union Budget 2007-08 presented by P. Chidambaram,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2007-08-09,BNP Paribas closes two funds exposed to sub-prime (candidate said froze funds; source says two funds closed),financial_stress,USD;GBP,unknown,https://en.wikipedia.org/wiki/BNP_Paribas
+2007-09-18,Fed cuts target rate -50 bp to 4.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2007-10-31,Fed cuts target rate -25 bp to 4.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2007-12-11,Fed cuts target rate -25 bp to 4.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-01-22,Fed cuts target rate -75 bp to 3.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-01-30,Fed cuts target rate -50 bp to 3.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-02-29,Union Budget 2008-09 presented by P. Chidambaram,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2008-03-12,UK Budget presented by Chancellor Alistair Darling,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2008_United_Kingdom_budget
+2008-03-16,Bear Stearns defunct date and original JPMorgan Chase sale agreed around this date (Fed-backed deal restructured 24 Mar),financial_stress,USD;GBP,unknown,https://en.wikipedia.org/wiki/Bear_Stearns
+2008-03-18,Fed cuts target rate -75 bp to 2.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-04-30,Fed cuts target rate -25 bp to 2.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-07-30,RBI repo rate raised 50 bp to 9.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2008-09-15,Lehman Brothers files for bankruptcy,financial_stress,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers
+2008-10-08,Coordinated policy rate cuts announced by Bank of Canada; Bank of England; ECB; Fed; Riksbank; SNB. Canada release gives a size only for Bank of Canada (0.5 pp). Fed table gives -50 bp to 1.50% on this date,uk_policy_rate,GBP;USD;EUR,unknown,https://www.canada.ca/en/news/archive/2008/10/central-banks-announce-coordinated-interest-rate-reductions.html
+2008-10-20,RBI repo rate cut 100 bp to 8.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2008-10-29,Fed cuts target rate -50 bp to 1.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2008-11-03,RBI repo rate cut 50 bp to 7.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2008-12-08,RBI repo rate cut 100 bp to 6.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2008-12-16,Fed cuts target rate -75 to -100 bp to 0-0.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2009-01-05,RBI repo rate cut 100 bp to 5.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2009-01-08,Bank of England cuts Bank Rate to 1.5%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2009_in_the_United_Kingdom
+2009-01-23,ONS says UK economy in recession for the first time since 1991,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2009_in_the_United_Kingdom
+2009-02-05,Bank of England cuts Bank Rate by 0.5 pp to 1.0%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2009_in_the_United_Kingdom
+2009-02-16,Interim Union Budget 2009-10 presented by Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2009-03-05,Bank of England cuts Bank Rate to 0.5% (lowest ever) and starts quantitative easing with £75bn,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2009_in_the_United_Kingdom
+2009-03-05,RBI repo rate cut 50 bp to 5.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2009-04-21,RBI repo rate cut 25 bp to 4.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2009-04-22,UK Budget (Chancellor Alistair Darling): new 50% top tax rate; debt projected at 79% of GDP by 2013,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2009_in_the_United_Kingdom
+2009-05-16,Indian general election results declared (UPA 262 seats per infobox),india_politics,INR,unknown,https://en.wikipedia.org/wiki/2009_Indian_general_election
+2009-07-06,Union Budget 2009-10 (full) presented by Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2010-02-26,Union Budget 2010-11 presented by Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2010-03-19,RBI repo rate raised 25 bp to 5.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2010-04-20,RBI repo rate raised 25 bp to 5.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2010-05-06,US flash crash (6 May 2010; 2:32pm EDT; lasted about 36 minutes),financial_stress,USD,unknown,https://en.wikipedia.org/wiki/2010_Flash_Crash
+2010-05-06,UK general election: hung parliament; Conservatives 306 seats,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2010_United_Kingdom_general_election
+2010-07-02,RBI repo rate raised 25 bp to 5.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2010-07-27,RBI repo rate raised 25 bp to 5.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2010-09-16,RBI repo rate raised 25 bp to 6.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2010-11-02,RBI repo rate raised 25 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-01-25,RBI repo rate raised 25 bp to 6.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-02-15,Libya uprising begins with protests in Benghazi,geopolitical_oil,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/2011_Libyan_civil_war
+2011-02-28,Union Budget 2011-12 presented by Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2011-03-17,RBI repo rate raised 25 bp to 6.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-03-23,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2011_United_Kingdom_budget
+2011-05-03,RBI repo rate raised 50 bp to 7.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-06-16,RBI repo rate raised 25 bp to 7.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-07-26,RBI repo rate raised 50 bp to 8.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-08-05,S&P downgrades US long-term rating from AAA to AA+ (first time in history),financial_stress,USD;GBP,unknown,https://en.wikipedia.org/wiki/2011_United_States_debt-ceiling_crisis
+2011-09-16,RBI repo rate raised 25 bp to 8.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2011-10-25,RBI repo rate raised 25 bp to 8.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2012-03-16,Indian Union Budget 2012-13 presented by Finance Minister Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/2012_in_India
+2012-03-16,Union Budget 2012-13 presented by Pranab Mukherjee,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2012-03-21,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2012_United_Kingdom_budget
+2012-04-17,RBI cuts repo rate by 50 bp (first cut in three years),india_policy_rate,INR,unknown,https://en.wikipedia.org/wiki/2012_in_India
+2012-04-17,RBI repo rate cut 50 bp to 8.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2012-07-26,ECB President Draghi says ECB is ready to do 'whatever it takes' to preserve the euro (dated July 2012; day from a cited video only),financial_stress,EUR;GBP;USD,unknown,https://en.wikipedia.org/wiki/Mario_Draghi
+2013-01-29,RBI repo rate cut 25 bp to 7.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2013-02-28,Union Budget 2013-14 presented by P. Chidambaram,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2013-03-19,RBI repo rate cut 25 bp to 7.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2013-03-20,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2013_United_Kingdom_budget
+2013-05-03,RBI repo rate cut 25 bp to 7.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2013-06-19,Bernanke announces tapering of Fed QE; Dow falls 659 points 19-24 June; stocks fall about 4.3% over three days (corrected from candidate 22 May),financial_stress,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/Taper_tantrum
+2013-08,Rupee slides from about 55 to almost 69 per dollar between May and August 2013; RBI tightens liquidity and raises MSF rate by 200 bp (month only),rbi_fx_action,INR,unknown,https://www.business-standard.com/finance/news/rbi-may-turn-to-2013-taper-tantrum-playbook-to-defend-weakening-rupee-126052200521_1.html
+2013-09,RBI (Governor Raghuram Rajan) unveils FCNR deposit programme; more than $30bn mobilised (month only),rbi_fx_action,INR;USD,unknown,https://www.business-standard.com/finance/news/rbi-may-turn-to-2013-taper-tantrum-playbook-to-defend-weakening-rupee-126052200521_1.html
+2013-09-20,RBI repo rate raised 25 bp to 7.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2013-10-29,RBI repo rate raised 25 bp to 7.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2014-01-28,RBI repo rate raised 25 bp to 8.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2014-02-17,Interim Union Budget 2014-15 (no minister named in source),india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2014-03-19,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2014_United_Kingdom_budget
+2014-05-16,Indian general election results: BJP-led NDA wins landslide; Modi sworn in 26 May,india_politics,INR,unknown,https://en.wikipedia.org/wiki/2014_in_India
+2014-06-10,Islamic State takes Mosul (source: between 4 and 10 June 2014),geopolitical_oil,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/Fall_of_Mosul
+2014-07-10,Union Budget 2014-15 presented by Arun Jaitley,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2014-09-18,Scottish independence referendum: No wins 55.3%,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2014_Scottish_independence_referendum
+2014-11-27,OPEC keeps output target at 30m bpd; Brent settles $72.58 after a four-year low of $71.25,geopolitical_oil,INR;GBP;USD,unknown,https://www.npr.org/sections/thetwo-way/2014/11/27/367013836/opec-holds-production-steady-signaling-lower-fuel-prices
+2015-01-15,RBI repo rate cut 25 bp to 7.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2015-02-28,Union Budget 2015-16 presented by Arun Jaitley,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2015-03-04,RBI repo rate cut 25 bp to 7.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2015-03-18,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/March_2015_United_Kingdom_budget
+2015-05-07,UK general election: Conservatives win 330 of 650 seats (small majority),uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election
+2015-06-02,RBI repo rate cut 25 bp to 7.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2015-07-08,UK summer Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/July_2015_United_Kingdom_budget
+2015-08-11,People's Bank of China devalues yuan by 1.86% (second cut on 14 Aug); China turbulence Jun 2015 to Feb 2016,financial_stress,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/2015%E2%80%932016_Chinese_stock_market_turbulence
+2015-09-29,RBI repo rate cut 50 bp to 6.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2015-12-17,Fed raises target rate +25 bp to 0.25-0.50% (first hike of cycle),us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2016-02-29,Union Budget 2016-17 presented by Arun Jaitley,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2016-03-16,UK Budget presented by Chancellor George Osborne,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2016_United_Kingdom_budget
+2016-04-05,RBI repo rate cut 25 bp to 6.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2016-06-23,UK EU membership referendum: Leave wins 51.89%; sterling falls to $1.3777 after Sunderland result; new low of $1.32 on 27 June,uk_politics,GBP;INR,unknown,https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum
+2016-09-28,"Indian surgical strikes across the Line of Control (Wikipedia: 28 Sept, ten days after the Uri attack; 29 Sept appears only as a BBC citation)",geopolitical_oil,INR,unknown,https://en.wikipedia.org/wiki/2016_Uri_attack
+2016-10-04,RBI repo rate cut 25 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2016-11-08,India demonetisation: 500 and 1000 rupee notes invalid from midnight of announcement day,india_politics,INR,unknown,https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation
+2016-12-15,Fed raises target rate +25 bp to 0.50-0.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2017-02-01,Union Budget 2017-18 presented by Arun Jaitley,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2017-03-08,UK Spring Budget presented by Chancellor Philip Hammond,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/March_2017_United_Kingdom_budget
+2017-03-16,Fed raises target rate +25 bp to 0.75-1.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2017-03-29,UK Prime Minister Theresa May triggers Article 50 to start Brexit,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Article_50_of_the_Treaty_on_European_Union
+2017-06-08,"UK general election: Conservatives 317 seats, hung parliament; DUP deal",uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2017_United_Kingdom_general_election
+2017-06-15,Fed raises target rate +25 bp to 1.00-1.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2017-08-02,RBI repo rate cut 25 bp to 6.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2017-11-22,UK Autumn Budget presented by Chancellor Philip Hammond,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/November_2017_United_Kingdom_budget
+2017-12-14,Fed raises target rate +25 bp to 1.25-1.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2018-01-22,First major US tariffs on Chinese goods take effect (per Wikipedia US-China trade war page),trade_tariffs,USD;INR,unknown,https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war
+2018-02-01,Union Budget 2018-19 presented by Arun Jaitley,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2018-03-22,Fed raises target rate +25 bp to 1.50-1.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2018-06-06,RBI repo rate raised 25 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2018-06-14,Fed raises target rate +25 bp to 1.75-2.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2018-07-06,US tariffs on $34bn of Chinese goods take effect (second tranche),trade_tariffs,USD;INR,unknown,https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war
+2018-08-01,RBI repo rate raised 25 bp to 6.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2018-08-02,Bank of England raises Bank Rate to 0.75%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/Bank_of_England_base_rate
+2018-08-09,Turkish lira falls almost 10% overnight to about 6 per dollar after Erdogan speech (corrected from candidate 10 Aug),financial_stress,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/2018_Turkish_currency_and_debt_crisis
+2018-09-27,Fed raises target rate +25 bp to 2.00-2.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2018-09-27,IL&FS defaults on short-term and term deposit repayments (candidate said 21 Sep),financial_stress,INR,unknown,https://en.wikipedia.org/wiki/IL%26FS
+2018-10-29,UK Budget presented by Chancellor Philip Hammond,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2018_United_Kingdom_budget
+2018-11-15,"Several ministers resign over Brexit draft withdrawal deal, including Dominic Raab",uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Brexit_withdrawal_agreement
+2018-12-10,RBI Governor Urjit Patel resigns with immediate effect,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Urjit_Patel
+2018-12-20,Fed raises target rate +25 bp to 2.25-2.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2019-01-15,House of Commons rejects the Brexit withdrawal agreement 432 to 202,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Brexit_withdrawal_agreement
+2019-02-01,Interim Union Budget 2019-20 presented by Piyush Goyal,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2019-02-07,RBI repo rate cut 25 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2019-02-26,Indian air strike at Balakot,geopolitical_oil,INR,unknown,https://en.wikipedia.org/wiki/2019_Balakot_airstrike
+2019-04-04,RBI repo rate cut 25 bp to 6.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2019-05-10,US raises tariffs on $200bn of Chinese goods from 10% to 25% (announced 5 May),trade_tariffs,USD;INR,unknown,https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war
+2019-06-06,RBI repo rate cut 25 bp to 5.75%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2019-07-05,Union Budget 2019-20 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2019-07-24,Boris Johnson becomes UK prime minister,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Boris_Johnson
+2019-08-01,Fed cuts target rate -25 bp to 2.00-2.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2019-08-05,India revokes Article 370 special status for Jammu and Kashmir (Presidential order),india_politics,INR,unknown,https://en.wikipedia.org/wiki/Article_370_of_the_Constitution_of_India
+2019-08-07,RBI repo rate cut 35 bp to 5.40%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2019-09-14,Drone attack on Abqaiq and Khurais oil facilities in Saudi Arabia,geopolitical_oil,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack
+2019-09-19,Fed cuts target rate -25 bp to 1.75-2.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2019-10-04,RBI repo rate cut 25 bp to 5.15%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2019-10-31,Fed cuts target rate -25 bp to 1.50-1.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2019-12-12,UK general election: Conservatives win 365 seats (majority of 80),uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2019_United_Kingdom_general_election
+2020-01-03,US drone strike kills Qassem Soleimani,geopolitical_oil,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/Killing_of_Qasem_Soleimani
+2020-01-30,WHO declares COVID-19 outbreak a Public Health Emergency of International Concern,pandemic,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2020-01-31,UK leaves the EU at 23:00 GMT after Withdrawal Agreement ratified,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Article_50_of_the_Treaty_on_European_Union
+2020-02-01,Union Budget 2020-21 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2020-03-04,Fed cuts target rate -50 bp to 1.00-1.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2020-03-11,Bank of England cuts Bank Rate to 0.25%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/COVID-19_pandemic_in_the_United_Kingdom
+2020-03-11,UK Budget presented by Chancellor Rishi Sunak,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2020_United_Kingdom_budget
+2020-03-11,WHO upgrades COVID-19 to a pandemic,pandemic,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2020-03-16,Fed cuts target rate -100 bp to 0-0.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2020-03-19,Bank of England cuts Bank Rate to an all-time low of 0.1%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/Bank_of_England_base_rate
+2020-03-27,RBI repo rate cut 75 bp to 4.40%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2020-05-22,RBI repo rate cut 40 bp to 4.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2020-11-09,Pfizer releases trial results for candidate vaccine (90% efficacy); year implied by page context,pandemic,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/COVID-19_pandemic
+2021-01-02,India approves Covaxin and Covishield for emergency use,pandemic,INR,unknown,https://en.wikipedia.org/wiki/2021_in_India
+2021-01-16,India's mass COVID-19 vaccination campaign begins,pandemic,INR,unknown,https://en.wikipedia.org/wiki/2021_in_India
+2021-02-01,Union Budget 2021-22 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2021-03-01,"Second wave of COVID-19 in India begins (March 2021); 30 April 2021 reports over 400,000 new cases in one day",pandemic,INR,unknown,https://en.wikipedia.org/wiki/COVID-19_pandemic_in_India
+2021-03-03,UK Budget presented by Chancellor Rishi Sunak,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/March_2021_United_Kingdom_budget
+2021-04-24,"25 COVID-19 patients die at Jaipur Golden Hospital, Delhi, after oxygen runs out",pandemic,INR,unknown,https://en.wikipedia.org/wiki/2021_in_India
+2021-04-27,"India's official COVID-19 death toll passes 200,000 (under-reporting suspected)",pandemic,INR,unknown,https://en.wikipedia.org/wiki/2021_in_India
+2021-10-21,India passes 1 billion COVID-19 vaccine doses administered,pandemic,INR,unknown,https://en.wikipedia.org/wiki/2021_in_India
+2021-10-27,UK Autumn Budget presented by Chancellor Rishi Sunak,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/October_2021_United_Kingdom_budget
+2021-11-26,WHO designates Omicron (B.1.1.529) a variant of concern and names it,pandemic,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/Omicron_variant
+2021-12-15,Bank of England raises Bank Rate to 0.25% (8-1 vote),uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/Bank_of_England_base_rate
+2022-02-01,Union Budget 2022-23 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2022-02-24,Russia invades Ukraine; many countries impose sanctions on Russia and Belarus (no market dates in source),geopolitical_oil,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine
+2022-03-17,Fed raises target rate +25 bp to 0.25-0.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-05-04,RBI repo rate raised 40 bp to 4.40%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2022-05-05,Fed raises target rate +50 bp to 0.75-1.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-06-08,RBI repo rate raised 50 bp to 4.90%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2022-06-16,Fed raises target rate +75 bp to 1.50-1.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-07-28,Fed raises target rate +75 bp to 2.25-2.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-08-05,RBI repo rate raised 50 bp to 5.40%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2022-09-22,Fed raises target rate +75 bp to 3.00-3.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-09-23,UK government 'mini-budget' announced; sterling reaches all-time low of $1.0327 on 26 Sept,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/September_2022_United_Kingdom_mini-budget
+2022-09-28,"Bank of England announces temporary gilt purchases after the mini-budget sell-off (planned £5bn a day; by 10 Oct offered £40bn, bought £5bn)",financial_stress,GBP,unknown,https://en.wikipedia.org/wiki/September_2022_United_Kingdom_mini-budget
+2022-09-30,RBI repo rate raised 50 bp to 5.90%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2022-10-20,Liz Truss announces resignation as prime minister (appointed 6 Sept 2022),uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/Liz_Truss
+2022-11-03,Fed raises target rate +75 bp to 3.75-4.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2022-11-17,UK Autumn Statement held by Chancellor Jeremy Hunt,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2022_United_Kingdom_budget
+2022-12-07,RBI repo rate raised 35 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2022-12-15,Fed raises target rate +50 bp to 4.25-4.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2023-02-01,Union Budget 2023-24 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2023-02-02,Fed raises target rate +25 bp to 4.50-4.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2023-02-08,RBI repo rate raised 25 bp to 6.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2023-03-10,Silicon Valley Bank seized by California regulators,financial_stress,USD;GBP;INR,unknown,https://en.wikipedia.org/wiki/Silicon_Valley_Bank
+2023-03-15,UK Budget presented by Chancellor Jeremy Hunt,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2023_United_Kingdom_budget
+2023-03-23,Fed raises target rate +25 bp to 4.75-5.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2023-05-04,Fed raises target rate +25 bp to 5.00-5.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2023-07-27,Fed raises target rate +25 bp to 5.25-5.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2023-08-02,Bank of England raises Bank Rate to 5.25% (14th consecutive rise since late 2021; no individual dates in source),uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/Bank_of_England_base_rate
+2023-10-07,Hamas-led attack on Israel (7-8 Oct 2023),geopolitical_oil,USD;INR;GBP,unknown,https://en.wikipedia.org/wiki/2023_Hamas-led_attack_on_Israel
+2024-02-01,Interim Union Budget 2024-25 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2024-03-06,UK Spring Budget presented by Chancellor Jeremy Hunt,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/March_2024_United_Kingdom_budget
+2024-06-04,Indian general election results: NDA wins 293 of 543 seats (voting 19 Apr to 1 Jun),india_politics,INR,unknown,https://en.wikipedia.org/wiki/2024_Indian_general_election
+2024-07-04,UK general election: Labour wins 411 seats,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2024_United_Kingdom_general_election
+2024-07-22,Union Budget 2024-25 (full) presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2024-09-19,Fed cuts target rate -50 bp to 4.75-5.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2024-10-30,UK Autumn Budget presented by Chancellor Rachel Reeves,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/October_2024_United_Kingdom_budget
+2024-11-08,Fed cuts target rate -25 bp to 4.50-4.75%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2024-12-11,Sanjay Malhotra becomes RBI Governor,india_politics,INR,unknown,https://en.wikipedia.org/wiki/2025_in_India
+2024-12-19,Fed cuts target rate -25 bp to 4.25-4.50%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2025-01-13,"Pound falls to £1 = $1.21, lowest against dollar since November 2023",uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2025_in_the_United_Kingdom
+2025-02-01,Union Budget 2025-26 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2025-02-06,Bank of England cuts Bank Rate from 4.75% to 4.5%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2025_in_the_United_Kingdom
+2025-02-07,RBI repo rate cut 25 bp to 6.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2025-03-26,UK spring statement (Chancellor Rachel Reeves),uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2025_in_the_United_Kingdom
+2025-04-02,Trump announces reciprocal tariffs (India 26% rate suspended; 10% baseline from 5 Apr),trade_tariffs,INR;GBP;USD,unknown,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2025-04-04,FTSE 100 closes 4.9% lower after Trump tariffs (incl. 10% on UK imports),trade_tariffs,GBP,unknown,https://en.wikipedia.org/wiki/2025_in_the_United_Kingdom
+2025-04-09,RBI repo rate cut 25 bp to 6.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2025-05-07,India strikes Pakistan (Operation Sindoor; ceasefire 10 May),geopolitical_oil,INR,unknown,https://en.wikipedia.org/wiki/Operation_Sindoor
+2025-06-06,RBI repo rate cut 50 bp to 5.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2025-07-31,Trump announces 25% tariff on Indian goods (effective 7 Aug) and warns of penalties over Russian oil (corrected from candidate 30 Jul),trade_tariffs,INR;USD,unknown,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2025-08-06,Executive order adds 25% tariff on India over Russian oil (effective 27 Aug; total 50%),trade_tariffs,INR;USD,unknown,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2025-09-03,India announces GST reforms cutting rates on many goods amid US tariffs,india_politics,INR,unknown,https://en.wikipedia.org/wiki/2025_in_India
+2025-11-26,UK Autumn Budget presented by Chancellor Rachel Reeves,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2025_United_Kingdom_budget
+2025-12-05,RBI repo rate cut 25 bp to 5.25%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2026-01-17,Trump announces 10% tariff on UK and other European goods from 1 Feb (threat; Starmer calls it 'completely wrong'),trade_tariffs,GBP;INR,unknown,https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom
+2026-02-01,Union Budget 2026-27 presented by Nirmala Sitharaman,india_politics,INR,unknown,https://en.wikipedia.org/wiki/Union_budget_of_India
+2026-02-02,"Trump announces trade deal cutting US tariffs on Indian exports to 18%, in exchange for India stopping Russian oil purchases",trade_tariffs,INR;USD,unknown,https://en.wikipedia.org/wiki/2026_in_India
+2026-02-05,Bank of England holds Bank Rate at 3.75%,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom
+2026-02-06,US-India framework for interim trade agreement announced (tariffs 25% to 18%; 25% Russia-oil penalty withdrawn 7 Feb),trade_tariffs,INR;USD,unknown,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2026-02-28,2026 Iran conflict begins with joint US-Israeli airstrikes; Brent rises to about $80-82 by 2 March and $112.57 by 27 March,geopolitical_oil,INR;GBP;USD,unknown,https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war
+2026-03-03,UK spring statement (Chancellor Rachel Reeves) to the Commons,uk_politics,GBP,unknown,https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom
+2026-03-04,US allows India to buy Russian oil until 4 April,trade_tariffs,INR;USD,unknown,https://en.wikipedia.org/wiki/2026_in_India
+2026-03-19,Bank of England holds at 3.75% and warns of a 'shock to the economy' from the Iran war,uk_policy_rate,GBP,unknown,https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom
+2026-04-23,Oil above $100 after stalled US-Iran talks; Iran captures two container ships in Hormuz; rupee closes at 94.105 after fourth straight losing session,geopolitical_oil,INR;USD,unknown,https://www.brecorder.com/news/40417926
+2026-05-22,Rupee slumps to record low of nearly 97 per dollar (cause not stated in the text I read),rbi_fx_action,INR,unknown,https://www.business-standard.com/finance/news/rbi-may-turn-to-2013-taper-tantrum-playbook-to-defend-weakening-rupee-126052200521_1.html
+2026-07-24,RBI sells about $7bn of dollars to support the rupee; rupee ends week to 31 July at 95.38 after ~1% weekly gain,rbi_fx_action,INR;USD,unknown,https://hdfcsky.com/news/rupee-posts-strongest-weekly-gain-in-four-months-ends-at-95-38-as-rbi-intervention-and-fpi-inflows-offset-geopolitical-jitters
+2026-07-24,"US imposes 10% tariff on India, citing alleged forced labour in the supply chain",trade_tariffs,INR;USD,unknown,https://en.wikipedia.org/wiki/2026_in_India
+2026-09-17,Fed raises target rate +25 bp to 3.75-4.00%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2026-10-07,RBI repo rate raised 25 bp to 5.50%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2026-10-10,RBI tightens forex derivative rules: 20% cash reserve extended to banks' own rupee hedges; NDF trading limited to hedging (weekend date inferred from article),rbi_fx_action,INR;USD;GBP,unknown,https://www.freepressjournal.in/business/rbi-tightens-forex-derivative-rules-extends-20-reserve-requirement-to-banks-own-rupee-hedges
+2026-11-05,Bank of England raises Bank Rate to 4% (after 3.75% in September),uk_policy_rate,GBP,unknown,https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate
+2026-11-20,UK October CPI at 3.6% comes in slightly below BoE projection; GBP/USD falls to 1.3082 one-year low,uk_policy_rate,GBP,unknown,https://www.vantagemarkets.com/market-analysis/why-is-the-pound-falling-gbpusd-analysis-november-20-2026/
+2026-12-04,RBI repo rate raised 50 bp to 6.00%,india_policy_rate,INR,unknown,https://helloaccounting.in/rbi-rates/repo-rate-history
+2026-12-10,Fed raises target rate +25 bp to 4.00-4.25%,us_policy_rate,USD;GBP,unknown,https://www.federalreserve.gov/monetarypolicy/openmarket.htm
+2026-12-14,US and India announce substantial conclusion of interim trade agreement; proposed 17% tariff on eligible Indian goods,trade_tariffs,INR;USD,unknown,https://businesstoday.in/latest/economy/story/from-50-tariffs-to-proposed-17-duty-a-timeline-of-india-us-trade-tensions-and-negotiations-573354-2026-12-15
+2026-12-17,"Bank of England holds Bank Rate at 4% (hold, listed for completeness)",uk_policy_rate,GBP,unknown,https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate

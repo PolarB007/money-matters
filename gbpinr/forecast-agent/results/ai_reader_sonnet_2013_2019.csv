@@ -1,0 +1,340 @@
+id,w,m,q,driver,year,quote,status,t,ix
+W1041,24,38,55,india_economy,2013,rupee to see worst quarter in # years,read,2013-07-03,3641
+W1174,36,55,68,india_economy,2013,falling rupee rbi orders oil companies to buy,read,2013-07-10,3645
+W1090,24,42,60,india_economy,2013,measures to save rupee from further slide,read,2013-07-17,3650
+W1055,24,40,58,india_economy,2013,rbi squeezes money again to back rupee,read,2013-07-24,3655
+W1101,35,50,60,india_economy,2013,too much liquidity in system not conducive for rupee,read,2013-07-31,3660
+W1118,55,70,70,india_economy,2013,rupee at record closing low worst week,read,2013-08-07,3665
+W1061,65,68,65,india_economy,2013,rupee resumes decline government may announce measures,read,2013-08-14,3670
+W1220,65,68,65,india_economy,2013,in name of saving rupee rbi brings controls back,read,2013-08-21,3675
+W1271,68,66,58,india_economy,2013,rupee extends downslide hits fresh all time low,read,2013-08-28,3680
+W1000,62,67,55,india_economy,2013,indian rupee hits # after russia raises syria alarm,read,2013-09-04,3684
+W1272,55,60,45,india_economy,2013,rupee free fall likely over say forex dealers,read,2013-09-11,3689
+W1175,30,42,48,india_economy,2013,further risks to rupee remain year end target,read,2013-09-18,3694
+W1276,32,42,45,india_economy,2013,oil stocks fall up to # on weak indian,read,2013-09-25,3699
+W1266,28,35,38,india_economy,2013,rupee depreciation drives maruti prices up to,read,2013-10-02,3704
+W1216,30,48,48,india_economy,2013,rbi cuts msf rate by # . # pct,read,2013-10-09,3709
+W1049,8,16,30,world_markets,2011,rupee falls for second day on hopes of,read,2013-10-16,3713
+W1196,10,16,27,india_economy,2013,special rbi measures got india # bn in,read,2013-10-23,3718
+W1191,10,15,25,world_markets,2013,rbi passes rupee recovery as impact of delay,read,2013-10-30,3723
+W1077,7,10,17,none,2013,rbi bringing rates to normalcy,read,2013-11-06,3728
+W1172,17,17,22,india_economy,2013,rupee may crash to # per dollar in # months,read,2013-11-13,3732
+W1297,16,17,22,india_economy,2013,rupee around # dollar after rbi chief,read,2013-11-20,3737
+W1185,9,10,19,world_markets,2013,european shares fall after fed minutes scare markets,read,2013-11-27,3742
+W1226,6,7,16,world_markets,2013,u s factory data adds to fed taper outlook,read,2013-12-04,3746
+W1269,8,8,18,india_politics,2013,record indian share rally masks economic concerns,read,2013-12-11,3751
+W1014,7,9,16,world_markets,2013,europe stocks head for weekly losses amid taper talk,read,2013-12-18,3756
+W1239,7,9,17,world_markets,2013,rupee continues to rule firm quotes at,read,2013-12-25,3760
+W1066,4,7,17,india_economy,2013,rupee falls six paise to # against dollar,read,2014-01-01,3764
+W1224,7,9,18,none,2014,bonds at # week high rbi pause view,read,2014-01-08,3769
+W1296,6,9,17,india_economy,2013,indian rupee up # paise at years highest,read,2014-01-15,3774
+W1257,8,13,22,world_markets,2014,pound falls versus dollar before carney testimony,read,2014-01-22,3778
+W1126,9,15,23,world_markets,2014,emerging market stocks extend worst slump since,read,2014-01-29,3783
+W1102,9,14,23,world_markets,2014,emerging market rout may give boj less time,read,2014-02-05,3788
+W1057,6,8,14,none,2014,rupee volatility at two week low,read,2014-02-12,3793
+W1100,6,9,14,none,2014,fed tapering slowing china and the limbo,read,2014-02-19,3797
+W1231,6,8,14,none,2014,rupee gains for second day bond inflows aid,read,2014-02-26,3802
+W1219,6,8,18,world_markets,2014,rupee gains risk assets recover as ukraine impasse eases,read,2014-03-05,3807
+W1063,6,7,14,none,2014,rupee gains to # month high shares at record,read,2014-03-12,3812
+W1020,6,8,16,india_politics,2014,india s growth could double post election says jpm,read,2014-03-19,3817
+W1028,5,6,13,none,2014,indias forex reserves inch towards usd # bn,read,2014-03-26,3822
+W1058,5,6,13,none,2014,sensex rallies to alltime high of ahead of rbi,read,2014-04-02,3827
+W1166,8,10,19,india_politics,2014,bofa ml pegs rupee at # on positive poll,read,2014-04-09,3832
+W1234,7,13,22,india_politics,2014,lok sabha polls bookies betting heavily on narendra,read,2014-04-16,3837
+W1125,6,12,24,india_economy,2012,indian expat alert rupee set to weaken,read,2014-04-23,3842
+W1249,7,13,22,india_politics,2014,india election could be turning point,read,2014-04-30,3847
+W1277,6,10,19,india_politics,2014,india s rupee climbs toward one month high,read,2014-05-07,3852
+W1195,20,16,20,india_politics,2014,rupee climbs most in two weeks as exit polls,read,2014-05-14,3857
+W1265,18,14,19,india_politics,2014,india vote count puts modi on course,read,2014-05-21,3862
+W1323,11,13,18,india_economy,2014,india rupee sees biggest single day fall,read,2014-05-28,3866
+W1293,7,9,16,none,2014,india s rupee drops a fourth day,read,2014-06-04,3871
+W1208,7,9,16,none,2014,india s rupee advances a fourth day,read,2014-06-11,3876
+W1299,6,6,14,oil,2014,indian rupee sees biggest fall in # months on,read,2014-06-18,3881
+W1261,7,7,14,oil,2014,rupee slumps to # week low as oil boils,read,2014-06-25,3886
+W1338,5,7,14,none,2014,rupee gains most in over # days ends,read,2014-07-02,3891
+W1298,5,6,13,none,2014,rbi buying dollars to halt rupee gains traders,read,2014-07-09,3895
+W1098,6,8,18,none,2014,british fashion brands enjoy rise in sales,read,2014-07-16,3900
+W1324,4,6,15,none,2014,brits flock further afield to take advantage,read,2014-07-23,3905
+W1314,4,6,17,none,2014,rupee snaps # week losing streak ends at,read,2014-07-30,3910
+W1002,5,7,17,none,2014,bank stocks gain in volatile trade as rbi,read,2014-08-06,3915
+W1071,5,10,18,uk_politics,2014,independence or the pound scotland must choose,read,2014-08-13,3920
+W1108,8,10,17,uk_politics,2014,scots anti independence support gains amid pound doubts,read,2014-08-20,3925
+W1134,11,17,21,uk_politics,2014,will yes vote burst edinburgh mcbubble house prices soaring,read,2014-08-27,3930
+W1192,35,23,21,uk_politics,2014,scottish poll rocks markets shares slide,read,2014-09-03,3933
+W1117,36,23,21,uk_politics,2014,u k pound slumps after scottish independence poll,read,2014-09-10,3938
+W1076,38,24,20,uk_politics,2014,shock poll putting yes vote eight points,read,2014-09-17,3943
+W1163,7,9,16,none,2014,shares rise but pound flat as scots vote no,read,2014-09-24,3948
+W1209,5,7,14,none,2014,british pound shares rise after scotland rejects independence,read,2014-10-01,3953
+W1165,5,7,15,none,2014,rupee rises after holidays as low oil prices temper,read,2014-10-08,3958
+W1135,6,8,16,world_markets,2014,growth worries grip global oil stock markets,read,2014-10-15,3962
+W1218,5,7,17,none,2014,sterling perks to two day high but lacks,read,2014-10-22,3967
+W1268,5,8,18,uk_economy,2014,sterling edges down on dovish boe comments eyes,read,2014-10-29,3972
+W1033,5,9,19,world_markets,2014,eu cuts growth forecasts big economies falter,read,2014-11-05,3977
+W1232,8,13,24,india_economy,2014,rbi prefers rupee at # let it depreciate,read,2014-11-12,3981
+W1038,6,11,22,world_markets,2014,ebrd says ukraine crisis pushing russia into recession,read,2014-11-19,3986
+W1211,7,10,18,none,2014,rupee gains on china rate cut record high stocks,read,2014-11-26,3991
+W1186,8,13,21,oil,2014,oil tumbles more than # as opec keeps output high,read,2014-12-03,3995
+W1230,8,14,21,oil,2014,oil prices tumble to fresh five year lows,read,2014-12-10,4000
+W1109,22,18,23,world_markets,2014,rupee hits over # mth low rbi seen capping,read,2014-12-17,4005
+W1152,11,15,19,world_markets,2014,"rupee drops to new record low, cipla wins contract",read,2014-12-24,4010
+W1188,9,14,21,oil,2014,rupee plunges to # month low,read,2014-12-31,4013
+W1079,10,15,22,world_markets,2015,greece eurozone exit crisis,read,2015-01-07,4017
+W1151,12,17,23,oil,2015,oil prices hit # year low in tumble after,read,2015-01-14,4022
+W1205,9,14,21,oil,2015,oil price plunge drags down russia economy,read,2015-01-21,4026
+W1146,11,18,22,world_markets,2015,greece s syriza seeks coalition partners after poll win,read,2015-01-28,4031
+W1267,10,16,24,uk_politics,2015,exchange rate forecast trend lower ahead general election,read,2015-02-04,4036
+W1035,9,13,22,world_markets,2015,eurozone greece face off as markets take fright,read,2015-02-11,4041
+W1005,6,10,20,world_markets,2015,greece snubs absurd bailout offer,read,2015-02-18,4045
+W1021,9,11,24,none,2015,boe s mpc voted unanimously to keep policy un,read,2015-02-25,4050
+W1123,8,12,22,uk_politics,2015,election starts to weigh on pound,read,2015-03-04,4055
+W1332,9,12,17,world_markets,2015,fed rate hike fears weigh on stocks,read,2015-03-11,4060
+W1317,11,13,19,uk_economy,2015,sterling weakens on boe chief carneys dovish comments,read,2015-03-18,4065
+W1007,11,14,20,world_markets,2015,india record fx warchest set for fed rate,read,2015-03-25,4070
+W1074,13,18,22,uk_politics,2015,political risk weighs on sterling as uk election campaign,read,2015-04-01,4075
+W1275,14,19,30,uk_politics,2015,election uncertainty curbs gains,read,2015-04-08,4080
+W1247,17,20,31,uk_politics,2015,pound falls to five year low as volatility jumps,read,2015-04-15,4085
+W1034,13,18,31,uk_politics,2015,sterling still being buffeted by the uk general,read,2015-04-22,4090
+W1337,14,17,22,uk_politics,2015,sterling hovers near # wk highs eyes growth data,read,2015-04-29,4095
+W1198,13,20,26,uk_politics,2015,euro and pound on the back foot before uk,read,2015-05-06,4100
+W1032,12,17,23,uk_politics,2015,sterling surges on election result,read,2015-05-13,4105
+W1212,6,8,18,uk_politics,2015,bank of england knocks sterling off seven year,read,2015-05-20,4110
+W1258,7,13,22,world_markets,2015,bank of england unanimous in keeping rates steady,read,2015-05-27,4114
+W1054,8,13,22,world_markets,2015,asia stocks ruffled by greece crunch fed rate,read,2015-06-03,4119
+W1155,9,14,23,world_markets,2014,indian rupee to fall to its weakest in,read,2015-06-10,4124
+W1328,9,13,23,world_markets,2015,greece bailout uncertainty weighs on global markets,read,2015-06-17,4129
+W1229,8,11,22,world_markets,2015,bank of england warns of spillover risks,read,2015-06-24,4134
+W1179,12,14,20,world_markets,2015,global stocks sink after greece closes banks,read,2015-07-01,4139
+W1115,10,13,20,world_markets,2015,greece enters uncharted territory after referendum no vote,read,2015-07-08,4143
+W1273,7,11,23,world_markets,2015,china leads dive in asia stocks as greece rattles,read,2015-07-15,4148
+W1194,6,11,23,world_markets,2015,uk pound surges as boe hints at rate rise,read,2015-07-22,4153
+W1187,6,11,23,world_markets,2015,sensex crashes # pts as china equity sell off,read,2015-07-29,4158
+W1241,6,10,22,world_markets,2015,asian stocks fall weak chinese manufacturing oil slump,read,2015-08-05,4163
+W1228,11,18,22,world_markets,2015,global stocks asian currencies fall as china devalues,read,2015-08-12,4168
+W1022,14,20,28,world_markets,2015,global stock markets plunge on china currency decline,read,2015-08-19,4173
+W1319,32,38,40,world_markets,2015,global market plunge intensifies on fears over china,read,2015-08-26,4178
+W1042,14,18,27,world_markets,2015,ftse # plunges again over china economy fears,read,2015-09-02,4183
+W1310,8,14,26,world_markets,2015,world stocks unsteady on dim growth outlook china,read,2015-09-09,4187
+W1148,7,11,23,world_markets,2015,with fed rate decision looming stocks head lower,read,2015-09-16,4192
+W1223,12,14,21,world_markets,2015,global stock markets waver as fed decision nears,read,2015-09-23,4197
+W1182,9,12,17,world_markets,2015,boe flags risks from china market volatility,read,2015-09-30,4202
+W1069,7,11,17,none,2015,stocks come alive on rbi rate cut,read,2015-10-07,4207
+W1169,8,11,19,world_markets,2015,emerging markets are the biggest risk to global growth,read,2015-10-14,4211
+W1093,7,11,20,world_markets,2015,china s economic growth dips to # year low,read,2015-10-21,4216
+W1099,6,9,18,none,2015,uk gdp disappoints with # gbp slides,read,2015-10-28,4221
+W1248,6,8,17,world_markets,2015,sensex drops # pts as fed signals rate hike,read,2015-11-04,4226
+W1075,6,10,18,world_markets,2015,bank of england keeps interest rates at record low,read,2015-11-11,4230
+W1082,6,10,21,uk_politics,2015,uks eu demands migration controls protection pound,read,2015-11-18,4235
+W1256,6,8,21,none,2015,boe officials in no hurry to raise rates,read,2015-11-25,4240
+W1309,7,9,21,world_markets,2015,rbi keeps repo rate hold # pct expected,read,2015-12-02,4244
+W1300,7,11,23,world_markets,2015,stocks drop as oil prices stay at levels,read,2015-12-09,4249
+W1012,9,14,26,world_markets,2015,rupee cracks below # mark to hit #,read,2015-12-16,4254
+W1335,6,10,24,world_markets,2015,federal reserve lifts interest rate as us economy,read,2015-12-23,4259
+W1001,7,17,30,uk_politics,2015,britain heading sterling crisis if it crashes out european union,read,2015-12-30,4263
+W1311,20,28,47,world_markets,2016,sensex falls most in over # mths tanks,read,2016-01-06,4267
+W1157,15,28,45,world_markets,2016,world stocks slide as china trading halted,read,2016-01-13,4272
+W1279,14,27,40,world_markets,2016,wall st hemorrhages as oil tumbles and china fears,read,2016-01-20,4276
+W1225,20,28,34,world_markets,2016,sterling crashes lowest level against dollar,read,2016-01-27,4281
+W1313,15,25,43,uk_politics,2016,fear u k will quit europe is hurting the,read,2016-02-03,4286
+W1130,14,23,42,uk_politics,2016,goldman sachs brexit could crush the pound,read,2016-02-10,4291
+W1331,16,25,43,uk_politics,2016,sterling falls as unnerved investors flock to safe havens,read,2016-02-17,4295
+W1214,23,30,45,uk_politics,2016,pound drops after uk sets eu referendum vote,read,2016-02-24,4300
+W1156,32,38,52,uk_politics,2016,sterling hits # low on brexit concern,read,2016-03-02,4305
+W1315,13,22,42,uk_politics,2016,brexit would depress pound but not portfolios,read,2016-03-09,4310
+W1217,14,22,37,uk_politics,2016,pound hit by renewed eu exit fears,read,2016-03-16,4315
+W1144,17,26,38,uk_politics,2016,tory civil war sends pound tumbling,read,2016-03-23,4320
+W1103,14,24,46,uk_politics,2016,gbp recovery only after the eu referendum,read,2016-03-30,4325
+W1336,20,24,45,uk_politics,2016,sterling slips posts worst quarter since,read,2016-04-06,4330
+W1132,16,24,50,uk_politics,2016,pound nears two year low against euro falls,read,2016-04-13,4335
+W1292,16,24,48,uk_politics,2016,amid eu vote uncertainty bank of england keeps rates,read,2016-04-20,4340
+W1177,14,20,46,uk_politics,2016,special report oxford voters remain split on historic eu,read,2016-04-27,4345
+W1004,11,20,47,uk_politics,2016,brexit poses triple threat to jobs wages and prices,read,2016-05-04,4350
+W1043,10,32,55,uk_politics,2016,sterling might fall # if uk leaves european union,read,2016-05-11,4355
+W1140,9,28,56,uk_politics,2016,bank of england warns of sharp sterling fall,read,2016-05-18,4360
+W1316,50,65,72,uk_politics,2016,british pound up as poll points to waning eu,read,2016-05-25,4365
+W1010,55,68,72,uk_politics,2016,uk pound slides as polls indicate support for eu,read,2016-06-01,4369
+W1329,22,45,65,uk_politics,2016,brexit would have huge economic impact and spark,read,2016-06-08,4374
+W1246,50,62,66,uk_politics,2016,brexit takes poll lead,read,2016-06-15,4379
+W1045,65,68,70,uk_politics,2016,sterling surges as brexit vote nears,read,2016-06-22,4384
+W1270,68,70,70,uk_politics,2016,pound collapses on brexit win amid warnings,read,2016-06-29,4389
+W1026,36,50,58,uk_politics,2016,pound falls sharply on renewed brexit fears,read,2016-07-06,4393
+W1167,45,33,32,uk_politics,2016,global markets plunge as brexit effect bites back,read,2016-07-13,4398
+W1062,22,24,28,uk_politics,2016,global markets sterling leaps stocks stall as boe,read,2016-07-20,4403
+W1114,20,21,26,uk_economy,2016,pound slides after report boes weale favours immediate stimulus,read,2016-07-27,4408
+W1250,24,20,34,uk_economy,2016,uk interest rates set to be cut by,read,2016-08-03,4413
+W1092,14,17,29,uk_economy,2016,brexit rescue bank of england slashes interest rates,read,2016-08-10,4418
+W1304,12,16,28,uk_politics,2016,sterling weakens to lowest point in a month,read,2016-08-17,4423
+W1183,9,13,28,uk_politics,2016,concerns over brexit ease as retail sales rebound following,read,2016-08-24,4428
+W1046,8,12,28,uk_politics,2016,sterling slips back towards # as transatlantic rate paths,read,2016-08-31,4433
+W1259,10,15,38,uk_politics,2016,post brexit bounce in uk factories sparks boe,read,2016-09-07,4437
+W1107,11,16,32,uk_politics,2016,sterling plunge raises cost burdens,read,2016-09-14,4442
+W1307,12,16,34,uk_politics,2016,interest rates held at # amid brexit bounce,read,2016-09-21,4447
+W1070,12,16,28,uk_politics,2016,brexit worries keep sterling near # week low,read,2016-09-28,4452
+W1210,17,25,32,uk_politics,2016,kashmir crisis nuclear rivals india pakistan in new,read,2016-10-05,4457
+W1197,42,38,46,uk_politics,2016,flash crash hits sterling which falls to #,read,2016-10-12,4461
+W1245,22,22,23,uk_politics,2016,pound under pressure amid brexit jitters,read,2016-10-19,4466
+W1171,17,18,22,uk_politics,2016,uk pound s post brexit plunge echoes past crises,read,2016-10-26,4471
+W1173,16,19,22,uk_politics,2016,sterling as spectre of brexit looms darkly,read,2016-11-02,4476
+W1176,40,32,25,india_economy,2016,india scraps its two largest rupee notes,read,2016-11-09,4481
+W1008,22,24,22,world_markets,2016,stock futures plunge as trump surges,read,2016-11-16,4485
+W1056,13,15,18,uk_politics,2016,amid dollar shock rupee sinks further,read,2016-11-23,4490
+W1222,11,13,17,uk_politics,2016,india rupee ban opposition parties begin day of,read,2016-11-30,4494
+W1203,14,20,26,uk_politics,2016,markets mull next move italian bank wobbles,read,2016-12-07,4499
+W1164,9,10,20,uk_politics,2016,bank expected to hold rates after traumatic year,read,2016-12-14,4504
+W1150,10,13,20,uk_politics,2016,sterling hit by us dollar strength and scottish,read,2016-12-21,4509
+W1280,9,12,23,uk_politics,2016,pound is at an all time low,read,2016-12-28,4513
+W1334,8,13,22,uk_politics,2017,decade of disruption ahead in wake of brexit,read,2017-01-04,4517
+W1242,17,22,30,uk_politics,2017,pound slumps to lowest level since amid hint,read,2017-01-11,4522
+W1291,22,15,21,uk_politics,2017,sterling braces for mays brexit speech,read,2017-01-18,4526
+W1104,12,12,17,uk_politics,2017,uk government loses brexit case must consult parliament,read,2017-01-25,4530
+W1207,11,10,17,uk_politics,2017,brexit plan pm theresa may promises more details,read,2017-02-01,4535
+W1080,9,10,17,uk_politics,2017,rbi seen cutting rates but it will be,read,2017-02-08,4540
+W1193,5,8,15,uk_politics,2017,pound to slip further amid brexit talks,read,2017-02-15,4545
+W1306,6,8,15,uk_politics,2017,pound gains ground as lords launch brexit debate,read,2017-02-22,4549
+W1065,5,7,14,uk_politics,2017,fears of british breakup batter the pound,read,2017-03-01,4554
+W1158,5,7,14,uk_politics,2017,government facing brexit defeat in lords over eu nationals,read,2017-03-08,4559
+W1036,10,12,18,uk_politics,2017,currencies u k pound slides to lowest in weeks,read,2017-03-15,4564
+W1321,10,14,19,uk_politics,2017,pound headed for two years of volatility as brexit,read,2017-03-22,4569
+W1255,7,10,19,uk_politics,2017,rule volatility as brexit countdown unsettles sterling,read,2017-03-29,4574
+W1087,10,15,25,uk_politics,2017,sterling pushes higher against the euro as britain,read,2017-04-05,4579
+W1154,8,10,17,uk_politics,2017,sterling hit as figures signal slowing growth,read,2017-04-12,4584
+W1260,15,14,20,uk_politics,2017,pound swings wildly as u k leader calls,read,2017-04-19,4589
+W1330,9,11,18,uk_politics,2017,market nerves over snap poll tempered by hopes,read,2017-04-26,4594
+W1181,8,9,16,uk_politics,2017,pm to visit queen on to mark dissolution,read,2017-05-03,4599
+W1096,6,9,15,uk_politics,2017,polls close in local elections weeks ahead,read,2017-05-10,4604
+W1088,7,9,15,uk_politics,2017,uk inflation accelerates sterling sinks,read,2017-05-17,4609
+W1119,7,10,16,uk_politics,2017,sterling slips after manchester blast euro steady,read,2017-05-24,4614
+W1009,21,14,17,uk_politics,2017,sterling hit as may s poll lead shrinks,read,2017-05-31,4618
+W1111,24,15,17,uk_politics,2017,sterling drops after poll suggests hung uk parliament,read,2017-06-07,4623
+W1168,10,10,15,uk_politics,2017,sterling falls off cliff after exit poll shock,read,2017-06-14,4628
+W1006,9,9,15,uk_politics,2017,pound dips as rate hike talk eases oil prices,read,2017-06-21,4633
+W1039,8,8,18,uk_politics,2017,boe rollercoaster leaves pound range bound investors split,read,2017-06-28,4638
+W1040,8,11,19,uk_politics,2017,pound jumps on carney remarks about timing of,read,2017-07-05,4642
+W1305,7,7,13,uk_economy,2017,uk economy stumbles casting doubt on boe rate,read,2017-07-12,4647
+W1081,7,9,18,uk_politics,2017,sterling slips back below # as brexit talks,read,2017-07-19,4652
+W1204,6,8,18,uk_politics,2017,divided uk inconclusive election could put brakes on,read,2017-07-26,4657
+W1064,6,9,14,uk_economy,2017,bank not expected to hike rates as case for rise,read,2017-08-02,4662
+W1089,7,10,17,uk_economy,2017,bank of england slashes its growth forecast again,read,2017-08-09,4667
+W1312,7,11,16,war_security,2017,us n korea cast a long shadow on markets,read,2017-08-16,4672
+W1253,8,10,15,uk_politics,2017,sterling set for biggest weekly decline vs dollar,read,2017-08-23,4677
+W1078,7,9,15,uk_politics,2017,pound slides amid worries about brexit,read,2017-08-30,4682
+W1252,16,20,19,uk_economy,2017,bank of england policymaker calls for modest interest rate,read,2017-09-06,4686
+W1263,20,22,20,uk_economy,2017,uk inflation jump jolts sterling to one year high,read,2017-09-13,4691
+W1019,18,17,19,uk_economy,2017,boe rates warning lifts sterling to highest in,read,2017-09-20,4696
+W1121,13,13,17,uk_politics,2017,sterling jumps on expectations for brexit offer from uk,read,2017-09-27,4701
+W1254,10,15,24,uk_politics,2017,uk growth slows to four year low as boe,read,2017-10-04,4706
+W1237,11,15,20,uk_politics,2017,sterling plunges amid fears prime minister will be,read,2017-10-11,4710
+W1068,8,10,22,uk_politics,2017,carney confirms rate hike is near,read,2017-10-18,4715
+W1029,7,10,22,uk_politics,2017,pound jumps on brexit hopes,read,2017-10-25,4720
+W1201,6,8,17,uk_politics,2017,pound rises after brexit secretary confirms sixth round,read,2017-11-01,4725
+W1023,6,7,15,uk_economy,2017,bank of england set to hike interest rates,read,2017-11-08,4730
+W1025,9,9,15,uk_politics,2017,political uncertainty drags sterling into the red,read,2017-11-15,4734
+W1053,7,10,15,uk_politics,2017,pound lifts as investors hope for end,read,2017-11-22,4739
+W1160,8,9,15,uk_politics,2017,sterling rallies on newspaper report of brexit bill settlement,read,2017-11-29,4743
+W1016,10,8,14,uk_politics,2017,pound falls as brexit talks break up without deal,read,2017-12-06,4748
+W1127,9,9,14,uk_politics,2017,pm fights to jump start stalled brexit talks,read,2017-12-13,4753
+W1288,7,7,14,uk_politics,2017,pound slides on warnings of tougher second phase to,read,2017-12-20,4758
+W1262,6,7,15,uk_politics,2017,traders bet on sterling bounce for first time since,read,2017-12-27,4762
+W1051,4,6,15,uk_politics,2018,rupee climbs to fresh # year high on sliding,read,2018-01-03,4766
+W1110,7,10,17,uk_politics,2018,bets on sterling volatility fall as brexit risks,read,2018-01-10,4771
+W1147,7,10,17,uk_politics,2018,sterling surges above # for first time since,read,2018-01-17,4775
+W1083,8,10,16,world_markets,2018,sterling briefly breaks # mark in post brexit,read,2018-01-24,4780
+W1106,10,14,20,uk_politics,2018,pound notches up post brexit vote high,read,2018-01-31,4785
+W1145,18,18,24,world_markets,2018,global stock markets tumble after wall street battering,read,2018-02-07,4790
+W1251,9,15,20,world_markets,2018,stock market plunges again enters # correction,read,2018-02-14,4795
+W1282,10,10,16,uk_economy,2018,may bank of england interest rate hike now in play,read,2018-02-21,4799
+W1301,9,10,16,uk_economy,2018,boe s ramsden sees case to raise rates sooner,read,2018-02-28,4804
+W1283,10,10,15,uk_politics,2018,sterling slips # week low worries over brexit transition,read,2018-03-07,4809
+W1190,8,10,17,world_markets,2018,trump raises trade war fears with tariffs,read,2018-03-14,4814
+W1333,9,10,17,uk_politics,2018,britain eu seal brexit transition deal,read,2018-03-21,4819
+W1138,7,10,16,world_markets,2018,stocks tumble on trade fears s p has worst,read,2018-03-28,4824
+W1060,6,8,14,none,2018,sterling edges higher on irish border report,read,2018-04-04,4829
+W1202,6,10,23,world_markets,2018,sterling forecasts at post brexit high on boe,read,2018-04-11,4834
+W1044,6,8,18,world_markets,2018,pound hits highest level against us dollar since brexit,read,2018-04-18,4839
+W1302,7,10,17,uk_economy,2018,uk pound drops as central bank chief tempers,read,2018-04-25,4844
+W1067,8,11,22,uk_economy,2018,sterling slumps as gdp data slashes rate hike,read,2018-05-02,4849
+W1129,8,13,23,uk_economy,2018,pound may regain lost ground should boe decide,read,2018-05-09,4854
+W1120,8,12,22,oil,2018,indian rupee plunges as us pulls out from,read,2018-05-16,4859
+W1073,9,13,19,oil,2018,oil conspires with politics to drive rupee toward record low,read,2018-05-23,4864
+W1227,8,12,19,oil,2018,gdp to grow at # in # cad rupee a worry,read,2018-05-30,4868
+W1085,7,9,17,world_markets,2018,fears of trade war as large us steel tariffs,read,2018-06-06,4873
+W1037,7,10,17,uk_politics,2018,war cabinet showdown looms for may on brexit,read,2018-06-13,4878
+W1015,5,7,13,uk_politics,2018,sterling holds at # month lows as trade war,read,2018-06-20,4883
+W1113,5,6,12,uk_politics,2018,shaky pound awaits boe decision,read,2018-06-27,4888
+W1184,28,26,27,india_economy,2018,indias rupee hits record low as emerging markets struggle,read,2018-07-04,4892
+W1018,6,7,14,uk_politics,2018,pound crashes following boris johnson resignation and brexit,read,2018-07-11,4897
+W1189,6,6,14,uk_politics,2018,pm hit by fresh resignation in knife edge commons,read,2018-07-18,4902
+W1284,10,13,24,uk_politics,2018,sterling dives to # month low below # more,read,2018-07-25,4907
+W1030,6,8,16,uk_economy,2018,sterling stalls before expected boe hike this week,read,2018-08-01,4912
+W1097,17,28,34,uk_politics,2018,no deal brexit uncomfortably high possibility,read,2018-08-08,4917
+W1318,20,30,36,uk_politics,2018,sterling nears one year low as brexit selloff,read,2018-08-15,4922
+W1091,16,27,36,india_economy,2018,indian rupee falls to all time low against,read,2018-08-22,4927
+W1142,10,19,30,uk_politics,2018,sterling slumps as britain spells out consequences of,read,2018-08-29,4932
+W1050,22,26,32,india_economy,2018,rupee plunges to yet another record low,read,2018-09-05,4936
+W1281,22,22,26,india_economy,2018,rbi may have to hike rates by #,read,2018-09-12,4941
+W1024,18,17,24,uk_politics,2018,no deal brexit could cause house price crash,read,2018-09-19,4946
+W1048,19,16,24,uk_politics,2018,theresa may sends pound plummeting with no deal brexit,read,2018-09-26,4951
+W1213,14,15,20,uk_politics,2018,government conflict over brexit escalates,read,2018-10-03,4956
+W1238,14,17,20,uk_politics,2018,sterling drops as dollar gains caution sets in after,read,2018-10-10,4960
+W1274,12,15,20,uk_politics,2018,uncertain brexit endgame keeps big sterling bets off,read,2018-10-17,4965
+W1124,12,16,22,uk_politics,2018,sterling sees worst day in a month on fear,read,2018-10-24,4970
+W1180,10,14,22,uk_politics,2018,sterling stuck at seven week lows as brexit,read,2018-10-31,4975
+W1199,13,18,23,uk_politics,2018,boost for pound over brexit deal speculation,read,2018-11-07,4980
+W1236,24,26,32,uk_politics,2018,uk cabinet to meet after britain eu reach draft,read,2018-11-14,4984
+W1116,30,35,38,uk_politics,2018,pound falls sharply as brexit descends into chaos,read,2018-11-21,4989
+W1278,20,24,30,uk_politics,2018,back brexit deal or face economic chaos chancellor,read,2018-11-28,4993
+W1017,26,30,36,uk_politics,2018,pressure mounts ahead of brexit vote,read,2018-12-05,4997
+W1170,33,27,30,uk_politics,2018,sterling takes pounding as theresa may defers crucial brexit vote,read,2018-12-12,5002
+W1136,22,22,27,uk_politics,2018,uk pm may faces leadership challenge amid brexit crisis,read,2018-12-19,5007
+W1320,10,13,23,uk_politics,2018,bank of england warns of intensified brexit uncertainties,read,2018-12-26,5010
+W1178,13,13,24,uk_politics,2018,volatile gbp eur amid bilateral political uncertai,read,2019-01-02,5014
+W1295,19,17,20,uk_politics,2019,a brexit delay is becoming more likely,read,2019-01-09,5019
+W1285,13,14,19,uk_politics,2019,uk parliament overwhelmingly rejects mays brexit deal,read,2019-01-16,5023
+W1235,11,13,18,uk_politics,2019,may government faces no confidence vote after brexit defeat,read,2019-01-23,5027
+W1013,17,21,25,uk_politics,2019,pound sinks ahead of second brexit parliamentary vote,read,2019-01-30,5032
+W1105,15,16,21,uk_politics,2019,sterling slide boosts ftse after parliament votes on brexit,read,2019-02-06,5037
+W1047,11,18,27,uk_politics,2019,sterling to slump on no deal brexit rise,read,2019-02-13,5042
+W1128,26,29,36,uk_politics,2019,pound traders brush up on parliament as brexit stakes mount,read,2019-02-20,5045
+W1290,15,20,27,uk_politics,2019,may offers vote delaying brexit expanding options eu,read,2019-02-27,5050
+W1086,15,20,28,uk_politics,2019,brexit jitters return to hit sterling ahead of,read,2019-03-06,5055
+W1159,40,27,28,uk_politics,2019,britain s parliament strongly rejects prime minister s brexit deal,read,2019-03-13,5060
+W1094,22,16,22,uk_politics,2019,commons certain to vote to delay brexit says chancellor,read,2019-03-20,5065
+W1084,22,17,24,uk_politics,2019,uks may parliament support too low,read,2019-03-27,5070
+W1233,24,18,28,uk_politics,2019,pound falters as mps reject brexit deal for third time,read,2019-04-03,5075
+W1131,14,11,22,uk_politics,2019,uks may asks eu to delay brexit until,read,2019-04-10,5080
+W1264,5,10,30,uk_politics,2019,eu offers uk brexit delay until halloween,read,2019-04-17,5085
+W1243,5,11,30,uk_politics,2019,pound looks placid in brexit break,read,2019-04-24,5090
+W1206,5,11,33,uk_politics,2019,brexit delay leaves little scope for bank of england,read,2019-05-01,5095
+W1052,8,15,26,uk_politics,2019,pound optimism increasing amid crunch,read,2019-05-08,5100
+W1200,13,20,32,uk_politics,2019,brexit party doubles lead over labour in european,read,2019-05-15,5105
+W1303,11,19,28,uk_politics,2019,last brexit gamble of theresa may puts sterling,read,2019-05-22,5110
+W1244,17,19,30,uk_politics,2019,british prime minister theresa may resigns over brexit failures,read,2019-05-29,5114
+W1011,10,15,28,uk_politics,2019,rising pound volatility gauges signal no deal brexit,read,2019-06-05,5119
+W1327,8,15,27,uk_politics,2019,pound may fall to two year low if,read,2019-06-12,5124
+W1027,13,23,30,uk_politics,2019,boris johnson leads the race,read,2019-06-19,5129
+W1326,8,14,24,uk_politics,2019,no deal brexit fears keep sterling subdued,read,2019-06-26,5134
+W1137,6,13,22,uk_politics,2019,mounting no deal brexit fears and uncertainty damaging economy,read,2019-07-03,5139
+W1003,8,15,27,uk_politics,2019,markets underestimate risk of sterling brexit volatility blackrock,read,2019-07-10,5143
+W1059,14,17,37,uk_politics,2019,pound dives on no deal brexit fears,read,2019-07-17,5148
+W1161,15,23,36,uk_politics,2019,growing concern about no deal brexit,read,2019-07-24,5153
+W1141,26,28,34,uk_politics,2019,pound hits new two year lows no deal brexit,read,2019-07-31,5158
+W1287,18,26,37,uk_politics,2019,rupee suffers biggest single day drop in six,read,2019-08-07,5163
+W1286,23,32,38,uk_politics,2019,sterling rout not yet over as no deal brexit,read,2019-08-14,5168
+W1031,20,26,30,uk_politics,2019,corbyn urges general election solve brexit crisis,read,2019-08-21,5173
+W1240,16,26,35,uk_politics,2019,no deal brexit how some traders will be,read,2019-08-28,5178
+W1162,27,38,46,uk_politics,2019,queen approves request to suspend parliament ahead of,read,2019-09-04,5182
+W1133,25,43,49,uk_politics,2019,brexit crisis grows as opposition rejects snap election call,read,2019-09-11,5187
+W1122,22,30,38,uk_politics,2019,pound weakens as johnson signals he will reject,read,2019-09-18,5192
+W1072,17,23,30,uk_politics,2019,pound plunges after irish foreign minister dashes hopes,read,2019-09-25,5197
+W1289,22,40,45,uk_politics,2019,sterling near # week low as pm johnson reiterates,read,2019-10-02,5202
+W1143,48,55,45,uk_politics,2019,sterling tumbles after reports of brexit talks close,read,2019-10-09,5207
+W1221,55,45,36,uk_politics,2019,pound and uk stocks surge on report eu uk,read,2019-10-16,5211
+W1294,28,22,22,uk_politics,2019,brexit countdown is sending the pound on a wild,read,2019-10-23,5216
+W1112,8,11,22,uk_politics,2019,uk prime minister mulls early election over brexit impasse,read,2019-10-30,5221
+W1215,6,10,24,uk_politics,2019,sterling steadies on looming election,read,2019-11-06,5226
+W1308,6,9,24,uk_politics,2019,sterling holds gains as brexit party pledge eases,read,2019-11-13,5230
+W1153,14,15,19,uk_politics,2019,short term pound volatility gauges jump on election jitters,read,2019-11-20,5235
+W1325,9,12,18,uk_politics,2019,pound gains as tory election lead promises end,read,2019-11-27,5240
+W1322,32,26,27,uk_politics,2019,the pound will drop to # if election delivers,read,2019-12-04,5244
+W1095,16,18,24,uk_politics,2019,pound hits # month high as traders predict,read,2019-12-11,5249
+W1149,20,22,27,uk_politics,2019,pound jumps after exit poll predicts big johnson,read,2019-12-18,5254
+W1139,14,22,30,uk_politics,2019,pound plunges as hard brexit fears revived,read,2019-12-25,5258
