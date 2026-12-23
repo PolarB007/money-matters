@@ -1,0 +1,13 @@
+leg,what,input,n,corr,p
+pound-rupee,same month change,futures volume vs past year,184,0.0166,0.8722
+pound-rupee,same month change,gold imports vs year before,106,-0.0169,0.8182
+pound-rupee,same month change,foreign bond buying,93,0.0876,0.381
+dollar-rupee,same month change,futures volume vs past year,184,0.0569,0.406
+dollar-rupee,same month change,gold imports vs year before,106,-0.1141,0.1636
+dollar-rupee,same month change,foreign bond buying,93,-0.301,0.0238
+pound-rupee,same month size,futures volume vs past year,184,0.117,0.1805
+pound-rupee,same month size,gold imports vs year before,106,-0.16,0.1455
+pound-rupee,same month size,foreign bond buying,93,-0.0076,0.9524
+pound-rupee,size of move -1 week from volume,futures volume 1w,815,0.1286,0.0314
+pound-rupee,size of move +0 week from volume,futures volume 1w,815,0.1527,0.0118
+pound-rupee,size of move +1 week from volume,futures volume 1w,814,0.088,0.1258
