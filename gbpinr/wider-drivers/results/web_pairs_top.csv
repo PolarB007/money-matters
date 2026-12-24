@@ -1,0 +1,61 @@
+weeks,a,b,early,late
+1,pound-rupee futures / futures volume x direction,news / india pakistan,0.197,0.053
+1,bonds / emerging bonds 13w,news / oil conflict,-0.179,0.034
+1,bonds / US real yield 13w,news / oil conflict,0.177,-0.037
+1,volumes / pound fund volume x direction,news / UK conflict,-0.17,-0.038
+1,bonds / emerging bonds 4w,news / oil conflict 4w,-0.167,0.019
+1,first study / pound: 3m,first study / gold: 3m,-0.161,-0.058
+1,first study / gold: 3m,first study / news: US policy uncertainty,0.159,0.025
+1,first study / gold: 3m,first study / fear: VIX,0.157,-0.07
+1,news / UK conflict,first study / rupee: 1m,0.157,0.087
+1,news / India protest,first study / events: geopolitical_oil,0.155,-0.089
+1,news / India protest,first study / stress: St Louis index,0.154,-0.021
+1,volumes / pound fund volume x direction,world money / Fed balance sheet 13w,0.154,-0.077
+1,world money / Fed balance sheet 13w,first study / news: US policy uncertainty,-0.154,0.002
+1,first study / oil: 3m,first study / gold: 3m,-0.154,0.034
+1,bonds / emerging bonds 13w,first study / rates: US minus UK,-0.153,-0.059
+1,volumes / pound fund volume 1w,volumes / pound futures outstanding 4w change,0.152,0.003
+1,bonds / risky US bonds 13w,pound-rupee futures / futures volume x direction,-0.151,0.107
+1,bonds / emerging bonds 13w,first study / stress: US financial conditions,0.151,-0.063
+1,bonds / risky US bonds 4w,news / oil conflict 4w,-0.151,0.051
+1,volumes / emerging bond fund volume 4w,first study / gold: 3m,0.151,-0.04
+4,world money / Fed balance sheet 13w,world money / India overnight rate minus policy,0.31,-0.03
+4,bonds / US real yield 13w,first study / shares: US 3m,0.295,-0.091
+4,world money / Fed balance sheet 13w,forward premium / premium minus rate gap to US,0.282,-0.087
+4,value / UK reserves 13w,first study / news: US policy uncertainty,0.281,0.036
+4,world money / Fed balance sheet 13w,first study / rates: US minus UK,0.279,0.0
+4,first study / gold: 3m,first study / news: US policy uncertainty,0.273,0.085
+4,world money / Fed balance sheet 13w,first study / shares: US 3m,0.271,0.045
+4,value / UK reserves 13w,forward premium / premium minus rate gap to US,-0.269,0.02
+4,world money / Fed balance sheet 13w,first study / news: US policy uncertainty,-0.267,-0.002
+4,world money / Fed balance sheet 13w,first study / events: financial_stress,-0.267,-0.124
+4,bonds / US real yield 13w,first study / fear: VIX,-0.266,0.146
+4,first study / gold: 3m,first study / fear: VIX,0.264,-0.06
+4,volumes / UK bank share volume 4w,bonds / emerging bonds 13w,0.262,0.024
+4,import prices / palm oil 13w,first study / rates: US minus UK,-0.262,-0.157
+4,world money / India overnight rate minus policy,first study / vol: pair 1m,0.26,-0.303
+4,world money / Fed balance sheet 13w,import prices / European gas 52w,-0.26,-0.04
+4,value / UK leading indicator 26w,first study / events: financial_stress,0.259,-0.219
+4,bonds / emerging bonds 13w,first study / fear: VIX,0.258,-0.094
+4,bonds / emerging bonds 13w,first study / stress: US financial conditions,0.257,-0.058
+4,bonds / risky US bonds 13w,first study / rates: US minus UK,-0.257,-0.2
+13,bonds / US real yield 13w,world money / India overnight rate minus policy,0.435,0.012
+13,world money / India overnight rate minus policy,first study / gold: 3m,-0.42,0.052
+13,first study / gold: 3m,first study / shares: US 3m,-0.416,-0.03
+13,bonds / US expected inflation 13w,value / UK leading indicator 26w,-0.407,0.049
+13,value / UK leading indicator 26w,first study / gold: 3m,-0.405,0.111
+13,import prices / European gas 52w,first study / rupee: 3m,-0.403,-0.035
+13,world money / India overnight rate minus policy,first study / pound: 12m,-0.401,0.184
+13,bonds / US real yield 13w,value / UK leading indicator 26w,0.398,0.034
+13,world money / India overnight rate minus policy,first study / dollar vs rich currencies 3m,0.397,-0.04
+13,bonds / US expected inflation 13w,import prices / European gas 52w,0.388,0.013
+13,bonds / US real yield 13w,first study / shares: US 3m,0.385,0.115
+13,bonds / emerging bonds 13w,world money / India overnight rate minus policy,-0.384,-0.122
+13,world money / India overnight rate minus policy,first study / vol: pair 1m,0.383,-0.176
+13,world money / India overnight rate minus policy,value / UK reserves 13w,-0.381,-0.054
+13,first study / rates: US minus UK,first study / season: sine,-0.38,-0.034
+13,first study / news: trade policy uncertainty,first study / trade: India current account,0.377,0.009
+13,import prices / all commodities 52w,value / UK reserves 13w,0.375,0.064
+13,bonds / US real yield 13w,first study / news: US policy uncertainty,-0.374,-0.121
+13,bonds / US real yield 13w,first study / fear: VIX,-0.372,-0.007
+13,first study / gold: 3m,first study / fear: VIX,0.369,-0.094
