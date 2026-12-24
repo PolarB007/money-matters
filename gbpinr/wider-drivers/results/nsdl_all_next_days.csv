@@ -1,0 +1,17 @@
+flow,leg,days_ahead,n,corr,p,holm
+shares,dollar-rupee,1,401,-0.1436,0.0047,0.0517
+shares,dollar-rupee,5,401,-0.1586,0.0246,0.2214
+all bonds,dollar-rupee,1,401,-0.0635,0.2088,0.8071
+all bonds,dollar-rupee,5,401,-0.0343,0.5801,1.0
+freely open government bonds,dollar-rupee,1,401,-0.0939,0.0626,0.3756
+freely open government bonds,dollar-rupee,5,401,-0.0106,0.8639,1.0
+everything,dollar-rupee,1,401,-0.1503,0.0024,0.0312
+everything,dollar-rupee,5,401,-0.1522,0.0268,0.2214
+shares,pound-rupee,1,401,-0.1328,0.0088,0.088
+shares,pound-rupee,5,401,-0.231,0.0008,0.012
+all bonds,pound-rupee,1,401,-0.0907,0.0749,0.3756
+all bonds,pound-rupee,5,401,-0.1845,0.001,0.014
+freely open government bonds,pound-rupee,1,401,-0.0642,0.2018,0.8071
+freely open government bonds,pound-rupee,5,401,-0.125,0.0383,0.2681
+everything,pound-rupee,1,401,-0.15,0.0035,0.042
+everything,pound-rupee,5,401,-0.2696,0.0002,0.0032

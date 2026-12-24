@@ -2,22 +2,23 @@ month,far_net_inr_crore,source
 2025-01-01,8192,NSDL calendar-year table
 2025-02-01,14494,NSDL calendar-year table
 2025-03-01,29044,NSDL calendar-year table
-2025-04-01,-5421,NSDL calendar-year table
-2025-06-01,-718,Clearing Corporation figures via goodreturns.in
-2025-07-01,2466,Clearing Corporation figures via goodreturns.in
-2025-08-01,11040,Clearing Corporation figures via goodreturns.in
-2025-09-01,6665,Clearing Corporation figures via goodreturns.in
-2025-10-01,12246,Clearing Corporation figures via goodreturns.in
-2025-11-01,5760,Clearing Corporation figures via goodreturns.in
-2025-12-01,-12367,Clearing Corporation figures via goodreturns.in
-2026-01-01,13261,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-02-01,8639,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-03-01,-11545,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-04-01,-147,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-05-01,4405,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-06-01,21652,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-07-01,3033,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-08-01,264,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-09-01,-10431,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-10-01,-6986,"NSDL calendar-year table, downloaded 24 Dec 2026"
-2026-11-01,7623,"NSDL calendar-year table, downloaded 24 Dec 2026"
+2025-04-01,-5421,"NSDL daily files, added up"
+2025-05-01,-9359,"NSDL daily files, added up"
+2025-06-01,-10040,"NSDL daily files, added up"
+2025-07-01,7750,"NSDL daily files, added up"
+2025-08-01,6768,"NSDL daily files, added up"
+2025-09-01,9956,"NSDL daily files, added up"
+2025-10-01,15144,"NSDL daily files, added up"
+2025-11-01,4158,"NSDL daily files, added up"
+2025-12-01,-13861,"NSDL daily files, added up"
+2026-01-01,13261,"NSDL daily files, added up"
+2026-02-01,8639,"NSDL daily files, added up"
+2026-03-01,-11545,"NSDL daily files, added up"
+2026-04-01,-147,"NSDL daily files, added up"
+2026-05-01,4405,"NSDL daily files, added up"
+2026-06-01,21652,"NSDL daily files, added up"
+2026-07-01,3033,"NSDL daily files, added up"
+2026-08-01,264,"NSDL daily files, added up"
+2026-09-01,-10431,"NSDL daily files, added up"
+2026-10-01,-6986,"NSDL daily files, added up"
+2026-11-01,7623,"NSDL daily files, added up"
