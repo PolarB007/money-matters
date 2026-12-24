@@ -1,0 +1,87 @@
+{
+ "summary": "Oil has eased, but attacks on ships near the Gulf go on and remain the main threat. The next big dates are the Fed on 27 January and the Bank of England on 4 February. There was nothing new between the UK and India.",
+ "items": [
+  {
+   "order": 1,
+   "title": "Oil slips to $90.65, but ships are still being hit",
+   "effect": "Hurts the rupee, not a proven warning for pound–rupee",
+   "what": "Brent fell 3.5% to $90.65 on 23 December after Donald Trump said no strike on Iran was planned for now. At least four ships were hit near the Gulf on 22 December, and more on the 23rd and 24th. India buys most of its oil abroad, so a halt to Gulf shipments would hurt the rupee.",
+   "past": "Brent had jumped more than 10% in the week to 22 December. After 50 earlier jumps like that, the rupee was weaker against the dollar a week later 70% of the time, against 53% normally. Yet pound–rupee made a big move in the next month only 6 times in 49, about the usual rate.",
+   "date": "2026-12-23",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
+  },
+  {
+   "order": 2,
+   "title": "The rupee closes at 93.00 to the dollar",
+   "effect": "May raise the risk a little for a week",
+   "what": "That is the provisional close on 24 December. Reports blame a strong dollar and falling Indian shares. The rupee had also fallen on each of the five trading days to 22 December.",
+   "past": "After 49 earlier runs of five falls, pound–rupee moved more than 2% in the next week 9 times. That is 18%, against 12% normally. Forty-nine cases are too few to be sure.",
+   "date": "2026-12-24",
+   "source": "Free Press Kashmir",
+   "link": "https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/"
+  },
+  {
+   "order": 3,
+   "title": "The Fed is still expected to raise rates on 27 January",
+   "effect": "Raises the risk on the day",
+   "what": "The Fed's preferred measure of US inflation came in at 3.4% for November, a little above the 3.3% expected. Markets now see an 85% chance of a rise, up from 83%. The dollar barely moved. The danger is in the other 15%, or in what the Fed says about the rest of 2027.",
+   "past": "Fed decision days are the riskiest regular dates in the test. The chance of a 1% move in pound–rupee is about 11%, against 5% on an ordinary day.",
+   "date": "2026-12-23",
+   "source": "Admiral Markets",
+   "link": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+  },
+  {
+   "order": 4,
+   "title": "The Bank of England came within one vote of a rise",
+   "effect": "Raises the risk on 4 February",
+   "what": "It held at 4% on 17 December by five votes to four. Futures put a rise on 4 February at about 60%, so either result will surprise many people. UK growth for July to September has since been cut from 0.7% to 0.6%, too small a change to settle it.",
+   "past": "The chance of a 1% move in pound–rupee on 4 February is about 10%, against 5% on an ordinary day.",
+   "date": "2026-12-17",
+   "source": "Reuters in Khaleej Times",
+   "link": "https://www.khaleejtimes.com/business/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february-2"
+  },
+  {
+   "order": 5,
+   "title": "Indian banks are the shortest of cash in at least 16 years",
+   "effect": "Can't be measured",
+   "what": "Tax payments left India's banks ₹3.76 trillion short on 22 December. Economists want the RBI to add cash, partly by buying dollars from banks for a set time. My reading: that would be a routine step, not a sign of trouble with the rupee.",
+   "past": "There is no count of past cases in the test.",
+   "date": "2026-12-22",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/economy/news/banking-system-liquidity-deficit-hits-over-16-year-high-amid-tax-outflows-126122201146_1.html"
+  },
+  {
+   "order": 6,
+   "title": "The RBI wants to rebuild its dollar reserves",
+   "effect": "Can't be measured",
+   "what": "It has asked large banks how to do that without hurting the rupee. My reading: buying dollars would slow any quick rupee recovery, which makes a sudden fall in the pound a little less likely.",
+   "past": "There are too few clear cases to count.",
+   "date": "2026-12-22",
+   "source": "Business Standard",
+   "link": "https://www.business-standard.com/economy/news/rbi-consults-banks-on-rebuilding-fx-reserves-without-hurting-rupee-126122200499_1.html"
+  }
+ ],
+ "scenarios": {
+  "quiet": {
+   "cause": "Oil stays near $90, the Fed looks set to raise as expected and the Gulf war gets no worse.",
+   "before": "The most common result: 58% of months since 2006."
+  },
+  "up_rupee": {
+   "cause": "Attacks stop Gulf oil shipments and Brent goes well above $100, or foreigners keep selling Indian shares.",
+   "before": "28 May to 26 June 2013: ₹84 to ₹93, when investors fled countries with wide trade gaps."
+  },
+  "up_pound": {
+   "cause": "Strong British data make a February rate rise look certain, or the dollar drops back from its 21-month high.",
+   "before": "23 August to 22 September 2017: ₹82 to ₹88, as the Bank of England signalled a rise."
+  },
+  "down_rupee": {
+   "cause": "Gulf shipping recovers and oil falls back towards $80, foreign money returns, or the US–India trade deal is signed.",
+   "before": "29 October to 1 December 2026: ₹127 to ₹120, as oil fell and foreign money came back."
+  },
+  "down_pound": {
+   "cause": "Weak British data rule out the February rise, worry about Britain's debt returns, or the Fed sounds tougher than expected.",
+   "before": "25 August to 26 September 2022: ₹94 to ₹87, ending with Britain's mini-budget."
+  }
+ }
+}
