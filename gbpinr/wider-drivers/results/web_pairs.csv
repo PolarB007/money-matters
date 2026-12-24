@@ -1,0 +1,4 @@
+weeks,strongest,chance_95,chance_mid,p_scan,pair,later,p_later,top20_later,top20_same_sign,p_top20,holm
+1,0.1975,0.1898,0.158,0.0299,pound-rupee futures / futures volume x direction x news / india pakistan,0.0535,0.1343,-0.016,7,0.9652,0.0897
+4,0.3099,0.309,0.2696,0.0498,world money / Fed balance sheet 13w x world money / India overnight rate minus policy,-0.0298,0.6468,-0.0198,9,0.8507,0.0997
+13,0.4352,0.4749,0.4131,0.2525,bonds / US real yield 13w x world money / India overnight rate minus policy,0.0117,0.4577,-0.0029,13,0.4179,0.2525
