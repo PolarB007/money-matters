@@ -1,0 +1,9 @@
+period,flow,wait_if_above,share_waited,saving_vs_now,lo,hi,always_wait_vs_now,saving_vs_waiting_at_random,lo_r,hi_r,per_wait,worst_wait
+unseen year,everything,top 50%,0.4184,0.0086,-0.0732,0.0918,-0.2181,0.0999,0.0454,0.1558,0.0207,-2.7325
+unseen year,everything,top 20%,0.1213,0.0191,-0.0163,0.0555,-0.2181,0.0455,0.0175,0.0736,0.1571,-1.534
+unseen year,shares,top 50%,0.4351,-0.0096,-0.1097,0.0858,-0.2181,0.0853,0.0124,0.155,-0.022,-2.0641
+unseen year,shares,top 20%,0.1213,0.0192,-0.0229,0.0637,-0.2181,0.0456,0.0109,0.0817,0.1578,-1.924
+first eight months,everything,top 50%,0.5802,0.066,-0.1684,0.3132,0.072,0.0242,-0.0872,0.1453,0.1137,-2.1569
+first eight months,everything,top 20%,0.321,0.1084,-0.0618,0.3097,0.072,0.0853,-0.03,0.2159,0.3376,-2.1357
+first eight months,shares,top 50%,0.5494,0.056,-0.1637,0.2928,0.072,0.0164,-0.1076,0.1454,0.1018,-2.1569
+first eight months,shares,top 20%,0.2963,0.109,-0.0499,0.3022,0.072,0.0877,-0.0271,0.2241,0.368,-1.3691

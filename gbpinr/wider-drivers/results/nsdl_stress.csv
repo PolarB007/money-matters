@@ -1,0 +1,79 @@
+test,period,flow,n,corr,p
+"chance level, blocks of 5 days",unseen year,everything,239,-0.2568,0.0016
+"chance level, blocks of 10 days",unseen year,everything,239,-0.2568,0.0033
+"chance level, blocks of 20 days",unseen year,everything,239,-0.2568,0.0037
+"chance level, sliding shift",unseen year,everything,239,-0.2412,0.0227
+start 1 day later,unseen year,everything,239,-0.2115,0.0156
+start 2 day later,unseen year,everything,239,-0.1846,0.0341
+day 6 to 10,unseen year,everything,239,-0.0703,0.3911
+"after removing past moves, shares, fear",unseen year,everything,239,-0.1838,0.0173
+other source gbp_inr_td,unseen year,everything,239,-0.2192,0.0138
+other source gbp_inr_h10_derived,unseen year,everything,239,-0.2568,0.0033
+ranks,unseen year,everything,239,-0.2369,0.0068
+without March 2026,unseen year,everything,221,-0.2498,0.0024
+within each month,unseen year,everything,239,-0.2545,0.0009
+"separate 5-day steps, average of 5 starts",unseen year,everything,47,-0.247,
+"chance level, blocks of 5 days",unseen year,shares,239,-0.1875,0.0253
+"chance level, blocks of 10 days",unseen year,shares,239,-0.1875,0.0415
+"chance level, blocks of 20 days",unseen year,shares,239,-0.1875,0.0451
+"chance level, sliding shift",unseen year,shares,239,-0.1922,0.0455
+start 1 day later,unseen year,shares,239,-0.1684,0.0618
+start 2 day later,unseen year,shares,239,-0.1488,0.0929
+day 6 to 10,unseen year,shares,239,-0.0498,0.5475
+"after removing past moves, shares, fear",unseen year,shares,239,-0.0817,0.2998
+ranks,unseen year,shares,239,-0.1708,0.0639
+without March 2026,unseen year,shares,221,-0.1988,0.0144
+within each month,unseen year,shares,239,-0.204,0.0068
+"separate 5-day steps, average of 5 starts",unseen year,shares,47,-0.1935,
+"chance level, blocks of 5 days",first eight months,everything,162,-0.2657,0.029
+"chance level, blocks of 10 days",first eight months,everything,162,-0.2657,0.0441
+"chance level, blocks of 20 days",first eight months,everything,162,-0.2657,0.0705
+"chance level, sliding shift",first eight months,everything,162,-0.2724,0.0699
+start 1 day later,first eight months,everything,162,-0.2071,0.1198
+start 2 day later,first eight months,everything,162,-0.1915,0.165
+day 6 to 10,first eight months,everything,162,-0.0429,0.757
+"after removing past moves, shares, fear",first eight months,everything,162,-0.2284,0.0398
+other source gbp_inr_td,first eight months,everything,162,-0.2281,0.0843
+other source gbp_inr_h10_derived,first eight months,everything,162,-0.2657,0.0441
+ranks,first eight months,everything,162,-0.1859,0.1732
+without March 2026,first eight months,everything,162,-0.2657,0.0441
+within each month,first eight months,everything,162,-0.0422,0.6634
+"separate 5-day steps, average of 5 starts",first eight months,everything,32,-0.2769,
+"chance level, blocks of 5 days",first eight months,shares,162,-0.2613,0.0356
+"chance level, blocks of 10 days",first eight months,shares,162,-0.2613,0.0601
+"chance level, blocks of 20 days",first eight months,shares,162,-0.2613,0.1082
+"chance level, sliding shift",first eight months,shares,162,-0.2609,0.0629
+start 1 day later,first eight months,shares,162,-0.2162,0.1262
+start 2 day later,first eight months,shares,162,-0.1893,0.1908
+day 6 to 10,first eight months,shares,162,-0.1015,0.4772
+"after removing past moves, shares, fear",first eight months,shares,162,-0.2192,0.0624
+ranks,first eight months,shares,162,-0.1872,0.1864
+without March 2026,first eight months,shares,162,-0.2613,0.0601
+within each month,first eight months,shares,162,-0.0255,0.8061
+"separate 5-day steps, average of 5 starts",first eight months,shares,32,-0.2738,
+"chance level, blocks of 5 days",all,everything,401,-0.2696,0.0002
+"chance level, blocks of 10 days",all,everything,401,-0.2696,0.0002
+"chance level, blocks of 20 days",all,everything,401,-0.2696,0.0004
+"chance level, sliding shift",all,everything,401,-0.2619,0.0026
+start 1 day later,all,everything,401,-0.2177,0.002
+start 2 day later,all,everything,401,-0.1922,0.0079
+day 6 to 10,all,everything,401,-0.0662,0.3646
+"after removing past moves, shares, fear",all,everything,401,-0.2598,0.0003
+other source gbp_inr_td,all,everything,401,-0.2336,0.0012
+other source gbp_inr_h10_derived,all,everything,401,-0.2696,0.0002
+ranks,all,everything,401,-0.2113,0.0031
+without March 2026,all,everything,383,-0.2624,0.0005
+within each month,all,everything,401,-0.1548,0.0078
+"separate 5-day steps, average of 5 starts",all,everything,80,-0.2663,
+"chance level, blocks of 5 days",all,shares,401,-0.231,0.0008
+"chance level, blocks of 10 days",all,shares,401,-0.231,0.0018
+"chance level, blocks of 20 days",all,shares,401,-0.231,0.0035
+"chance level, sliding shift",all,shares,401,-0.23,0.0026
+start 1 day later,all,shares,401,-0.1965,0.01
+start 2 day later,all,shares,401,-0.1682,0.0275
+day 6 to 10,all,shares,401,-0.0775,0.3034
+"after removing past moves, shares, fear",all,shares,401,-0.2163,0.0025
+ranks,all,shares,401,-0.1755,0.0189
+without March 2026,all,shares,383,-0.2336,0.0026
+within each month,all,shares,401,-0.1229,0.0357
+"separate 5-day steps, average of 5 starts",all,shares,80,-0.2314,

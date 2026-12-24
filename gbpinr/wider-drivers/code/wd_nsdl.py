@@ -2,6 +2,7 @@
 import sys; sys.path[:0] = ['/mnt/project-files/gbpinr/wider-drivers/code', '/mnt/project-files/gbpinr/forecast-agent/code']
 from wd_gap import *
 N = pd.read_csv(WD + 'data/fpi_nsdl_daily.csv', parse_dates=['report_date']).set_index('report_date')
+N = N if __name__ != '__main__' else N.loc['2026-04-01':'2026-11-30']      # these scores were made before the earlier year arrived
 N['bonds'] = N.debt_general + N.debt_vrr + N.debt_far
 IN = {'shares': N.equity, 'all bonds': N.bonds, 'freely open government bonds': N.debt_far, 'everything': N.total}
 

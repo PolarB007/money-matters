@@ -1,0 +1,13 @@
+flow,period,leg,n,corr,lo90,hi90,p,after_top_fifth,after_bottom_fifth,average
+shares,first eight months,pound-rupee,162,-0.2613,-0.4601,0.034,0.0356,-0.6336,0.227,-0.0606
+shares,first eight months,dollar-rupee,162,-0.1107,-0.2867,0.0925,0.3667,-0.2161,0.0393,-0.0026
+shares,first eight months,pound-dollar,162,-0.2479,-0.4507,0.0314,0.0429,-0.4174,0.1876,-0.0579
+shares,unseen year,pound-rupee,239,-0.1875,-0.3124,-0.055,0.0253,-0.115,0.4523,0.2059
+shares,unseen year,dollar-rupee,239,-0.1762,-0.3198,-0.0302,0.0428,-0.0619,0.2867,0.1697
+shares,unseen year,pound-dollar,239,-0.0813,-0.2217,0.063,0.3395,-0.0531,0.1656,0.0361
+everything,first eight months,pound-rupee,162,-0.2657,-0.4712,0.0197,0.029,-0.4875,0.169,-0.0606
+everything,first eight months,dollar-rupee,162,-0.1079,-0.2528,0.0761,0.3693,-0.1258,0.0767,-0.0026
+everything,first eight months,pound-dollar,162,-0.2567,-0.4797,0.028,0.0302,-0.3617,0.0924,-0.0579
+everything,unseen year,pound-rupee,239,-0.2568,-0.3773,-0.102,0.0016,-0.1606,0.5638,0.2059
+everything,unseen year,dollar-rupee,239,-0.1785,-0.3172,-0.0073,0.0397,-0.0537,0.3617,0.1697
+everything,unseen year,pound-dollar,239,-0.149,-0.3264,0.0221,0.0757,-0.1069,0.202,0.0361
