@@ -1,0 +1,698 @@
+{
+ "made_from": "2026-12-24",
+ "own": {
+  "own5": 0.319,
+  "own21": 0.537,
+  "own63": 0.507,
+  "own252": 0.494,
+  "long": 0.618
+ },
+ "h": {
+  "5": {
+   "end": "2027-01-04",
+   "cut": 2.0,
+   "p_big": 0.08537675457753546,
+   "width": 1.0312286674771456,
+   "nu": 8.732125764575382,
+   "p_fixed": 0.11832589629173719,
+   "p_5y": 0.07389558232931727,
+   "r50": [
+    117.9965516330731,
+    119.72138314727782
+   ],
+   "r80": [
+    117.16866576119577,
+    120.5673059119123
+   ],
+   "r90": [
+    116.62241515822906,
+    121.13203408584947
+   ],
+   "p_month_ago": 0.0902718405361528,
+   "p_year_range": [
+    0.03255581576490439,
+    0.13202058071792994
+   ]
+  },
+  "21": {
+   "end": "2027-01-27",
+   "cut": 4.0,
+   "p_big": 0.10233174379613688,
+   "width": 2.176180060055845,
+   "nu": 8.224937988204347,
+   "p_fixed": 0.1271016504704612,
+   "p_5y": 0.07160292921074043,
+   "r50": [
+    117.04503344530202,
+    120.6946587334049
+   ],
+   "r80": [
+    115.30588524999514,
+    122.51508530976125
+   ],
+   "r90": [
+    114.1584290312494,
+    123.74653792978955
+   ],
+   "scenarios": [
+    {
+     "name": "quiet",
+     "p": 0.6078975782816597,
+     "lo": 117.10693617514966,
+     "mid": 118.92132428985616,
+     "hi": 120.6395760804143,
+     "pound_vs_dollar": 0.19378006990940946,
+     "rupee_vs_dollar": 0.17724321842234236,
+     "big": 0.0
+    },
+    {
+     "name": "up_rupee",
+     "p": 0.0879222582137899,
+     "lo": 121.54688136116945,
+     "mid": 122.88720051985582,
+     "hi": 126.22462777807677,
+     "pound_vs_dollar": 0.5895471626364577,
+     "rupee_vs_dollar": -3.2619570777690505,
+     "big": 0.3368421052631579
+    },
+    {
+     "name": "up_pound",
+     "p": 0.10828320222119389,
+     "lo": 121.48015548975596,
+     "mid": 122.49683247746268,
+     "hi": 124.99029270192892,
+     "pound_vs_dollar": 2.823657503223921,
+     "rupee_vs_dollar": -0.3381064624870872,
+     "big": 0.22364672364672364
+    },
+    {
+     "name": "down_rupee",
+     "p": 0.07913003239241093,
+     "lo": 112.53024582167096,
+     "mid": 115.16334953284536,
+     "hi": 116.29884104703429,
+     "pound_vs_dollar": -0.5919323684306034,
+     "rupee_vs_dollar": 2.7933067561788083,
+     "big": 0.2631578947368421
+    },
+    {
+     "name": "down_pound",
+     "p": 0.11676692889094555,
+     "lo": 112.3185575065008,
+     "mid": 114.99251867872532,
+     "hi": 116.2132337552127,
+     "pound_vs_dollar": -3.047446226927228,
+     "rupee_vs_dollar": 0.38562205475632594,
+     "big": 0.33553500660501984
+    }
+   ],
+   "leg_scale": 1.1249058813032389,
+   "p_month_ago": 0.10566879897275094,
+   "p_year_range": [
+    0.05129307857071022,
+    0.13914866080001637
+   ]
+  },
+  "63": {
+   "end": "2027-03-29",
+   "cut": 6.0,
+   "p_big": 0.13740147986560894,
+   "width": 3.7385960106566114,
+   "nu": 10.775817417552078,
+   "p_fixed": 0.17823319360347772,
+   "p_5y": 0.09098567818028644,
+   "r50": [
+    115.79464106604836,
+    121.99796327416334
+   ],
+   "r80": [
+    112.9415484481569,
+    125.0798360942007
+   ],
+   "r90": [
+    111.12352159314364,
+    127.12619403696361
+   ],
+   "scenarios": [
+    {
+     "name": "quiet",
+     "p": 0.5665269368110541,
+     "lo": 116.18648291447491,
+     "mid": 118.96708073866766,
+     "hi": 121.60591414030544,
+     "pound_vs_dollar": 0.45945367919955893,
+     "rupee_vs_dollar": 0.19507916060361868,
+     "big": 0.0
+    },
+    {
+     "name": "up_rupee",
+     "p": 0.09222170470423847,
+     "lo": 122.94770906386509,
+     "mid": 125.7962415070059,
+     "hi": 129.65064873927807,
+     "pound_vs_dollar": 0.15314675276362202,
+     "rupee_vs_dollar": -5.378189580978086,
+     "big": 0.46296296296296297
+    },
+    {
+     "name": "up_pound",
+     "p": 0.12109920819748486,
+     "lo": 122.84311544489951,
+     "mid": 124.54458355627438,
+     "hi": 128.8562143061661,
+     "pound_vs_dollar": 4.792852188324293,
+     "rupee_vs_dollar": -0.164559333797963,
+     "big": 0.3076923076923077
+    },
+    {
+     "name": "down_rupee",
+     "p": 0.08678776587486416,
+     "lo": 109.1617263325286,
+     "mid": 113.6190196205792,
+     "hi": 115.02023898241484,
+     "pound_vs_dollar": 0.2026749157256408,
+     "rupee_vs_dollar": 4.820792051929749,
+     "big": 0.2701252236135957
+    },
+    {
+     "name": "down_pound",
+     "p": 0.13336438441235832,
+     "lo": 109.05345935755405,
+     "mid": 112.7737626268786,
+     "hi": 114.87547154307788,
+     "pound_vs_dollar": -5.293145140632599,
+     "rupee_vs_dollar": 0.37558132526882504,
+     "big": 0.3690337601862631
+    }
+   ],
+   "leg_scale": 1.0369180542372833,
+   "p_month_ago": 0.1458592216507539,
+   "p_year_range": [
+    0.09702370005976146,
+    0.17313952626959592
+   ]
+  }
+ },
+ "calm_rank": 0.49066310975609756,
+ "p1_ordinary": 0.04979680647631161,
+ "events": [
+  {
+   "date": "2027-01-08",
+   "kind": "us_jobs",
+   "event": "US jobs report",
+   "mult": 1.1207510155992744,
+   "p1": 0.07285037772102244,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-01-12",
+   "kind": "india_cpi",
+   "event": "India inflation",
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "note": "official calendar, scheduled",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+  },
+  {
+   "date": "2027-01-13",
+   "kind": "us_cpi",
+   "event": "US inflation",
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-01-20",
+   "kind": "uk_cpi",
+   "event": "UK inflation",
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "note": "secondary site, marked confirmed; ONS pages matched Mar-Jun",
+   "source": "https://www.financecalendar.com/uk-cpi-report/"
+  },
+  {
+   "date": "2027-01-27",
+   "kind": "fomc",
+   "event": "US Fed decision",
+   "mult": 1.286637366654799,
+   "p1": 0.1091566496769448,
+   "note": "official; tentative until confirmed",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-02-01",
+   "kind": "india_budget",
+   "event": "Indian budget",
+   "mult": 1.226287204549961,
+   "p1": 0.09547166267217964,
+   "note": "expected, not yet confirmed by Parliament; report of 29 Aug 2026",
+   "source": "https://www.newsbytesapp.com/news/business/finance-ministry-starts-2027-28-pre-budget-meetings-sitharaman-likely-feb-1/tldr"
+  },
+  {
+   "date": "2027-02-04",
+   "kind": "boe",
+   "event": "Bank of England decision",
+   "mult": 1.2525516554988483,
+   "p1": 0.10137172432677233,
+   "note": "official, confirmed",
+   "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  {
+   "date": "2027-02-04",
+   "kind": "ecb",
+   "event": "ECB decision",
+   "mult": 0.9891670189277065,
+   "p1": 0.04791024361133217,
+   "note": "official",
+   "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  {
+   "date": "2027-02-05",
+   "kind": "us_jobs",
+   "event": "US jobs report",
+   "mult": 1.1207510155992744,
+   "p1": 0.07285037772102244,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-02-05",
+   "kind": "rbi",
+   "event": "RBI decision",
+   "mult": 1.216403394369878,
+   "p1": 0.09327592066825752,
+   "note": "official schedule, meeting 3-5 Feb",
+   "source": "https://www.rbi.org.in/Scripts/annualpolicy.aspx"
+  },
+  {
+   "date": "2027-02-11",
+   "kind": "us_cpi",
+   "event": "US inflation",
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-02-12",
+   "kind": "india_cpi",
+   "event": "India inflation",
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "note": "official calendar, scheduled",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+  },
+  {
+   "date": "2027-02-17",
+   "kind": "uk_cpi",
+   "event": "UK inflation",
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "note": "secondary site, marked confirmed; ONS pages matched Mar-Jun",
+   "source": "https://www.financecalendar.com/uk-cpi-report/"
+  },
+  {
+   "date": "2027-03-05",
+   "kind": "us_jobs",
+   "event": "US jobs report",
+   "mult": 1.1207510155992744,
+   "p1": 0.07285037772102244,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "kind": "us_cpi",
+   "event": "US inflation",
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "note": "official, scheduled",
+   "source": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-03-12",
+   "kind": "india_cpi",
+   "event": "India inflation",
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "note": "official calendar, scheduled",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+  },
+  {
+   "date": "2027-03-17",
+   "kind": "fomc",
+   "event": "US Fed decision",
+   "mult": 1.286637366654799,
+   "p1": 0.1091566496769448,
+   "note": "official; tentative until confirmed",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-03-18",
+   "kind": "ecb",
+   "event": "ECB decision",
+   "mult": 0.9891670189277065,
+   "p1": 0.04791024361133217,
+   "note": "official",
+   "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  {
+   "date": "2027-03-18",
+   "kind": "boe",
+   "event": "Bank of England decision",
+   "mult": 1.2525516554988483,
+   "p1": 0.10137172432677233,
+   "note": "official, confirmed",
+   "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  {
+   "date": "2027-03-24",
+   "kind": "uk_cpi",
+   "event": "UK inflation",
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "note": "secondary site, marked confirmed; ONS pages matched Mar-Jun",
+   "source": "https://www.financecalendar.com/uk-cpi-report/"
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-01-08",
+   "events": [
+    "US jobs report"
+   ],
+   "kinds": [
+    "us_jobs"
+   ],
+   "mult": 1.1207510155992744,
+   "p1": 0.07285037772102244,
+   "notes": [
+    "official, scheduled"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "events": [
+    "India inflation"
+   ],
+   "kinds": [
+    "india_cpi"
+   ],
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "notes": [
+    "official calendar, scheduled"
+   ],
+   "sources": [
+    "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "events": [
+    "US inflation"
+   ],
+   "kinds": [
+    "us_cpi"
+   ],
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "notes": [
+    "official, scheduled"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm"
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "events": [
+    "UK inflation"
+   ],
+   "kinds": [
+    "uk_cpi"
+   ],
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "notes": [
+    "secondary site, marked confirmed; ONS pages matched Mar-Jun"
+   ],
+   "sources": [
+    "https://www.financecalendar.com/uk-cpi-report/"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "events": [
+    "US Fed decision"
+   ],
+   "kinds": [
+    "fomc"
+   ],
+   "mult": 1.286637366654799,
+   "p1": 0.1091566496769448,
+   "notes": [
+    "official; tentative until confirmed"
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "events": [
+    "Indian budget"
+   ],
+   "kinds": [
+    "india_budget"
+   ],
+   "mult": 1.226287204549961,
+   "p1": 0.09547166267217964,
+   "notes": [
+    "expected, not yet confirmed by Parliament; report of 29 Aug 2026"
+   ],
+   "sources": [
+    "https://www.newsbytesapp.com/news/business/finance-ministry-starts-2027-28-pre-budget-meetings-sitharaman-likely-feb-1/tldr"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "events": [
+    "Bank of England decision",
+    "ECB decision"
+   ],
+   "kinds": [
+    "boe",
+    "ecb"
+   ],
+   "mult": 1.2389827871227594,
+   "p1": 0.09831213231728803,
+   "notes": [
+    "official, confirmed",
+    "official"
+   ],
+   "sources": [
+    "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+    "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "events": [
+    "US jobs report",
+    "RBI decision"
+   ],
+   "kinds": [
+    "us_jobs",
+    "rbi"
+   ],
+   "mult": 1.3632853396184454,
+   "p1": 0.12708659918241533,
+   "notes": [
+    "official, scheduled",
+    "official schedule, meeting 3-5 Feb"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm",
+    "https://www.rbi.org.in/Scripts/annualpolicy.aspx"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "events": [
+    "US inflation"
+   ],
+   "kinds": [
+    "us_cpi"
+   ],
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "notes": [
+    "official, scheduled"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm"
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "events": [
+    "India inflation"
+   ],
+   "kinds": [
+    "india_cpi"
+   ],
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "notes": [
+    "official calendar, scheduled"
+   ],
+   "sources": [
+    "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "events": [
+    "UK inflation"
+   ],
+   "kinds": [
+    "uk_cpi"
+   ],
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "notes": [
+    "secondary site, marked confirmed; ONS pages matched Mar-Jun"
+   ],
+   "sources": [
+    "https://www.financecalendar.com/uk-cpi-report/"
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "events": [
+    "US jobs report"
+   ],
+   "kinds": [
+    "us_jobs"
+   ],
+   "mult": 1.1207510155992744,
+   "p1": 0.07285037772102244,
+   "notes": [
+    "official, scheduled"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "events": [
+    "US inflation"
+   ],
+   "kinds": [
+    "us_cpi"
+   ],
+   "mult": 1.061249708840453,
+   "p1": 0.06105203229495405,
+   "notes": [
+    "official, scheduled"
+   ],
+   "sources": [
+    "https://www.bls.gov/schedule/2027/home.htm"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "events": [
+    "India inflation"
+   ],
+   "kinds": [
+    "india_cpi"
+   ],
+   "mult": 1.121999568216666,
+   "p1": 0.07310613665571537,
+   "notes": [
+    "official calendar, scheduled"
+   ],
+   "sources": [
+    "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf"
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "events": [
+    "US Fed decision"
+   ],
+   "kinds": [
+    "fomc"
+   ],
+   "mult": 1.286637366654799,
+   "p1": 0.1091566496769448,
+   "notes": [
+    "official; tentative until confirmed"
+   ],
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "events": [
+    "ECB decision",
+    "Bank of England decision"
+   ],
+   "kinds": [
+    "ecb",
+    "boe"
+   ],
+   "mult": 1.2389827871227594,
+   "p1": 0.09831213231728803,
+   "notes": [
+    "official",
+    "official, confirmed"
+   ],
+   "sources": [
+    "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+    "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "events": [
+    "UK inflation"
+   ],
+   "kinds": [
+    "uk_cpi"
+   ],
+   "mult": 1.0274473826917394,
+   "p1": 0.054720260400116946,
+   "notes": [
+    "secondary site, marked confirmed; ONS pages matched Mar-Jun"
+   ],
+   "sources": [
+    "https://www.financecalendar.com/uk-cpi-report/"
+   ]
+  }
+ ],
+ "mult": {
+  "boe": 1.2525516554988483,
+  "fomc": 1.286637366654799,
+  "rbi": 1.216403394369878,
+  "ecb": 0.9891670189277065,
+  "uk_cpi": 1.0274473826917394,
+  "us_cpi": 1.061249708840453,
+  "us_jobs": 1.1207510155992744,
+  "india_cpi": 1.121999568216666,
+  "uk_budget": 1.120449408559087,
+  "india_budget": 1.226287204549961,
+  "uk_vote": 1.364586576437969,
+  "india_result": 1.2525593889614097,
+  "us_election": 1.1948292822492153
+ }
+}

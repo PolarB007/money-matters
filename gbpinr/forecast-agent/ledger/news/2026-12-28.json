@@ -1,0 +1,97 @@
+{
+ "summary": "The rupee had its sharpest daily fall since July on 28 December, as the dollar rose after a US strike on Cuba. Attacks on Gulf ships go on. The next big dates are the Fed on 27 January and the Bank of England on 4 February. There was nothing new from the UK.",
+ "items": [
+  {
+   "order": 1,
+   "title": "The rupee has its sharpest daily fall since July",
+   "effect": "Can't be measured",
+   "what": "It closed at about 93.50 to the dollar on 28 December, down 0.6%. Reports blame a stronger dollar after the US struck Cuba, and companies and state oil firms buying dollars at the end of the month. The pound barely moved against the dollar, so pound–rupee rose as well.",
+   "past": "A single-day fall of this size is not one of the situations counted. After weeks when the rupee fell 1% or more, pound–rupee moved over 2% in the next week 13 times in 119. That is 11%, about the usual 12%.",
+   "date": "2026-12-28",
+   "source": "Business Recorder",
+   "link": "https://www.brecorder.com/news/40455642/upbeat-dollar-drags-indian-rupee-to-one-month-low-forward-premiums-slide"
+  },
+  {
+   "order": 2,
+   "title": "The US strikes military sites in Cuba",
+   "effect": "Can't be measured",
+   "what": "The dollar rose about 0.2%, close to a 21-month high, while shares and developing countries' currencies slipped. Trading was thin because of the holidays. My reading: Cuba matters little to oil, so this fades unless the conflict spreads.",
+   "past": "There are too few clear cases to count.",
+   "date": "2026-12-28",
+   "source": "Bloomberg on Swissinfo",
+   "link": "https://swissinfo.ch/eng/dollar-gains,-equity-futures-fall-as-us-hits-cuba:-markets-wrap/92602665"
+  },
+  {
+   "order": 3,
+   "title": "Attacks on Gulf ships get worse, but oil holds near $91",
+   "effect": "Hurts the rupee, not a proven warning for pound–rupee",
+   "what": "Six more attacks were confirmed on 27 December, and two sailors died on a tanker hit on 24 December. Ships still cross the Strait of Hormuz, though far fewer than before the war. India buys most of its oil abroad, so a halt would hurt the rupee.",
+   "past": "Brent has jumped 10% or more in a week 51 times since 2006, last on 22 December. The rupee was weaker against the dollar a week later 70% of the time, against 53% normally. Yet pound–rupee made a big move in the next month only 6 times in 49, about the usual rate.",
+   "date": "2026-12-27",
+   "source": "gCaptain",
+   "link": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+  },
+  {
+   "order": 4,
+   "title": "The Fed is still expected to raise rates on 27 January",
+   "effect": "Raises the risk on the day",
+   "what": "Markets see an 85% chance of a rise. The danger is in the other 15%, or in what the Fed says about the rest of 2027. Minutes of its December meeting come out on 30 December and may give a hint.",
+   "past": "Fed decision days are the riskiest regular dates in the test. The chance of a 1% move in pound–rupee is about 11%, against 5% on an ordinary day.",
+   "date": "2026-12-28",
+   "source": "The National",
+   "link": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+  },
+  {
+   "order": 5,
+   "title": "The Bank of England came within one vote of a rise",
+   "effect": "Raises the risk on 4 February",
+   "what": "It held at 4% on 17 December by five votes to four. Futures put a rise on 4 February at about 60%, so either result will surprise many people. UK growth for July to September has since been cut from 0.7% to 0.6%, too small a change to settle it.",
+   "past": "The chance of a 1% move in pound–rupee on 4 February is about 10%, against 5% on an ordinary day.",
+   "date": "2026-12-17",
+   "source": "Reuters in Khaleej Times",
+   "link": "https://www.khaleejtimes.com/business/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february-2"
+  },
+  {
+   "order": 6,
+   "title": "The RBI seems to be easing the cash shortage at Indian banks",
+   "effect": "Can't be measured",
+   "what": "Traders think state banks swapped rupees for dollars on its behalf on 28 December. That gives banks rupees now and is reversed later. No report says the RBI sold dollars to hold up the rupee that day.",
+   "past": "There is no count of past cases in the test.",
+   "date": "2026-12-28",
+   "source": "Business Recorder",
+   "link": "https://www.brecorder.com/news/40455642/upbeat-dollar-drags-indian-rupee-to-one-month-low-forward-premiums-slide"
+  },
+  {
+   "order": 7,
+   "title": "The US and China extend their trade truce to July",
+   "effect": "Lowers one risk",
+   "what": "It was due to run out on 10 January and now lasts until at least 10 July 2027. A row over computer chip exports goes on.",
+   "past": "There are too few clear cases to count.",
+   "date": "2026-12-24",
+   "source": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-083600971.html"
+  }
+ ],
+ "scenarios": {
+  "quiet": {
+   "cause": "Oil stays near $90, the Fed looks set to raise as expected and neither the Gulf war nor the clash with Cuba gets worse.",
+   "before": "The most common result: 58% of months since 2006."
+  },
+  "up_rupee": {
+   "cause": "Attacks stop Gulf oil shipments and Brent goes well above $100, or foreigners keep selling Indian shares.",
+   "before": "28 May to 26 June 2013: ₹84 to ₹93, when investors fled countries with wide trade gaps."
+  },
+  "up_pound": {
+   "cause": "Strong British data make a February rate rise look certain, or the dollar drops back from its 21-month high.",
+   "before": "23 August to 22 September 2017: ₹82 to ₹88, as the Bank of England signalled a rise."
+  },
+  "down_rupee": {
+   "cause": "Gulf shipping recovers and oil falls back towards $80, foreign money returns, or the US–India trade deal is signed.",
+   "before": "29 October to 1 December 2026: ₹127 to ₹120, as oil fell and foreign money came back."
+  },
+  "down_pound": {
+   "cause": "Weak British data rule out the February rise, worry about Britain's debt returns, or the Fed sounds tougher than expected.",
+   "before": "25 August to 26 September 2022: ₹94 to ₹87, ending with Britain's mini-budget."
+  }
+ }
+}
